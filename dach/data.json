@@ -1,0 +1,1069 @@
+{
+ "version": 1,
+ "quelle": "https://msalexgh.github.io/CyberAttacks/dach/",
+ "geprueftStand": "MO 21.12.2026, 13:45 · 5. PRÜFRUNDE",
+ "autoStand": "2026-12-21T20:28Z",
+ "geprueft": [
+  {
+   "id": 50,
+   "name": "BMI / Staatsschutz (DSN)",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-17",
+   "meta": "17.12. · Wien · Behörde",
+   "text": "BMI: KI-generierte Angriffe auf eine Lücke in Microsoft-Webservern, „zahlreiche Einrichtungen“ in AT betroffen, darunter ein Teil des DSN-Netzes (unklassifizierte Systeme). Abgeschottete, klassifizierte Netze nicht betroffen.",
+   "ki": true,
+   "dienstleister": false,
+   "marken": [
+    "KI bestätigt"
+   ],
+   "quellen": [
+    "https://www.bmi.gv.at/news50cc.html?id=6a53575a534b494d372f553d",
+    "https://www.sn.at/politik/innenpolitik/staatsschutz-von-cyberangriff-betroffen-art-689960"
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Doppelmayr",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Wolfurt (Vbg.) · Seilbahnbau",
+   "text": "Angriff in der Nacht auf 16.12.: interne IT vom Internet getrennt, Website, Kundenportal und Trainingsplattform offline. Fertigung, Hotline und Kundenanlagen liefen weiter; seit 19.12. wieder online. Täter, Methode und Datenlage nicht genannt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://theintelligent.at/technologie/2026/doppelmayr-stellt-it-systeme-nach-cyberangriff-wieder-her",
+    "https://www.security-incidents.de/sicherheitsvorfaelle/sicherheitsvorfall-doppelmayr-AT-13824.php"
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Preisjäger (Pepper)",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Wien · Deal-Plattform",
+   "text": "NEU BESTÄTIGT: Am 16.12. festgestellt, Zugriff seit Nacht 3./4.12. über ein externes Software-Tool. Kopiert: Benutzername, E-Mail, Nutzer-ID, Passwort-Hash. Datenschutzbehörde informiert (gleicher Vorfall wie mydealz).",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.preisjaeger.at/diskussion/wichtiger-sicherheitshinweis-unbefugter-zugriff-auf-preisjager-nutzerdaten-374627"
+   ]
+  },
+  {
+   "id": 41,
+   "name": "feratel media technologies",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-14",
+   "meta": "14.12. · Innsbruck · Tourismus-IT",
+   "text": "Zugriff 9.–13.12. über eine weltweit ausgenutzte Lücke in Microsoft IIS; Abfluss von Buchungsdaten anzunehmen. WhatsApp-Betrug an Gästen seit 13.12. (u. a. Montafon).",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.feratel.de/unser-service/news/sicherheitsvorfall-14122026/",
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Hotel Larimar",
+   "land": "AT",
+   "status": "part",
+   "datum": "2026-12-08",
+   "meta": "8.12. · Stegersbach · Hotel",
+   "text": "Laut Kurier (8.12., von Vorfall-Trackern zitiert) warnte das Hotel Gäste und Gutscheinkäufer, Daten seien über zwei IT-Dienstleister womöglich abgeflossen. Originalartikel nicht direkt geprüft – daher teilbestätigt.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Teilbestätigt",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://fmcybersecurity.com/de/wissen/cyberangriffe/oesterreich/"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Rockhouse Salzburg",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-07",
+   "meta": "7.12. · Salzburg · Konzerthaus",
+   "text": "Unbefugte Datenbankzugriffe über die frühere Website, entdeckt am 2.12.; bis zu 29.000 Kunden betroffen, Information am 7.12.; Datenschutzbehörde eingeschaltet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://salzburg.orf.at/stories/3382771/",
+    "https://www.derstandard.at/story/3000000353091/hackerangriff-auf-salzburger-rockhouse-kundendaten-gestohlen"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Arlberger Bergbahnen",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-05",
+   "meta": "5.12. · St. Anton am Arlberg · Bergbahnen",
+   "text": "Bekannt seit 5.12. (Angriff im Herbst): Vorstand bestätigt Datendiebstahl, ausschließlich Verwaltung; Gruppe „Aurora“ behauptet 335.000 Dateien / 144 GB inkl. Mitarbeiterdaten. Skigäste laut Bergbahnen nicht betroffen, Betrieb lief weiter.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://vorarlberg.orf.at/stories/3382519/"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "e-Liberty",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-02",
+   "meta": "2.12. · Salzburg · Ticketing-IT für Skigebiete",
+   "text": "Angriff in der Nacht auf 2.12.: Backup mit Daten von rund 200 Geschäftskunden (v. a. Skigebiete) teils kopiert; betroffen u. a. Bad Kleinkirchheim, Goldeck, Katschberg, Kärntner Skipass. Zahlungsdaten/Passwörter laut Betreibern nicht betroffen. Geschäftsführer vermutet KI-Einsatz.",
+   "ki": true,
+   "dienstleister": true,
+   "marken": [
+    "KI vermutet",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.krone.at/4408528",
+    "https://www.kleinezeitung.at/artikel/41540661/in-einfacher-sprache-hacker-angriff-auf-ticket-shops-kaerntner-ski-sind"
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Steiermark Tourismus (STG)",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-01",
+   "meta": "1.12. · Graz · Tourismus",
+   "text": "Unbefugter Zugriff durch Dritte am 1.12.; steiermark.com samt Regionsportalen (u. a. Region Graz) vorsorglich vom Netz. Laut STG keine Hinweise auf abgeflossene personenbezogene Daten; Datenschutzbehörde informiert.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://steiermark.biz/cyberattacke-steiermark-tourismus-steiermark-com-offline/",
+    "https://grazjournal.at/news/hackerangriff-steiermark-com-offline-region-graz/"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Zenchef / Formitable – Restaurants",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-01",
+   "meta": "1.12. · Wien (u. a.) · Gastronomie · Reservierung",
+   "text": "Hack der Alt-Plattform Formitable am 1.12.: echte Reservierungsdaten werden für WhatsApp-/Mail-Betrug genutzt („200 € Anzahlung binnen 24 h“). In Wien warnten u. a. Mraz & Sohn, Tian, Terra, Donauhof, Rosebar Centrala; auch Lokale in DE (Berlin, Köln, Augsburg). Laut Zenchef keine Zahlungsdaten; Zahl der Betroffenen nicht veröffentlicht.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.falstaff.com/at/news/cyberangriffe-auf-reservierungssysteme-gastronomie-im-visier-von-hackern",
+    "https://www.tageskarte.io/detail/28616ad43becf1e76e91c1c50e112724-41.html",
+    "https://brandaktuell.at/kurznachrichten/wiener-restaurants-warnen-nach-hackerangriff-vor-gefaelschten-zahlungsaufforderungen/"
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Hugendubel",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-19",
+   "meta": "19.12. · München · Buchhandel",
+   "text": "Zweiter Angriff binnen vier Wochen (Nacht auf 19.12.): Onlineshop, App, ebook.de und Tolino-Cloud offline; Filialen laufen. Datenabfluss offen.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html"
+   ]
+  },
+  {
+   "id": 59,
+   "name": "DCMind (servermind.de)",
+   "land": "DE",
+   "status": "part",
+   "datum": "2026-12-18",
+   "meta": "18.12. · Deutschland · IT-Hardware",
+   "text": "Laut zwei Vorfall-Trackern Angriff auf das Warenwirtschaftssystem am 15.12., Kopie von Kunden- und Partnerdaten vermutet. Originalmitteilung nicht geprüft.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt"
+   ],
+   "quellen": [
+    "https://globalhackmap.vercel.app/incident/dcmind-2026-12",
+    "https://integrisec.de/cyberangriffe/"
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Kreiskrankenhaus Greiz",
+   "land": "DE",
+   "status": "part",
+   "datum": "2026-12-18",
+   "meta": "18.12. · Greiz",
+   "text": "Angriff 15.11. bestätigt; INC-Listing 18.12., Täterbezug offen.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt",
+    "INC Ransom"
+   ],
+   "quellen": [
+    "https://www.16sectors.org/incident/OBS-20261125-GL-0184"
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Afterbuy",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-17",
+   "meta": "17.12. · Krefeld · E-Commerce-Software",
+   "text": "Ab 17.12. offline, Neustart 19.12.; Daten aus der Hauptdatenbank abgerufen, Forensik hält Abfluss personenbezogener Daten für wahrscheinlich – Händler melden an Datenschutzbehörden.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://wortfilter.de/afterbuy-ausfall-update/"
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Flaconi & Lampenwelt (Dienstleister Yotpo)",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-17",
+   "meta": "17.12. · Berlin · Onlinehandel",
+   "text": "Datenabfluss beim Bewertungsdienstleister Yotpo (Benachrichtigung ab 10.12.): E-Mail, Name, Bestell- und Produktdetails; keine Zahlungsdaten/Passwörter. Flaconi (Berlin) und Lampenwelt (Hessen) warnen vor Phishing mit echten Bestellungen.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html",
+    "https://www.blogspan.net/yotpo-datenleck-flaconi-lampenwelt/"
+   ]
+  },
+  {
+   "id": 55,
+   "name": "fotocommunity",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-17",
+   "meta": "17.12. · Deutschland · Foto-Plattform",
+   "text": "Offizielle Mitteilung: gezielter Angriff Mitte Dezember, Zugriff auf einen Teil der Kundendaten; Passwort-Hashes möglicherweise betroffen – neues Passwort erforderlich.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://news.fotocommunity.de/informationen-zum-sicherheitsvorfall/"
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Fritz Berger",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Neumarkt i. d. OPf. · Campinghandel",
+   "text": "Lücke im Onlineshop am 27.10. ausgenutzt, Anfang Dezember entdeckt: E-Mail-Adressen und geschützte Passwortdaten abgerufen; alle Passwörter zurückgesetzt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://kopexa.com/de/blog/fritz-berger-sicherheitsvorfall-kundendaten"
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Roller",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Gelsenkirchen · Möbelhandel",
+   "text": "Kunden-Mail 16.12.: Namen, Adressen, Bestellhistorie und Zahlungsart aus dem Onlineshop abgegriffen; Lücke geschlossen, Anzeige erstattet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.netzwelt.de/news/262210-datenschutzvorfall-roller-moebelhaus-warnt-kunden-solltet-tun.html",
+    "https://wortfilter.de/roller-datenleck/"
+   ]
+  },
+  {
+   "id": 49,
+   "name": "mydealz (Atolls)",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · München · Deal-Plattform",
+   "text": "Zugriff 3./4.–16.12. über ein Drittanbieter-Tool: Nutzernamen, E-Mail-Adressen, Passwort-Hashes kopiert; auch Preisjäger (AT), Pepper.pl, Chollometro.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913/"
+   ]
+  },
+  {
+   "id": 42,
+   "name": "DEUTZ (SerDia)",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-14",
+   "meta": "14.12. · Köln · Motoren · Lieferkette",
+   "text": "Update-Server der Diagnosesoftware (externer Dienstleister) am 2./3.12. gekapert: Passwort-Stealer auf >1.000 Geräten in Hunderten Firmen. Microsoft (14.12.): KI-Angriffsframework, „potentially an ARTEX derivative“ (geringere Sicherheit).",
+   "ki": true,
+   "dienstleister": true,
+   "marken": [
+    "KI wahrscheinlich",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Matrix42",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-13",
+   "meta": "13.12. · Frankfurt am Main · IT-Software",
+   "text": "Angriff auf interne Systeme am 13.12., am selben Tag abgewehrt; Teil der E-Mail-Kommunikation mit Kunden möglicherweise kompromittiert – Kunden sollen Passwörter und Schlüssel erneuern.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/",
+    "https://it-security-solutions.at/sicherheitswarnungen/matrix42-vorfall-lagebild/"
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Kath. Krankenhaus Hagen (St.-Josefs-Hospital)",
+   "land": "DE",
+   "status": "part",
+   "datum": "2026-12-11",
+   "meta": "11.12. · Hagen · Krankenhaus",
+   "text": "HOCHGESTUFT: Klinik bestätigt Eindringen in die IT (11.12.), Versorgung gewährleistet, keine Schadsoftware gefunden; ob Daten gestohlen wurden, wird geprüft. BrainCipher behauptet >2 TB / 37.000+ Patientenakten – Täterbezug unbestätigt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt",
+    "BrainCipher"
+   ],
+   "quellen": [
+    "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-betrieb-laeuft-weiter-hacker-angriff-auf-st-josefs-hospital-in-hagen-100.html",
+    "https://threatcluster.io/dark-web/victim/kkh-hagen-de-3cac53eaec672245"
+   ]
+  },
+  {
+   "id": 37,
+   "name": "OBI",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-11",
+   "meta": "11.12. · Wermelskirchen · Baumarkt",
+   "text": "Bestelldaten des Onlineshops in der Nacht 8./9.12. einsehbar (Name, Adresse, Telefon, Zahlungsart, Artikel); Kundeninformation am 11.12.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://de.nachrichten.yahoo.com/hackerangriff-wichtige-warnung-obi-alle-141217589.html"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Kontist",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-10",
+   "meta": "10.12. · Berlin · Fintech",
+   "text": "Unbekannte erlangten Zugriff auf Kundenkonten; Überweisungen vorübergehend eingeschränkt, laut Unternehmen keine erfolgreichen Überweisungen.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.heise.de/news/Cyberangriff-auf-Kontist-Unbekannte-erlangen-Zugriff-auf-Kundenkonten-11555756.html"
+   ]
+  },
+  {
+   "id": 33,
+   "name": "TAKKT AG",
+   "land": "DE",
+   "status": "part",
+   "datum": "2026-12-10",
+   "meta": "10.12. · Stuttgart",
+   "text": "Datenabfluss (Kunden-/Lieferantendaten) im Oktober vom Unternehmen bestätigt; SilentVault behauptet am 10.12. 1,3 TB – ob derselbe Vorfall, ist offen.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt",
+    "SilentVault"
+   ],
+   "quellen": [
+    "https://breachnews.com/breaches/silentvault-claims-1-3-tb-data-theft-from-takkt-after-confirmed-cyberattack/",
+    "https://ransomware.socradar.io/victims/takkt-ag-silentvault-a9aa2f23"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Douglas",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-09",
+   "meta": "9.12. · Düsseldorf · Kosmetikhandel",
+   "text": "Am 9.12. unbefugter Zugriff auf die Kundendatenplattform festgestellt: Namen, Kontakt- und Profildaten. Kundenschreiben: keine Zahlungsdaten/Passwörter – gegenüber heise aber „in einigen Fällen Passwort-Hashes“, betroffene Passwörter zurückgesetzt. LKA und LDI NRW informiert.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html",
+    "https://www.computerbild.de/artikel/News-Sicherheit-Datenleck-bei-Douglas-Auch-Passwoerter-koennten-betroffen-sein-42524561.html"
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Clark",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-08",
+   "meta": "8.12. · Frankfurt am Main · Versicherungsmakler",
+   "text": "Über eine Lücke bei einem Dienstleister (sach.clark.de) flossen u. a. IBAN, Anträge und Maklermandate ab; Kundeninformation ab ca. 5.12.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.t-online.de/finanzen/ratgeber/versicherungen/id_101567176/hacker-erbeuten-kundendaten-bei-versicherungsmakler-clark.html"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "CompuGroup Medical",
+   "land": "DE",
+   "status": "part",
+   "datum": "2026-12-07",
+   "meta": "7.12. · Koblenz",
+   "text": "CGM bestätigt Vorfall an US-Standort; Datenabfluss in Prüfung, Vortex-Bezug offen.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt",
+    "Vortex"
+   ],
+   "quellen": [
+    "https://www.uni-heute.de/neuigkeiten/ebs/ransomware-vorwurf-gegen-compugroup-medical-vortex-droht-mit-datenveroeffentlichung/"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "InterNetX",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-07",
+   "meta": "7.12. · Regensburg · Domain-Registrar",
+   "text": "Unbefugter Zugriff am 7.12. gemeldet: DNS-Einträge einzelner Kunden manipuliert (laut Anbieter sofort rückgängig gemacht); alle Auth-Codes werden getauscht, Domain-Umzüge vorübergehend gesperrt. Seit 17.12.: Abruf von Vertragsdaten (Name, Anschrift, E-Mail, Telefon) bestätigt, Abfluss laut Anbieter nicht nachgewiesen.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://s-edv.com/news/internetx-angriff-dns-eintraege-manipuliert-auth-codes",
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Messe Dortmund (Dienstleister Axess)",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-07",
+   "meta": "7.12. · Dortmund · Messe · Ticketing",
+   "text": "Ticketshop-Betreiber Axess AG (Anif, Salzburg) Ende November gehackt: Namen, Adressen, Kundenkonto inkl. Passwort kopiert. Auch Messezentrum Salzburg (~18.000 Kunden) und Messe Friedrichshafen betroffen.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-kundendaten-geklaut-hackerangriff-auf-dienstleister-der-messe-dortmund-100.html",
+    "https://salzburg.orf.at/stories/3381380/"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Munich Re / ERGO",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-07",
+   "meta": "7.12. · München · Versicherung",
+   "text": "Angriffe auf mehrere Einheiten in der Vorwoche erkannt; alle internetseitigen Systeme weltweit vorsorglich offline, schrittweiser Neustart ab 7.12. Ob Kundendaten betroffen sind, wird geprüft.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.insurancejournal.com/news/international/2026/12/08/894855.htm",
+    "https://www.br.de/nachrichten/deutschland-welt/munich-re-und-ergo-sind-ziel-von-hackerangriffen-geworden,VdCvvGF"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Alsbach-Hähnlein",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-03",
+   "meta": "3.12. · Alsbach-Hähnlein (Hessen) · Gemeinde",
+   "text": "Ransomware: Daten der Gemeindeverwaltung verschlüsselt, Bürgerdienste eingeschränkt. 11.12.: mehrere Hundert GB erbeutet, teils im Darknet, Lösegeldforderung; laut Gemeinde „hohes Risiko“ für Betroffene (Art. 34 DSGVO).",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.alsbach-haehnlein.de/rathaus-service/aktuelles/neuigkeiten/1190/update-vom-7-dezember-cyberangriff-auf-die-gemeindeverwaltung",
+    "https://www.tagesschau.de/inland/regional/hessen/hr-cyberangriff-auf-alsbach-haehnlein-hacker-fordern-loesegeld-daten-im-darknet-100.html"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "BSW Beamten-Selbsthilfewerk",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-03",
+   "meta": "3.12. · Bayreuth · Vorteilsprogramm",
+   "text": "Angriff am 3.12. auf eine Datenbank; laut Benachrichtigungsschreiben ist von Datenabfluss auszugehen – u. a. Bankverbindungen, Geburtsdaten, Mitgliedsnummern, Kaufverhalten.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://rohtext.de/news/bsw-gehackt-bankdaten-betroffen-beamten",
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Rolex",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-19",
+   "meta": "19.12. · Genf · Uhren",
+   "text": "Unbefugter Zugriff Anfang Dezember, Kundendaten (Namen, E-Mail u. a.) exportiert; keine Passwörter/Bankdaten. Kunden-Mails ab 18.12.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.rts.ch/info/economie/2026/article/rolex-des-donnees-clients-derobees-lors-d-une-cyberattaque-29455031.html",
+    "https://www.swissinfo.ch/fre/rolex-victime-d%27une-cyberattaque/92576962"
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Galaxus / Bolttech",
+   "land": "CH",
+   "status": "part",
+   "datum": "2026-12-18",
+   "meta": "18.12. · Zürich · Onlinehandel",
+   "text": "Syntax erpresst mit Kundendaten; für Galaxus/Digitec nennt die Gruppe am 21.12. noch rund 36.000 statt 450.000 Datensätze – die 450.000 führt sie laut Galaxus separat beim Versicherer Bolttech (Ex-Servicepartner für Geräteversicherungen). Galaxus-Systeme laut Galaxus nicht gehackt; Auszüge enthalten teils IBAN.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Teilbestätigt",
+    "Dienstleister",
+    "Syntax"
+   ],
+   "quellen": [
+    "https://www.galaxus.ch/de/page/hacker-drohung-gegen-galaxus-das-musst-du-wissen-44777",
+    "https://www.swissinfo.ch/ger/galaxus%3a-hacker-erbeuten-weniger-daten-als-urspr%c3%bcnglich-angenommen/92577333"
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Transa",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-18",
+   "meta": "18.12. · Zürich · Outdoor-Handel",
+   "text": "Unbefugter Zugriff laut Transa „mutmasslich KI-gestützt“: möglicherweise Namen, Adressen, Geburtsdaten, Bestellhistorie, Geschenkkarten-Codes; keine Passwörter/Kreditkarten. Lücke geschlossen, EDÖB informiert.",
+   "ki": true,
+   "dienstleister": false,
+   "marken": [
+    "KI bestätigt"
+   ],
+   "quellen": [
+    "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen"
+   ]
+  },
+  {
+   "id": 58,
+   "name": "aleno",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-18",
+   "meta": "18.12. · Zürich · Gastro-Reservation",
+   "text": "Laut aleno KI-basierter Angriff mit Datenabfluss aus dem Reservationssystem (rund 2.300 Betriebe): Reservations- und Kontaktdaten der Gäste; Phishing im Namen der Restaurants fordert Kreditkartendaten. Laut aleno keine Kreditkartendaten entwendet; BACS informiert.",
+   "ki": true,
+   "dienstleister": true,
+   "marken": [
+    "KI bestätigt",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.inside-it.ch/cyberangriff-auf-gastro-reservationssystem-aleno-20261218",
+    "https://www.tuxo.ch/aleno-hackerangriff-reservationen/"
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Universität Basel",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-17",
+   "meta": "17.12. · Basel · Hochschule",
+   "text": "Angriff auf das Forschungsportal „Universe“ am 17.12. festgestellt: rund 54.000 Personendatensätze entwendet, u. a. private Telefonnummern.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.unibas.ch/de/Aktuell/Update.html"
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Axpo",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Baden AG · Energie",
+   "text": "Cyberangriff am 16.12. bestätigt; Netze, Kraftwerke und Stromversorgung laut Axpo nicht betroffen; zu Art und Umfang keine Angaben.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.srf.ch/news/schweiz/massnahmen-eingeleitet-axpo-von-cyberangriff-betroffen-stromversorgung-laeuft-normal"
+   ]
+  },
+  {
+   "id": 46,
+   "name": "SIG",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Genf · Versorger",
+   "text": "Daten mehrerer Tausend Privatkunden über ein Online-Formular gestohlen (Kunden-/Vertragsnummer, Kontaktdaten); keine Bank- oder Passwortdaten.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "http://ww2.sig-ge.ch/sites/default/files/2026-12/20261217_cp_vol_donnees_0.pdf"
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Bedag Informatik",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-11",
+   "meta": "11.12. · Bern · Kantons-IT",
+   "text": "KI-unterstützter Angriff auf Systeme der Berner Kantonsverwaltung; Fachanwendungen (Jagd/Fischerei, Hydrometrie, GINA) vom Netz.",
+   "ki": true,
+   "dienstleister": true,
+   "marken": [
+    "KI bestätigt",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.swissinfo.ch/ger/berner-bedag-informatik-opfer-eines-cyberangriffs/92527789"
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Primarschule Wilen",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-11",
+   "meta": "11.12. · Wilen TG · Schule",
+   "text": "HOCHGESTUFT: Schulpräsidium bestätigt den Angriff und hat Anzeige erstattet; Täter Booba Project (28 GB behauptet).",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Booba Project"
+   ],
+   "quellen": [
+    "https://www.swissinfo.ch/ger/cyberkriminelle-greifen-ostschweizer-primarschule-an/92529237",
+    "https://threatcluster.io/dark-web/victim/primarschule-wilen-9859ae5f06dd10fc"
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Die Mobiliar",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-10",
+   "meta": "10.12. · Bern · Versicherung",
+   "text": "Über eine Schnittstelle zur Kundenidentifikation Zugriff auf Daten von >10.000 Versicherten; Kundenportal und App gesperrt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.mobiliar.ch/ueber-uns/medien/medienmitteilung/mobiliar-schraenkt-nach-cyberangriff-digitale-kundendienste-ein"
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Läderach",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-10",
+   "meta": "10.12. · Bilten GL · Schokolade",
+   "text": "Zwei Websites betroffen: Daten von rund 36.500 Privat- und Geschäftskunden eingesehen, teils entwendet; keine Kreditkartendaten.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.polizeinews.ch/2026/12/11/hackerangriff-auf-schokoladenhersteller-laederach-daten-von-36500-kunden-betroffen/"
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Nestlé",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-10",
+   "meta": "10.12. · Vevey · Lebensmittel",
+   "text": "Nestlé bestätigt am 10.12. unbefugten Zugriff auf Daten von Mitarbeitenden sowie bestimmte Konsumenten- und Partnerdaten; Betrieb nicht beeinträchtigt. Emperador und The Cabal reklamieren den Angriff.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.nestle.com/media/news/cyber-security-incident-december-2026"
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Rhätische Bahn",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-10",
+   "meta": "10.12. · Chur · Bahn · Tourismus",
+   "text": "Von externem Partner betriebene Buchungsplattform gehackt; rund 22.000 Kunden informiert (u. a. Geburtsdatum, Kontaktdaten, Bestellinhalt).",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.rhb.ch/it/medien/medienmitteilungen/rhb-cybervorfall-buchungsplattform/"
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Abacus Research",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-09",
+   "meta": "9.12. · Wittenbach SG · ERP-Software",
+   "text": "KI-unterstützter Angriff ab 9.12., begleitet von Ransomware: Verschlüsselung verhindert, Lösegeld gefordert und nicht bezahlt; EDI/E-Business in neuer Umgebung neu aufgesetzt (Abschlussmeldung 14.12.).",
+   "ki": true,
+   "dienstleister": true,
+   "marken": [
+    "KI bestätigt",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.abacus.ch/cyberangriff"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "ZMLP / Kanton Wallis",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-09",
+   "meta": "9.12. · Sitten · Personalverband · IT-Dienstleister",
+   "text": "IT-Dienstleister am 9.12. gehackt: Personaldaten u. a. von Polizei und Justiz; fast 20.000 E-Mail-Adressen gestohlen (Ven0m).",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister",
+    "Ven0m"
+   ],
+   "quellen": [
+    "https://www.swissinfo.ch/ger/cyberattacke-im-wallis%3a-fast-20%27000-e-mail-adressen-gestohlen/92573857",
+    "https://www.br.de/nachrichten/deutschland-welt/hacker-stehlen-daten-von-polizei-und-justiz-in-der-schweiz,VeMPd2L"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Helsana",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-04",
+   "meta": "4.12. · Dübendorf · Krankenversicherung",
+   "text": "Rund 100 Kundenkonten über Phishing-Zugangsdaten übernommen; Portal und App ab 4.12. mehrere Tage offline. Helsana-Systeme selbst nicht gehackt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.watson.ch/schweiz/digital/974808685-wurde-helsana-gehackt-das-sagt-die-krankenkasse",
+    "https://www.helsana.ch/de/helsana-gruppe/ueber-uns/rechtliches/datenschutz/phishing.html"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Infomaniak",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-04",
+   "meta": "4.12. · Genf · Hosting",
+   "text": "Unbefugter Download am 4.12.: Datenbank-Backups von Kunden-Websites samt Teil des Schutzmechanismus (Schlüssel) abgezogen; Infomaniak nennt einen Angriff mit fortgeschrittenen KI-Tools.",
+   "ki": true,
+   "dienstleister": false,
+   "marken": [
+    "KI bestätigt"
+   ],
+   "quellen": [
+    "https://cyberveille.ch/posts/2026-12-09-infomaniak-une-attaque-d-une-haute-complexite-menee-avec-des-outils-d-ia-avances-touche-des-copies-de-sauvegarde-clients/",
+    "https://www.falconarea.net/blog/infomaniak-breach-database-backups-encryption-key-stolen"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Roche",
+   "land": "CH",
+   "status": "part",
+   "datum": "2026-12-04",
+   "meta": "4.12. · Basel · Pharma",
+   "text": "Inception behauptet 169 GB; Roche bestätigt nur einen „möglichen Vorfall“ und aktivierte die Notfallprozesse.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt",
+    "Inception"
+   ],
+   "quellen": [
+    "https://sa.marketscreener.com/news/roche-activates-security-measures-after-possible-cyber-attack-ce7851d2d98ef02d"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Maerki Baumann",
+   "land": "CH",
+   "status": "part",
+   "datum": "2026-12-01",
+   "meta": "1.12. · Zürich · Privatbank",
+   "text": "Bank bestätigt Diebstahl archivierter Kunden- und Mitarbeiterdaten über einen externen IT-Dienstleister; Kernbankensystem nicht betroffen. INC-Bezug offen.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Teilbestätigt",
+    "Dienstleister",
+    "INC Ransom"
+   ],
+   "quellen": [
+    "https://swissobserver.com/news/maerki-baumann-data-theft-cyberattack/",
+    "https://crowswatch.io/breach-watch/zurich-private-bank-maerki-baumann-confirms-client-and-staff-data-stolen-via-it-provider"
+   ]
+  },
+  {
+   "id": 52,
+   "name": "AUMUND Fördertechnik",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-17",
+   "meta": "",
+   "text": "17.12. · Rheinberg (NRW) · Gelistet 17.12., keine Datenmenge genannt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://ransomware.socradar.io/victims/aumund-group-lockbit5-6d531a42"
+   ]
+  },
+  {
+   "id": 38,
+   "name": "E. Doppler & Co",
+   "land": "AT",
+   "status": "claim",
+   "datum": "2026-12-13",
+   "meta": "",
+   "text": "13.12. · Braunau am Inn · Play listet am 13.12. „E doppler“ mit der Domain dopplerschirme.com (Schirmhersteller E. Doppler & Co, Braunau; dt. Niederlassung in Simbach am Inn). Tracker führen den Eintrag unter Deutschland. Vom Unternehmen nicht öffentlich bestätigt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://cyberthreatintelligence.net/ransomware-victim/e-doppler-play-2026",
+    "https://threatcluster.io/dark-web/victim/e-doppler-6d27e4ba7f0f686b",
+    "https://dopplerschirme.com/de/impressum-doppler/"
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Maschek Automobile",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-13",
+   "meta": "",
+   "text": "13.12. · Wackersdorf · Gelistet 13.12.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://undercodenews.com/play-ransomware-claims-maschek-automobile-gmbh-in-germany-video/"
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Eugen-Reintjes-Schule",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-09",
+   "meta": "",
+   "text": "9.12. · Hameln · Berufsbildende Schule · 9,4 GB behauptet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://socradar.io/data-breach/eugen-reintjes-schule-booba-project-ransomware-stealer/",
+    "https://www.galaxywarden.com/blog/breach/eugen-reintjes-schule-boobateam-2026-12"
+   ]
+  },
+  {
+   "id": 27,
+   "name": "apo.com Group",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-09",
+   "meta": "",
+   "text": "9.12. · Markkleeberg (Sachsen) · Versandapotheken-Gruppe (Domain group-apo.com) · rund 164 GB (163,6 GiB) behauptet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://ransomware.socradar.io/victims/group-booba-project-13c0cc3e",
+    "https://threatcluster.io/dark-web/victim/group-8f1d761898dcdfa3"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "CeCon Computer Systems",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-08",
+   "meta": "",
+   "text": "8.12. · Berlin · IT-Systemhaus · 85 GB behauptet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://threatcluster.io/dark-web/victim/cecon-computer-systems-gmbh-a370a90847a4e404",
+    "https://cecon.de/impressum"
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Häcker Planungsbüro",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-08",
+   "meta": "",
+   "text": "8.12. · Weingarten (Baden) · Aufzugsplanung · gelistet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://socradar.io/data-breach/hacker-planungsburo-payload-ransomware-2026/"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "SAATI Deutschland",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-08",
+   "meta": "",
+   "text": "8.12. · Raesfeld (NRW) · 67 GB behauptet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://threatcluster.io/dark-web/victim/saati-deutschland-gmbh-d813346a90e7069d",
+    "https://socradar.io/data-breach/saati-deutschland-payload-ransomware-2026/"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Selvi & Cie",
+   "land": "CH",
+   "status": "claim",
+   "datum": "2026-12-07",
+   "meta": "",
+   "text": "7.12. · Genf · 50 GB behauptet, Stichproben veröffentlicht; keine Bestätigung.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://cyberthreatintelligence.net/ransomware-victim/selvicie-incransom-2026",
+    "https://hify.ai/radar/en/claim-inc-ransom-lists-geneva-private-bank-selvi-cie"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Collischan",
+   "land": "DE",
+   "status": "claim",
+   "datum": "2026-12-07",
+   "meta": "",
+   "text": "7.12. · Nürnberg · 10 GB behauptet.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://cyberthreatintelligence.net/ransomware-victim/collischan-gmbh-co-kg-lamashtu-2026"
+   ]
+  }
+ ],
+ "automatisch": [
+  {
+   "id": "a20261221-ikea",
+   "name": "Ikea",
+   "land": "AT",
+   "ort": null,
+   "datum": "2026-12-21",
+   "art": "Datenleck",
+   "medien": 33,
+   "schlagzeile": "Cyberangriff auf Ikea",
+   "quellen": [
+    "https://www.kosmo.at/ikea-kunden-in-oesterreich-vom-datenleck-betroffen/",
+    "https://www.5min.at/oesterreich/5202612211946/datenleck-bei-ikea-auch-oesterreichische-kunden-sind-betroffen/",
+    "https://www.salzburg24.at/news/oesterreich/datenleck-bei-ikea-trifft-kunden-in-oesterreich-was-betroffene-jetzt-wissen-muessen-art-348653",
+    "https://www.derwesten.de/verbraucher/datenleck-ikea-kunden-sicherheit-id302221719.html",
+    "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister"
+   ],
+   "erfasst": "2026-12-21T20:28Z"
+  }
+ ]
+}
