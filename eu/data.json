@@ -1,0 +1,757 @@
+{
+ "stand": "2026-12-21",
+ "faelle": [
+  {
+   "id": 1,
+   "name": "RESE (Syndicat Eau 17)",
+   "land": "FR",
+   "ort": "La Rochelle",
+   "lat": 46.16,
+   "lon": -1.15,
+   "datum": "2026-12-03",
+   "art": "Ransomware",
+   "branche": "Wasserversorgung",
+   "branche_en": "Water utility",
+   "status": "conf",
+   "text": "Die öffentliche Wasserregie RESE meldete am 3. Dezember einen Ransomware-Angriff (Gruppe „Booba“) mit Verschlüsselung der Systeme und Datenabfluss; ANSSI und CNIL wurden informiert. Trinkwasserproduktion und Abwasserbehandlung sind nicht betroffen, laut RESE sind Daten von 191.000 Abonnenten (u. a. Name, Adresse, IBAN) exponiert.",
+   "text_en": "The public water utility RESE reported a ransomware attack (group \"Booba\") on 3 December that encrypted its systems and involved data exfiltration; ANSSI and CNIL were notified. Drinking water production and wastewater treatment are unaffected; RESE says data of 191,000 subscribers (including name, address, IBAN) was exposed.",
+   "quellen": [
+    "https://www.eau17.fr/actualites/cyberattaque",
+    "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Direction générale du Trésor (Wirtschafts-/Finanzministerium)",
+   "land": "FR",
+   "ort": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "datum": "2026-12-10",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung",
+   "branche_en": "Public administration",
+   "status": "conf",
+   "text": "Das Ministerium bestätigte, dass ein Angreifer in der Nacht vom 9. auf den 10. Dezember eine kritische Schwachstelle in einer Microsoft-Anwendung ausnutzte und Zugriff auf das Informationssystem erhielt. Mehrere Dienste wurden vorsorglich abgeschaltet; Täter und Datenabfluss nicht genannt.",
+   "text_en": "The ministry confirmed that an attacker exploited a critical flaw in a Microsoft application overnight on 9–10 December and gained access to the directorate's information system. Several services were taken offline as a precaution; perpetrator and data exfiltration not stated.",
+   "quellen": [
+    "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "https://www.lesnumeriques.com/societe-numerique/cyberattaque-a-bercy-des-pirates-sont-entres-au-tresor-par-une-faille-microsoft-des-services-toujours-coupes-n269594.html"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Ardian",
+   "land": "FR",
+   "ort": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "datum": "2026-12-17",
+   "art": "Sonstiges",
+   "branche": "Finanzen / Vermögensverwaltung",
+   "branche_en": "Finance / asset management",
+   "status": "conf",
+   "text": "Ardian bestätigte einen „major cybersecurity incident“ in internen Systemen; die Plattform Trustview ist bis auf Weiteres nicht verfügbar. Eine Gruppe „WhiteArmor“ behauptet den Diebstahl von über 500 GB Daten, was nicht verifiziert ist.",
+   "text_en": "Ardian confirmed a \"major cybersecurity incident\" involving internal systems; its Trustview platform is unavailable until further notice. A group called \"WhiteArmor\" claims to have stolen more than 500 GB of data, which is unverified.",
+   "quellen": [
+    "https://live.euronext.com/en/financial-news/french-investment-manager-ardian-hit-major-cybersecurity-incident",
+    "https://www.streetinsider.com/Reuters/French+investment+manager+Ardian+hit+by+major+cybersecurity+incident/27488791.html"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Université de Bretagne Occidentale (UBO)",
+   "land": "FR",
+   "ort": "Brest",
+   "lat": 48.39,
+   "lon": -4.49,
+   "datum": "2026-12-07",
+   "art": "Datenleck",
+   "branche": "Hochschule",
+   "branche_en": "Higher education",
+   "status": "conf",
+   "text": "Die Universität erlitt in der Nacht zum 7. Dezember einen Cyberangriff, bei dem Verwaltungsdaten von 30.646 Studierenden und Beschäftigten (Namen, Kennungen, Uni-E-Mail-Adressen) abflossen; ANSSI und CNIL wurden eingeschaltet. Ein Akteur „Chimera“ reklamierte die Veröffentlichung in einem Forum, Einstieg laut Universität über ein vermutlich per Phishing kompromittiertes Konto.",
+   "text_en": "The university suffered a cyberattack overnight into 7 December in which administrative data of 30,646 students and staff (names, user IDs, university email addresses) leaked; ANSSI and CNIL were notified. An actor called \"Chimera\" claimed the publication on a forum, with entry via an account the university believes was phished.",
+   "quellen": [
+    "https://www.ici.fr/bretagne/finistere-29/brest/brest-l-universite-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-ont-fuite-8445103"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Renfe Viajeros",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-11",
+   "art": "Datenleck",
+   "branche": "Bahnverkehr",
+   "branche_en": "Rail transport",
+   "status": "conf",
+   "text": "Renfe bestätigte unbefugten Zugriff ab dem 11. Dezember (am 14. Dezember entdeckt) und den Abfluss von Nutzerdaten: E-Mail, Telefonnummer, Más-Renfe-Kartennummern und gehashte Passwörter. Bank- und Ausweisdaten sind laut Renfe nicht betroffen; CCN und Guardia Civil wurden informiert, Täter nicht genannt.",
+   "text_en": "Renfe confirmed unauthorised access starting 11 December (detected 14 December) and exfiltration of user data: email, phone number, Más Renfe card numbers and hashed passwords. Bank and ID data are not affected per Renfe; CCN and Guardia Civil were informed; perpetrator not stated.",
+   "quellen": [
+    "https://efe.com/economia/2026-12-18/renfe-ciberataque-viernes-robo-datos-usuarios/",
+    "https://therecord.media/eurostar-cyberattack-europe-trains"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Redsys",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-14",
+   "art": "Datenleck",
+   "branche": "Zahlungsdienstleister",
+   "branche_en": "Payment services",
+   "status": "conf",
+   "text": "Redsys bestätigte am 14. Dezember einen am 30. November neutralisierten Vorfall in einem Teil seines E-Commerce-Gateways; laut EFE waren rund 500.000 Karten (Nummer, CVV, Ablaufdatum, ohne Namen) betroffen. Redsys meldet bislang keinen damit verbundenen Betrug; die Verbraucherorganisation OCU kritisiert die späte Meldung.",
+   "text_en": "Redsys confirmed on 14 December an incident neutralised on 30 November in part of its e-commerce gateway; per EFE about 500,000 cards (number, CVV, expiry, no names) were affected. Redsys reports no related fraud so far; consumer group OCU criticises the late disclosure.",
+   "quellen": [
+    "https://efe.com/economia/2026-12-15/banca-vigila-monitoriza-tarjetas-potencialmente-afectadas-ciberataque-a-redsys/",
+    "https://es.euronews.com/2026/12/18/espana-sufre-una-oleada-de-ciberataques-los-expertos-alertan-contra-la-nueva-normalidad-de"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Aena",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-14",
+   "art": "Datenleck",
+   "branche": "Flughafenbetreiber",
+   "branche_en": "Airport operator",
+   "status": "conf",
+   "text": "Aena erfuhr am 14. Dezember von einem Sicherheitsvorfall: Ein externer Akteur griff unbefugt zu, Informationen aus mehreren Dokumentenablagen sind abgeflossen. Der Flughafenbetrieb ist laut Aena nicht beeinträchtigt; Polizei, AEPD, CCN-CERT und CNPIC wurden informiert, Umfang und Täter nicht genannt.",
+   "text_en": "Aena learned of a security incident on 14 December: an external actor gained unauthorised access and information from several document repositories leaked. Airport operations are unaffected per Aena; police, AEPD, CCN-CERT and CNPIC were informed; scope and perpetrator not stated.",
+   "quellen": [
+    "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
+    "https://efe.com/economia/2026-12-19/oleada-ciberataques-golpea-empresas-espanolas-2/"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Agencia Tributaria (Steuerbehörde)",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-04",
+   "art": "Datenleck",
+   "branche": "Steuerverwaltung",
+   "branche_en": "Tax administration",
+   "status": "conf",
+   "text": "Die Behörde meldete massenhafte unbefugte Abfragen vom 4. bis 9. Dezember über ein Hilfsformular zu Modell 289, bei denen mit mutmaßlich gestohlenen Zertifikaten von Sozialpartnern Namen zu Steuernummern (NIF) abgerufen wurden. Steuererklärungen, Konten und Passwörter waren laut Behörde nicht abrufbar.",
+   "text_en": "The agency reported mass unauthorised queries between 4 and 9 December via a help form for Model 289, using valid certificates of social collaborators that may have been stolen to retrieve names for tax IDs (NIF). Tax returns, bank accounts and passwords could not be accessed per the agency.",
+   "quellen": [
+    "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html",
+    "https://www.rtve.es/noticias/20261217/agencia-tributaria-ciberataque-consultar-nombres-contribuyentes/17365062.shtml"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Nuek (Zahlungsdienste von Indra/Minsait)",
+   "land": "ES",
+   "ort": "Alcobendas (Madrid)",
+   "lat": 40.55,
+   "lon": -3.64,
+   "datum": "2026-12-15",
+   "art": "Systemausfall",
+   "branche": "IT / Zahlungsplattform",
+   "branche_en": "IT / payment platform",
+   "status": "conf",
+   "text": "Indra meldete einen Cybersicherheitsvorfall auf Servern der Zahlungsplattform Nuek, der Dienste für mehrere Kunden beeinträchtigte; der Dienst wurde vorsorglich unterbrochen. Nach bisherigen Analysen gibt es keine Hinweise auf unbefugten Zugriff oder Datenabfluss, die meisten Dienste waren innerhalb von etwa 24 Stunden wiederhergestellt.",
+   "text_en": "Indra reported a cybersecurity incident on servers of the Nuek payment platform that affected services for several customers; the service was interrupted as a precaution. Analyses so far show no evidence of unauthorised access or data exfiltration, and services were largely restored within about 24 hours.",
+   "quellen": [
+    "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/",
+    "https://efe.com/economia/2026-12-19/oleada-ciberataques-golpea-empresas-espanolas-2/"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Dirección General de Tráfico (DGT)",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-21",
+   "art": "Systemausfall",
+   "branche": "Öffentliche Verwaltung / Verkehr",
+   "branche_en": "Public administration / traffic",
+   "status": "conf",
+   "text": "Die Verkehrsbehörde meldete am 21. Dezember einen Cybervorfall (gegen 16 Uhr entdeckt), der die App miDGT und die elektronische Amtsstelle einschränkt; die Plattformen wurden vorsorglich vom Netz genommen. Die DGT arbeitet mit CCN und COCS zusammen, Täter und Datenabfluss nicht genannt.",
+   "text_en": "The traffic authority reported a cyber incident on 21 December (detected around 4 pm) that limits the miDGT app and the electronic office; platforms were taken offline as a precaution. DGT is working with CCN and COCS; perpetrator and data exfiltration not stated.",
+   "quellen": [
+    "https://www.rtve.es/noticias/20261221/ciberataque-dgt-interrumpe-varios-servicios/17369599.shtml",
+    "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "HM Hospitales",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-12",
+   "art": "Datenleck",
+   "branche": "Gesundheitswesen (Klinikgruppe)",
+   "branche_en": "Healthcare (hospital group)",
+   "status": "conf",
+   "text": "HM Hospitales informierte Patienten am 12. Dezember über die unbefugte Veröffentlichung personenbezogener und medizinischer Daten im Internet (Name, DNI, Behandlungsdaten, Kontaktdaten); der Vorfall war dem Konzern am 4. Dezember bekannt geworden. Täter und Zahl der Betroffenen nicht genannt.",
+   "text_en": "HM Hospitales informed patients on 12 December about the unauthorised online publication of personal and medical data (name, DNI, care data, contact details); the group had learned of the incident on 4 December. Perpetrator and number of affected persons not stated.",
+   "quellen": [
+    "https://gal.galiciapress.es/artigo/sanidade/2026-12-12/6129820-hm-hospitales-avisa-seus-pacientes-dunha-filtracion-datos",
+    "https://www.epe.es/es/madrid/20261212/aviso-pacientes-hm-hospitales-grupo-137419351"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "GLS Spain",
+   "land": "ES",
+   "ort": "Barcelona",
+   "lat": 41.39,
+   "lon": 2.17,
+   "datum": "2026-12-18",
+   "art": "Datenleck",
+   "branche": "Logistik / Paketdienst",
+   "branche_en": "Logistics / parcel delivery",
+   "status": "conf",
+   "text": "GLS Spain bestätigte unbefugten Drittzugriff auf seine Kunden-Extranet-Plattform und den Abfluss von Namen, Adressen, E-Mail-Adressen und Telefonnummern von Lieferanten und Empfängern; die AEPD wurde informiert. Die Zahl der Betroffenen und der Täter wurden nicht genannt.",
+   "text_en": "GLS Spain confirmed unauthorised third-party access to its customer extranet platform and the exfiltration of names, postal addresses, emails and phone numbers of suppliers and recipients; the AEPD was notified. Number of affected persons and perpetrator not stated.",
+   "quellen": [
+    "https://forbes.es/ultima-hora/1093333/la-empresa-de-mensajeria-gls-sufre-un-ciberataque-que-expone-datos-personales-de-proveedores-y-destinatarios/",
+    "https://congresodiario.com/gls-spain-ciberataque-datos-clientes/"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Carrefour Belgium (Bonus Card)",
+   "land": "BE",
+   "ort": "Brüssel",
+   "lat": 50.85,
+   "lon": 4.35,
+   "datum": "2026-12-20",
+   "art": "Datenleck",
+   "branche": "Einzelhandel",
+   "branche_en": "Retail",
+   "status": "conf",
+   "text": "Carrefour bestätigte per Pressemitteilung unbefugten Zugriff auf ein System des Kundenprogramms Bonus Card; Namen, Adressen, Geburtsdaten, Telefonnummern, E-Mail-Adressen und Sprachpräferenz wurden möglicherweise kopiert. Bank-/Zahlungsdaten, Passwörter und Bonuspunkte sind laut Carrefour nicht betroffen, die Zahl der Betroffenen ist unklar.",
+   "text_en": "Carrefour confirmed in a press release unauthorised access to a Bonus Card loyalty system; names, addresses, dates of birth, phone numbers, emails and language preference may have been copied. Bank/payment data, passwords and bonus points are not affected per Carrefour; the number of affected customers is unclear.",
+   "quellen": [
+    "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/",
+    "https://support.carrefour.be/hc/fr/articles/54277313817233-Incident-de-s%C3%A9curit%C3%A9-informatique-du-20-12-26"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Argenta",
+   "land": "BE",
+   "ort": "Antwerpen",
+   "lat": 51.22,
+   "lon": 4.4,
+   "datum": "2026-12-18",
+   "art": "Datenleck",
+   "branche": "Bank",
+   "branche_en": "Banking",
+   "status": "conf",
+   "text": "Die Bank nahm nach einem Cyberangriff ihre öffentliche Website offline (seit Freitag 18. Dezember nicht erreichbar); Angreifer erlangten Zugriff auf Daten aus rund 3.000 Kontaktformularen. Internetbanking und App sind laut Argenta nicht betroffen; Täter nicht genannt.",
+   "text_en": "After a cyberattack the bank took its public website offline (unreachable since Friday 18 December); attackers accessed data from about 3,000 contact forms. Internet banking and app are not affected per Argenta; perpetrator not stated.",
+   "quellen": [
+    "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "bpost",
+   "land": "BE",
+   "ort": "Brüssel",
+   "lat": 50.85,
+   "lon": 4.35,
+   "datum": "2026-12-18",
+   "art": "Sonstiges",
+   "branche": "Post / Paketdienst",
+   "branche_en": "Postal / parcel services",
+   "status": "conf",
+   "text": "Bpost entdeckte am Abend des 18. Dezember verdächtige Aktivitäten, bei denen Unbefugte Zugriff auf bestimmte Plattformen erlangten; Shipping Manager, E-Shop und Mobile Post Card waren gestört. Ob Daten abgeflossen sind, wird laut Sprecher noch geprüft, Täter nicht genannt.",
+   "text_en": "Bpost detected suspicious activity on the evening of 18 December in which unauthorised parties gained access to certain platforms; Shipping Manager, the e-shop and mobile post card were disrupted. Whether data was taken is still under investigation per a spokesperson; perpetrator not stated.",
+   "quellen": [
+    "https://www.vrt.be/vrtnws/nl/2026/12/19/bpost-cyberbeveiligingsincident-technisch-incident-pakjes/",
+    "https://www.floh.solutions/kennis/nieuws/bpost-cyberincident-verzendlabels-postnl"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "FOD Financiën (Föderaler Finanzdienst)",
+   "land": "BE",
+   "ort": "Brüssel",
+   "lat": 50.85,
+   "lon": 4.35,
+   "datum": "2026-12-18",
+   "art": "Datenleck",
+   "branche": "Steuerverwaltung",
+   "branche_en": "Tax administration",
+   "status": "conf",
+   "text": "Der Finanzdienst bestätigte auf seiner Website einen Cyberangriff, bei dem Daten von rund 600.000 Belgiern (v. a. Namen und Postleitzahlen, teils Adressen und Kontonummern) abflossen. CCB, Datenschutzbehörde und Bundespolizei wurden informiert; Täter nicht genannt.",
+   "text_en": "The federal finance service confirmed on its website a cyberattack in which data of about 600,000 Belgians (mainly names and postal codes, in some cases addresses and bank account numbers) was taken. The CCB, the data protection authority and federal police were informed; perpetrator not stated.",
+   "quellen": [
+    "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
+    "https://www.hln.be/binnenland/fod-financien-slachtoffer-van-cyberaanval-persoonsgegevens-van-zon-600-000-belgen-buitgemaakt-ook-bankrekeningnummers~ae603d64/"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Orange Belgium (Marke Hey!)",
+   "land": "BE",
+   "ort": "Brüssel",
+   "lat": 50.85,
+   "lon": 4.35,
+   "datum": "2026-12-10",
+   "art": "Datenleck",
+   "branche": "Telekommunikation",
+   "branche_en": "Telecommunications",
+   "status": "conf",
+   "text": "Orange Belgium gab am 10. Dezember bekannt, dass Angreifer Daten von 29.946 Hey!-Kunden (Bestellungen 2021 bis Januar 2023) kopierten, darunter Namen, Geburtsdaten sowie Rijksregister- und Ausweisnummern. Das Unternehmen erstattete Anzeige; Täter nicht genannt.",
+   "text_en": "On 10 December Orange Belgium announced that attackers copied data of 29,946 Hey! customers (orders from 2021 to January 2023), including names, dates of birth, national register and ID card numbers. The company filed a complaint; perpetrator not stated.",
+   "quellen": [
+    "https://www.hln.be/binnenland/gegevens-van-30-000-klanten-van-hey-gestolen-bij-cyberaanval-telecomoperator-orange-waarschuwt-voor-phishing~a56a3a65/",
+    "https://belgium-now.com/2026/12/10/hackers-steal-data-hey-customers-orange-belgium/"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Université libre de Bruxelles (ULB)",
+   "land": "BE",
+   "ort": "Brüssel",
+   "lat": 50.85,
+   "lon": 4.35,
+   "datum": "2026-12-07",
+   "art": "Sonstiges",
+   "branche": "Hochschule",
+   "branche_en": "Higher education",
+   "status": "conf",
+   "text": "Die ULB meldete am 7. Dezember einen Cyberangriff, woraufhin die Mehrheit der IT-Dienste vorsorglich abgeschaltet wurde; Microsoft-Suite und Mail blieben erreichbar. Die Wiederherstellung läuft schrittweise mit dem CCB, Passwörter mussten zurückgesetzt werden; Täter und Datenabfluss sind nicht öffentlich bestätigt.",
+   "text_en": "ULB reported a cyberattack on 7 December, after which most IT services were shut down as a precaution; the Microsoft suite and email stayed available. Restoration is under way in stages with the CCB and passwords had to be reset; perpetrator and data theft are not publicly confirmed.",
+   "quellen": [
+    "https://www.udec.be/lulb-victime-dune-cyberattaque-rtbf-actus/",
+    "https://www.prodpress.eu/cyberattaque-ulb-bruxelles-8-decembre-2026/"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Orlen",
+   "land": "PL",
+   "ort": "Płock",
+   "lat": 52.55,
+   "lon": 19.71,
+   "datum": "2026-12-17",
+   "art": "Ransomware",
+   "branche": "Energie / Mineralöl",
+   "branche_en": "Energy / oil & gas",
+   "status": "conf",
+   "text": "Orlen bestätigte einen schweren Cyberangriff, der Kartenzahlungen an Tankstellen und den Gashandel an der Warschauer Börse beeinträchtigte und Tankstellen in Litauen und der Slowakei sowie Großhandelsaufträge in Tschechien (Unipetrol) betraf. Digitalminister Gawkowski bestätigte den Einsatz von Ransomware; ein Russland-Bezug wird vom Unternehmen vermutet, ist aber nicht belegt.",
+   "text_en": "Orlen confirmed a major cyberattack that disrupted card payments at fuel stations and gas trading on the Polish Power Exchange and affected stations in Lithuania and Slovakia and wholesale orders in the Czech Republic (Unipetrol). Digital Affairs Minister Gawkowski confirmed ransomware was used; the company suspects Russian involvement, which is not established.",
+   "quellen": [
+    "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Tauron Sprzedaż / Tauron Sprzedaż GZE",
+   "land": "PL",
+   "ort": "Katowice",
+   "lat": 50.26,
+   "lon": 19.02,
+   "datum": "2026-12-17",
+   "art": "Datenleck",
+   "branche": "Energieversorger",
+   "branche_en": "Energy utility",
+   "status": "conf",
+   "text": "Tauron meldete einen Cybersicherheitsvorfall bei zwei Vertriebsgesellschaften; es könnten personenbezogene Daten einer „erheblichen Kundenbasis“ unbefugt erlangt worden sein. CSIRT und UODO wurden informiert, Tauron empfiehlt die PESEL-Sperre; Umfang und Täter nicht genannt.",
+   "text_en": "Tauron reported a cybersecurity incident at two sales subsidiaries; personal data of a \"significant customer base\" may have been obtained without authorisation. CSIRT and UODO were notified and Tauron recommends restricting the PESEL number; scope and perpetrator not stated.",
+   "quellen": [
+    "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
+    "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Vienna Life (Polen)",
+   "land": "PL",
+   "ort": "Warschau",
+   "lat": 52.23,
+   "lon": 21.01,
+   "datum": "2026-12-08",
+   "art": "Datenleck",
+   "branche": "Versicherung",
+   "branche_en": "Insurance",
+   "status": "conf",
+   "text": "Der Lebensversicherer bestätigte am 8. Dezember einen Cyberangriff, bei dem Kundendaten (Name, PESEL, Geburtsdatum, Ausweisnummer, Telefon, E-Mail) offengelegt und im Internet veröffentlicht wurden; der Vorfall wurde als schwerwiegend nach DORA eingestuft. Zahl der Betroffenen und Täter nicht genannt.",
+   "text_en": "The life insurer confirmed a cyberattack on 8 December in which customer data (name, PESEL, date of birth, ID number, phone, email) was exposed and published online; the incident was classified as major under DORA. Number of affected persons and perpetrator not stated.",
+   "quellen": [
+    "https://viennalife.pl/incydent-bezpieczenstwa/",
+    "https://biznes.wprost.pl/technologie/cyberbezpieczenstwo/12533986/cyberatak-na-vienna-life-wyciekly-dane-osobowe-klientow.html"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "AmRest (KFC/Pizza Hut Polen) über Lieferdienst Stuart Polska",
+   "land": "PL",
+   "ort": "Wrocław",
+   "lat": 51.11,
+   "lon": 17.04,
+   "datum": "2026-12-07",
+   "art": "Datenleck",
+   "branche": "Gastronomie / Lieferdienst",
+   "branche_en": "Restaurants / delivery",
+   "status": "conf",
+   "text": "AmRest informierte Kunden über eine Datenschutzverletzung beim Lieferdienstleister Stuart Polska; betroffen sind Bestellungen vom 5. Dezember 2025 bis 6. Dezember 2026 mit Namen, Lieferadressen, Telefonnummern und E-Mail-Adressen. Täter und Zahl der Betroffenen nicht genannt.",
+   "text_en": "AmRest informed customers of a data breach at delivery provider Stuart Polska; it concerns orders from 5 December 2025 to 6 December 2026 with names, delivery addresses, phone numbers and email addresses. Perpetrator and number of affected persons not stated.",
+   "quellen": [
+    "https://www.horecatrends.pl/gastronomia/114/wyciek_danych_w_branzy_gastronomicznej_amrest_informuje_klientow,97172.html",
+    "https://www.instalki.pl/news/bezpieczenstwo/amrest-stuart-wyciek-danych/"
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Polismyndigheten (Systemlieferant des Eftersöksjägare-Registers)",
+   "land": "SE",
+   "ort": "Stockholm",
+   "lat": 59.33,
+   "lon": 18.07,
+   "datum": "2026-12-18",
+   "art": "Ransomware",
+   "branche": "Polizei / öffentliche Verwaltung",
+   "branche_en": "Police / public administration",
+   "status": "conf",
+   "text": "Die Polizei meldete eine vermutete Ransomware-Attacke bei einem externen Systemlieferanten des nationalen Registers der Nachsuchejäger; verschlüsselte Dateien wurden bei der Behebung einer Schwachstelle entdeckt. Ein Datendiebstahl ist nicht auszuschließen, die IMY wurde informiert und betroffene Jäger per E-Mail kontaktiert; Täter nicht genannt.",
+   "text_en": "The police reported a suspected ransomware attack at an external system supplier of the national register of search hunters; encrypted files were found while fixing a vulnerability. Data theft cannot be ruled out, IMY was notified and affected hunters were emailed; perpetrator not stated.",
+   "quellen": [
+    "https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/",
+    "https://www.svt.se/nyheter/inrikes/cyberattack-mot-polisen-jaktregistret-kan-ha-lackt"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "CPR-Register (Zentrales Personenregister)",
+   "land": "DK",
+   "ort": "Kopenhagen",
+   "lat": 55.68,
+   "lon": 12.57,
+   "datum": "2026-12-12",
+   "art": "Datenleck",
+   "branche": "Öffentliche Verwaltung",
+   "branche_en": "Public administration",
+   "status": "conf",
+   "text": "Das Ministerium meldete einen massiven Angriff auf das CPR-System in der Nacht zum 12. Dezember; Unbefugte erlangten Name, Adresse und CPR-Nummer von rund 250 Personen, bevor neue Schutzmaßnahmen den Angriff stoppten. Es ist laut Ministerium der dritte Angriff in vier Monaten, Teile des Systems wurden vorübergehend für einige Firmen abgeschaltet.",
+   "text_en": "The ministry reported a massive attack on the CPR system overnight into 12 December; unauthorised parties obtained name, address and CPR number of about 250 people before new safeguards stopped the attack. It is the third attack in four months per the ministry, and parts of the system were temporarily shut down for some companies.",
+   "quellen": [
+    "https://fudm.dk/aktuelt/pressemeddelelser/2026/december/massivt-angreb-paa-cpr-stoppet-i-weekenden/",
+    "https://www.avisen.dk/nyt-angreb-paa-cpr-systemet-gav-adgang-til-250-perso_846060.aspx"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "H. Lundbeck A/S",
+   "land": "DK",
+   "ort": "Valby (Kopenhagen)",
+   "lat": 55.66,
+   "lon": 12.52,
+   "datum": "2026-12-16",
+   "art": "Datenleck",
+   "branche": "Pharma",
+   "branche_en": "Pharmaceuticals",
+   "status": "media",
+   "text": "Die Gruppe Tempest listete Lundbeck am 16. Dezember auf ihrer Leak-Seite und behauptet, eine Azure-Storage-Exportdatei mit 647 Dateien (u. a. Mitgliedsdaten, Passwörter/Hashes) zu besitzen. Eine Bestätigung durch Lundbeck liegt in den abgerufenen Quellen nicht vor.",
+   "text_en": "The group Tempest listed Lundbeck on its leak site on 16 December and claims to hold an Azure Storage export of 647 files (including membership data, passwords/hashes). No confirmation from Lundbeck appears in the sources retrieved.",
+   "quellen": [
+    "https://socradar.io/data-breach/lundbeck-h-lundbeck-as/",
+    "https://skylancesecurity.com/es/briefings/global-2026-12-16-lundbeck-data-leak"
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Generalsekretariat für Informationssysteme und digitale Verwaltung (GGPS)",
+   "land": "GR",
+   "ort": "Athen",
+   "lat": 37.98,
+   "lon": 23.73,
+   "datum": "2026-12-04",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung / IT",
+   "branche_en": "Public administration / IT",
+   "status": "conf",
+   "text": "Das Ministerium für Digitale Verwaltung bestätigte einen Cyberangriff auf Systeme des Generalsekretariats (Morgen des 4. Dezember); Ermittlungen laufen mit der Nationalen Cybersicherheitsbehörde. Hinweise auf einen Datenabfluss gibt es laut Behörden nicht, die Herkunft ist unbekannt (Medien nennen DDoS-Merkmale, nicht amtlich bestätigt).",
+   "text_en": "The Ministry of Digital Governance confirmed a cyberattack on systems of the General Secretariat (morning of 4 December); investigations are under way with the National Cybersecurity Authority. Officials report no indication of data leakage and the origin is unknown (media cite DDoS characteristics, not officially confirmed).",
+   "quellen": [
+    "https://gr.euronews.com/2026/12/04/ellada-kybernoepithesh-sth-genikh-grammateia-plhroforiakwn-systhmatwn",
+    "https://newpost.gr/eidiseis/kyvernoepithesi-sti-ggps-den-yparchei-diarroi-dedomenon-chreiazetai-na-allaxoyme-amesa-toys-kodikoys-taxisnet/"
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Innenministerium der Tschechischen Republik",
+   "land": "CZ",
+   "ort": "Prag",
+   "lat": 50.08,
+   "lon": 14.44,
+   "datum": "2026-12-10",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung",
+   "branche_en": "Public administration",
+   "status": "conf",
+   "text": "Das Ministerium meldete am 10. Dezember einen Cyberangriff und trennte seine Systeme vom Netz; Portál občana, Portál veřejné správy und eDoklady sowie Webseiten von Polizei und Feuerwehr waren nicht erreichbar. Die Herkunft ist laut Minister nicht bestätigt; der Angriff zielte laut Ministerium nicht auf Basisregister.",
+   "text_en": "The ministry reported a cyberattack on 10 December and disconnected its systems; the citizen portal, the public administration portal and eDoklady as well as police and fire service websites were unavailable. The origin is unconfirmed per the minister; the ministry says the attack did not target core registers.",
+   "quellen": [
+    "https://www.aktualnosti.cz/ministerstvo-vnitra-kyberneticky-utok-edoklady/",
+    "https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-technicky-souhrn/"
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Caixa Geral de Depósitos (CGD)",
+   "land": "PT",
+   "ort": "Lissabon",
+   "lat": 38.72,
+   "lon": -9.14,
+   "datum": "2026-12-20",
+   "art": "Systemausfall",
+   "branche": "Bank",
+   "branche_en": "Banking",
+   "status": "conf",
+   "text": "Die staatliche Bank bestätigte einen am 20. Dezember von internen Sicherheitssystemen erkannten Cyberangriff (unbefugter Zugriff) und setzte Website und App vorsorglich aus; Geldautomaten und Kartenzahlungen funktionieren. Laut CGD und der Behörde CNCS gibt es keine Hinweise auf Datenmissbrauch oder Kontozugriffe.",
+   "text_en": "The state-owned bank confirmed a cyberattack (unauthorised access) detected by internal security systems on 20 December and suspended its website and app as a precaution; ATMs and card payments work. According to CGD and the CNCS authority there is no evidence of data misuse or account access.",
+   "quellen": [
+    "https://www.tsf.pt/economia/artigo/cgd-alvo-de-ciberataque-suspenso-acesso-ao-site-e-aplicacao/18161256",
+    "https://cincodias.elpais.com/companias/2026-12-21/el-mayor-banco-de-portugal-caixa-geral-de-depositos-suspende-toda-su-operativa-online-por-un-ciberataque.html"
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Ryanair (Datenleck beim Zahlungsdienstleister APEXX)",
+   "land": "IE",
+   "ort": "Dublin",
+   "lat": 53.35,
+   "lon": -6.26,
+   "datum": "2026-12-11",
+   "art": "Datenleck",
+   "branche": "Luftfahrt",
+   "branche_en": "Aviation",
+   "status": "conf",
+   "text": "Ryanair bestätigte, dass durch einen Datenvorfall beim Zahlungsdienstleister APEXX Daten von rund 500.000 Kunden betroffen sind; die eigenen IT-Systeme waren laut Ryanair nicht betroffen und es wurden keine Zahlungsdaten preisgegeben. Betroffene werden informiert, APEXX verarbeitet vorerst keine Ryanair-Zahlungen.",
+   "text_en": "Ryanair confirmed that a data incident at payment provider APEXX affected data of about 500,000 customers; its own IT systems were not affected and no payment data was exposed per Ryanair. Affected customers are being notified and APEXX is not processing Ryanair payments for now.",
+   "quellen": [
+    "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
+    "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Big Red Cloud",
+   "land": "IE",
+   "ort": "Dublin",
+   "lat": 53.35,
+   "lon": -6.26,
+   "datum": "2026-12-04",
+   "art": "Datenleck",
+   "branche": "Software / Buchhaltung",
+   "branche_en": "Software / accounting",
+   "status": "conf",
+   "text": "Der Anbieter von Cloud-Buchhaltungssoftware bestätigte, dass eine unbefugte Drittpartei am 4. Dezember auf Systeme zugriff und Buchhaltungs- und Kontaktdaten „vieler“ Kunden einsah. Keine Karten-Daten betroffen; Gardaí, NCSC und Data Protection Commission wurden informiert, Täter nicht genannt.",
+   "text_en": "The cloud accounting software provider confirmed that an unauthorised third party accessed its systems on 4 December and viewed accounting records and contact details of \"many\" customers. No card data was affected; Gardaí, the NCSC and the Data Protection Commission were notified; perpetrator not stated.",
+   "quellen": [
+    "https://localnews.ie/national/2026-12-07-big-red-cloud-data-breach-customers-records-accessed/"
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Hostelworld",
+   "land": "IE",
+   "ort": "Dublin",
+   "lat": 53.35,
+   "lon": -6.26,
+   "datum": "2026-12-10",
+   "art": "Datenleck",
+   "branche": "Online-Reiseportal",
+   "branche_en": "Online travel platform",
+   "status": "conf",
+   "text": "Hostelworld bestätigte, dass ein Dritter am 10. Dezember eine Schwachstelle in Buchungssystemen ausnutzte; exponiert waren Namen, E-Mail-Adressen, Telefonnummern, Buchungsdaten und Unterkunftsdetails. Kunden erhielten danach Betrugsnachrichten per WhatsApp; offizielle Zahlen liegen nicht vor.",
+   "text_en": "Hostelworld confirmed that a third party exploited a vulnerability in its booking systems on 10 December; names, email addresses, phone numbers, booking dates and property details were exposed. Customers subsequently received scam messages via WhatsApp; no official figures were published.",
+   "quellen": [
+    "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+    "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Booking.com (Identitätsprüf-Dienstleister)",
+   "land": "NL",
+   "ort": "Amsterdam",
+   "lat": 52.37,
+   "lon": 4.9,
+   "datum": "2026-12-17",
+   "art": "Datenleck",
+   "branche": "Online-Reiseportal",
+   "branche_en": "Online travel platform",
+   "status": "conf",
+   "text": "Booking.com bestätigte per Benachrichtigung, dass bei einem externen Identitätsverifizierungs-Dienstleister Daten aus Ausweisdokumenten, Verifizierungsbilder und Prüfergebnisse offengelegt wurden. Die eigenen Systeme sind laut Booking.com nicht betroffen; Anbieter und Zahl der Betroffenen nicht genannt.",
+   "text_en": "Booking.com confirmed in customer notices that data from ID documents, verification images and verification results was exposed at an external identity-verification provider. Its own systems are not affected per Booking.com; provider and number of affected persons not named.",
+   "quellen": [
+    "https://tech.yahoo.com/cybersecurity/articles/booking-com-says-third-party-162500800.html",
+    "https://www.mcafee.com/blogs/security-news/booking-com-data-breach/"
+   ]
+  },
+  {
+   "id": 33,
+   "name": "VodafoneZiggo (Partner Frontwave)",
+   "land": "NL",
+   "ort": "Utrecht",
+   "lat": 52.09,
+   "lon": 5.12,
+   "datum": "2026-12-16",
+   "art": "Datenleck",
+   "branche": "Telekommunikation",
+   "branche_en": "Telecommunications",
+   "status": "conf",
+   "text": "Bei einem Cyberangriff auf den Webshop-Partner Frontwave wurden Daten von rund 148.000 VodafoneZiggo-Kunden kopiert (Namen, E-Mail-Adressen, teils Handynummern, Kunden- und Vouchernummern). Passwörter, Adress- und Bankdaten sind laut VodafoneZiggo nicht betroffen.",
+   "text_en": "A cyberattack on webshop partner Frontwave led to the copying of data of about 148,000 VodafoneZiggo customers (names, email addresses, some mobile numbers, customer and voucher numbers). Passwords, address and bank data are not affected per VodafoneZiggo.",
+   "quellen": [
+    "https://dataleaks.org/2026/12/17/vodafoneziggo-datalek-bij-frontwave-raakt-148-000-klanten/",
+    "https://opgelicht.avrotros.nl/nieuws/datalek-treft-148000-klanten-van-vodafoneziggo-pas-op-voor-phishing-en-neptelefoontjes-20712"
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Administration du cadastre et de la topographie (ACT)",
+   "land": "LU",
+   "ort": "Luxemburg",
+   "lat": 49.61,
+   "lon": 6.13,
+   "datum": "2026-12-21",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung / Katasteramt",
+   "branche_en": "Public administration / land registry",
+   "status": "conf",
+   "text": "Die Behörden bestätigten, dass in der Nacht vom 20. auf den 21. Dezember mehrere Server der Katasterverwaltung kompromittiert wurden; alle digitalen Dienste inklusive Geoportal wurden vorsorglich abgeschaltet. Ob Daten betroffen sind, wird untersucht; ein Datenabfluss ist nicht bestätigt, Täter nicht genannt.",
+   "text_en": "Authorities confirmed that several servers of the land registry and topography administration were compromised overnight 20–21 December; all digital services including the national Geoportal were taken offline as a precaution. Whether data was affected is under investigation; no data leak is confirmed; perpetrator not stated.",
+   "quellen": [
+    "https://today.rtl.lu/news/luxembourg/new-cyberattack-hits-public-administration-in-luxembourg-1899187117"
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Inspection générale de la sécurité sociale (IGSS)",
+   "land": "LU",
+   "ort": "Luxemburg",
+   "lat": 49.61,
+   "lon": 6.13,
+   "datum": "2026-12-09",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung / Sozialversicherung",
+   "branche_en": "Public administration / social security",
+   "status": "conf",
+   "text": "Laut der Cyber Risk Evaluation Cell nutzte ein Angreifer am Abend des 9. Dezember die Schwachstelle NemesIIS, um einen internetfähigen IGSS-Server zu kompromittieren und von dort auf weitere Server der Verwaltung zuzugreifen. GOVCERT, CTIE und IGSS isolierten die betroffenen Systeme und installierten sie neu; Täter und Datenabfluss nicht genannt.",
+   "text_en": "According to the Cyber Risk Evaluation Cell, an attacker exploited the NemesIIS vulnerability on the evening of 9 December to compromise an internet-facing IGSS server and from there reach other administration servers. GOVCERT, CTIE and IGSS isolated the affected systems and reinstalled them; perpetrator and data exfiltration not stated.",
+   "quellen": [
+    "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html"
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Up România",
+   "land": "RO",
+   "ort": "Bukarest",
+   "lat": 44.43,
+   "lon": 26.1,
+   "datum": "2026-12-17",
+   "art": "Ransomware",
+   "branche": "Dienstleistung (Gutscheine/Benefits)",
+   "branche_en": "Services (vouchers/benefits)",
+   "status": "conf",
+   "text": "Up România gab am 17. Dezember bekannt, dass ein externer Cyberangriff auf einen Server und mehrere Rechner zur Verschlüsselung von Dateien führte und Daten von Mitarbeitern von Partnerfirmen (Namen, CNP) abgerufen worden sein könnten. Das Unternehmen informierte die Datenschutzbehörde und erstattete Anzeige; Täter nicht genannt.",
+   "text_en": "Up România announced on 17 December that an external cyberattack on a server and several workstations led to the encryption of files and may have allowed access to data of partner companies' employees (names, CNP). The company notified the data protection authority and filed a criminal complaint; perpetrator not stated.",
+   "quellen": [
+    "https://business24.ro/atac-cibernetic/expunere-date-personale-angajati-parteneri-up-romania-1678447"
+   ]
+  },
+  {
+   "id": 37,
+   "name": "IRCCS Ospedale San Raffaele / Poliambulatori Punti RAF (Gruppo San Donato)",
+   "land": "IT",
+   "ort": "Mailand",
+   "lat": 45.46,
+   "lon": 9.19,
+   "datum": "2026-12-16",
+   "art": "Ransomware",
+   "branche": "Gesundheitswesen",
+   "branche_en": "Healthcare",
+   "status": "part",
+   "text": "Die Gruppe Anubis reklamierte am 16. Dezember den Diebstahl von rund 9.500 Dokumenten (1,68 GB, v. a. Befunde). Das San Raffaele erklärte, nach ersten Prüfungen seien die Systeme der Punti-RAF-Ambulatorien betroffen, nicht die des Krankenhauses; Prüfungen laufen mit ACN und Region Lombardei.",
+   "text_en": "The group Anubis claimed on 16 December the theft of about 9,500 documents (1.68 GB, mainly medical reports). San Raffaele said initial checks indicate the systems of the Punti RAF outpatient clinics were affected, not the hospital's; checks are ongoing with ACN and the Lombardy region.",
+   "quellen": [
+    "https://www.radiopopolare.it/attacco-cybercriminale-al-san-raffaele-rivendicato-nel-dark-web-il-furto-dati-di-oltre-9-500-pazienti",
+    "https://theartofservice.com/72-hours/incidents/it-punti-raf-gruppo-san-donato-anubis-patient-records-claim-2026-12"
+   ]
+  },
+  {
+   "id": 38,
+   "name": "ex ASL 2 Savonese / ATS Liguria – Area 2",
+   "land": "IT",
+   "ort": "Savona",
+   "lat": 44.31,
+   "lon": 8.48,
+   "datum": "2026-12-09",
+   "art": "Ransomware",
+   "branche": "Gesundheitswesen",
+   "branche_en": "Healthcare",
+   "status": "part",
+   "text": "Die Gruppe Rhysida reklamierte am 9. Dezember den Diebstahl von rund 2,5 Millionen DICOM-Objekten (ca. 193.000 Untersuchungen); die Authentizität ist nicht bestätigt. Liguria Digitale bestätigte laut der abgerufenen Quelle den Zugriff auf das PACS-System im Rechenzentrum der früheren ASL.",
+   "text_en": "The group Rhysida claimed on 9 December to have stolen about 2.5 million DICOM objects (approx. 193,000 examinations); authenticity is not confirmed. According to the source retrieved, Liguria Digitale confirmed access to the PACS system in the former ASL's data centre.",
+   "quellen": [
+    "https://nakedpact.com/it/blog/asl-savona-sotto-attacco-ransomware-193mila-referti-medici-a-rischio"
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Wizz Air",
+   "land": "HU",
+   "ort": "Budapest",
+   "lat": 47.5,
+   "lon": 19.04,
+   "datum": "2026-12-10",
+   "art": "Datenleck",
+   "branche": "Luftfahrt",
+   "branche_en": "Aviation",
+   "status": "conf",
+   "text": "Wizz Air stellte am 10. Dezember unbefugten Zugriff auf mehrere Kundenkonten fest; erlangt wurden E-Mail-Adressen und Passwort-Hashes, keine Zahlungsdaten. Die Behörde NAIH wurde informiert; Zahl der Konten und Täter nicht genannt.",
+   "text_en": "Wizz Air identified unauthorised access to several customer accounts on 10 December; email addresses and password hashes were obtained, no payment data. The authority NAIH was informed; number of accounts and perpetrator not stated.",
+   "quellen": [
+    "https://smtpedia.com/wizz-air-breach-customer-emails-password-hashes/",
+    "https://travelprnews.com/article/wizz-air-urges-password-changes-after-customer-emails-and-password-hashes-exposed/"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Registrų centras / öffentlicher Sektor Litauens (NemesisIIS-Welle)",
+   "land": "LT",
+   "ort": "Vilnius",
+   "lat": 54.69,
+   "lon": 25.28,
+   "datum": "2026-12-17",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung",
+   "branche_en": "Public administration",
+   "status": "conf",
+   "text": "Nach NKSC-Angaben wurden in Litauen 16 Cybersicherheitsvorfälle im Zusammenhang mit der Microsoft-Schwachstelle NemesisIIS erfasst, 9 davon im öffentlichen Sektor. Das Registrų centras sperrte vorsorglich den Zugriff von sechs Kommunen, zwei Polikliniken und dem Kulturerbe-Departement auf Registerdaten; Datenabfluss und Täter nicht genannt.",
+   "text_en": "According to the NKSC, 16 cybersecurity incidents linked to the Microsoft vulnerability NemesisIIS were recorded in Lithuania, 9 of them in the public sector. The Centre of Registers preventively blocked access to register data for six municipalities, two polyclinics and the Cultural Heritage Department; data exfiltration and perpetrator not stated.",
+   "quellen": [
+    "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3148116/po-zinios-apie-16-incidentu-rc-sustabde-9-istaigu-prieiga-prie-sistemu-duomenu",
+    "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/18/news/registru-centras-laikinai-sustabde-devyniu-istaigu-prieiga-prie-sistemu-duomenu-45426357"
+   ]
+  }
+ ]
+}
