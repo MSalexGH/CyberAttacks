@@ -2,7 +2,7 @@ name: Wochen-Kandidaten
 
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "0 6 * * 1,4"
   workflow_dispatch:
 
 permissions:
@@ -18,14 +18,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Kandidaten sammeln
-        run: python tools/kandidaten.py --days 8 --out kandidaten.md
+        run: python tools/kandidaten.py --days 5 --out kandidaten.md
       - name: Issue anlegen
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -s kandidaten.md ]; then
             gh label create kandidaten --color 0366d6 --description "Woechentliche ungepruefte Kandidaten" || true
-            title="Wochen-Kandidaten KW $(date +%V)/$(date +%G)"
+            title="Kandidaten $(date +%d.%m.%Y) (KW $(date +%V))"
             gh issue create --title "$title" --label kandidaten --body-file kandidaten.md
           else
             echo "Keine Kandidaten, kein Issue."
