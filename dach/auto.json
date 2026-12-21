@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-21T20:28Z",
+ "stand": "2026-12-21T20:32Z",
  "faelle": [
   {
    "id": "a20261221-ikea",
@@ -19,6 +19,22 @@
     "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister"
    ],
    "erfasst": "2026-12-21T20:28Z"
+  },
+  {
+   "id": "a20261220-lmu",
+   "name": "LMU",
+   "land": "DE",
+   "ort": "München",
+   "datum": "2026-12-20",
+   "art": "Datenleck",
+   "medien": 6,
+   "schlagzeile": "Hackerangriff auf die LMU: Cyberkriminelle nutzen unbekannte Schwachstelle aus",
+   "quellen": [
+    "https://www.tz.de/muenchen/lmu-muenchen-sicherheitsluecke-bei-600-000-datensaetzen-entdeckt-94649472.html",
+    "https://www.sueddeutsche.de/muenchen/hackerangriff-lmu-muenchen-datensicherheit-bericht-wissenschaftsministerium-li.3599518",
+    "https://www.abendzeitung-muenchen.de/muenchen/lmu-hackerangriff-haengt-wohl-mit-softwareluecke-zusammen-art-1180959"
+   ],
+   "erfasst": "2026-12-21T20:32Z"
   }
  ]
 }
