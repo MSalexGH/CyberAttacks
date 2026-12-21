@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Prüfschranke vor jeder automatischen Veröffentlichung.
+
+Prüft dach/auto.json und dach/data.json. Exit 0 = alles in Ordnung, Exit 1 = nicht veröffentlichen.
+Aufruf: python tools/check.py
+"""
+import datetime as dt
+import json
+import pathlib
+import re
+import subprocess
+import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import auto_update as au  # noqa: E402
+import export_data as ex  # noqa: E402
+
+ROOT = ex.ROOT
+fehler = []
+
+
+def fail(msg):
+    fehler.append(msg)
+
+
+def main():
+    page = ex.INDEX.read_text(encoding="utf-8")
+    n_artikel = len(re.findall(r'<article class="case', page))
+    if n_artikel < 62:
+        fail(f"index.html enthält nur {n_artikel} Fälle (erwartet mindestens 62)")
+
+    try:
+        diff = subprocess.run(
+            ["git", "-C", str(ROOT), "diff", "--quiet", "--", "dach/index.html", "dach/poster"],
+            capture_output=True,
+        )
+        if diff.returncode not in (0, 1):
+            pass
+        elif diff.returncode == 1 and "--erlaube-index" not in sys.argv:
+            fail("dach/index.html oder dach/poster wurde im Lauf verändert (die Automatik darf das nicht)")
+    except FileNotFoundError:
+        pass
+
+    try:
+        auto = json.loads(ex.AUTO.read_text(encoding="utf-8")) if ex.AUTO.exists() else {"faelle": []}
+    except ValueError as exc:
+        fail(f"auto.json ist kein gültiges JSON: {exc}")
+        auto = {"faelle": []}
+
+    qs = " ".join(re.findall(r'data-q="([^"]*)"', page)).lower()
+    ids, keys = set(), set()
+    faelle = auto.get("faelle", [])
+    if len(faelle) > 200:
+        fail("auto.json enthält mehr als 200 Fälle")
+    for f in faelle:
+        n = f.get("name", "")
+        pre = f"{n or '?'}: "
+        if not isinstance(n, str) or not (3 <= len(n) <= 60):
+            fail(pre + "Name fehlt oder hat unplausible Länge")
+            continue
+        if n.lower() in au.GENERISCH or (len(n.split()) == 1 and au.GENERISCH_ENDUNG.search(n)):
+            fail(pre + "Name ist ein Sammelbegriff")
+        if f.get("land") not in ("AT", "DE", "CH"):
+            fail(pre + "Land ungültig")
+        try:
+            d = dt.date.fromisoformat(f.get("datum", ""))
+            if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=130):
+                fail(pre + "Datum unplausibel")
+        except ValueError:
+            fail(pre + "Datum ungültig")
+        q = f.get("quellen", [])
+        doms = {au.domain(u) for u in q if isinstance(u, str) and u.startswith("https://")}
+        if len(doms) < 3:
+            fail(pre + "weniger als 3 https-Quellen verschiedener Domains")
+        if f.get("id") in ids:
+            fail(pre + "doppelte ID")
+        ids.add(f.get("id"))
+        k = au.schluessel(n)
+        if k in keys:
+            fail(pre + "doppelter Name")
+        keys.add(k)
+        if re.search(r"(?<![a-z0-9äöüß])" + re.escape(k) + r"(?![a-z0-9äöüß])", qs):
+            fail(pre + "steht schon im geprüften Dashboard")
+        if not isinstance(f.get("medien"), int) or f["medien"] < 3:
+            fail(pre + "weniger als 3 Medien")
+        if not f.get("art"):
+            fail(pre + "Art fehlt")
+
+    data = ex.bauen()
+    if len(data["geprueft"]) != n_artikel:
+        fail("data.json: Zahl der geprüften Fälle passt nicht zu index.html")
+    for g in data["geprueft"]:
+        if g["status"] not in ("conf", "part", "claim") or not g["quellen"] or g["land"] not in ("AT", "DE", "CH"):
+            fail(f"geprüfter Fall {g['id']} unvollständig")
+
+    if fehler:
+        print("PRÜFUNG NICHT BESTANDEN:")
+        for m in fehler:
+            print(" -", m)
+        return 1
+    print(f"Prüfung bestanden: {n_artikel} geprüfte Fälle, {len(faelle)} automatisch erfasste Fälle.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
