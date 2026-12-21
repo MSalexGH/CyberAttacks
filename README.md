@@ -1,8 +1,15 @@
-# Cyber-Angriffe in DACH · Dezember 2026
+﻿# CyberAttacks
 
-Interaktives Lagebild (DE/EN, hell/dunkel, Zoom) zu Cyber-Angriffen in Deutschland, Österreich und der Schweiz, Stand 21.12.2026 (5. Prüfrunde).
+Lagebilder und Dashboards zu Cyber-Angriffen.
 
-- Dashboard: `index.html` (eine Datei, keine externen Abhängigkeiten)
-- Poster: `poster/` (Übersicht 16:9 und Detail-Querformat als PNG und PDF)
+## Inhalt
 
-Alle Angaben ohne Gewähr; Quellen sind je Fall im Dashboard verlinkt.
+| Projekt | Live | Beschreibung |
+|---|---|---|
+| DACH · Dezember 2026 | https://msalexgh.github.io/CyberAttacks/dach/ | Interaktives Dashboard (DE/EN, Hell/Dunkel, Zoom), 62 Fälle, Länderwertung |
+
+Grafiken (PNG/PDF/HTML) liegen unter `dach/poster/`:
+- `dach-dezember-2026-uebersicht-16x9` – Übersicht im 16:9-Format
+- `dach-dezember-2026-detail-querformat` – Detailansicht im Querformat
+
+Stand der DACH-Auswertung: 21.12.2026 (5. Prüfrunde). Alle Angaben stützen sich auf öffentliche, je Fall verlinkte Quellen.
