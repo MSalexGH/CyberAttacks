@@ -7,6 +7,7 @@ Lagebilder und Dashboards zu Cyber-Angriffen.
 | Projekt | Live | Beschreibung |
 |---|---|---|
 | DACH · Dezember 2026 | https://msalexgh.github.io/CyberAttacks/dach/ | Interaktives Dashboard (DE/EN, Hell/Dunkel, Zoom, Filter, Detailansicht, Direktlinks, CSV-Export, Grafik-Download), 62 Fälle, Länderwertung |
+| EU · Dezember 2026 | https://msalexgh.github.io/CyberAttacks/eu/ | Europakarte mit belegten Vorfällen in der EU, Umschalter DACH/EU in der oberen Leiste, Filter nach Status, Land und Zeitraum, Länderwertung |
 
 Grafiken (PNG/PDF/HTML) liegen unter `dach/poster/`:
 - `dach-dezember-2026-uebersicht-16x9` – Übersicht im 16:9-Format
@@ -45,4 +46,10 @@ Danach läuft die Prüfschranke `tools/check.py` (Datenformat, Quellen, Dublette
 
 ## App-Modus
 
-Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, Hell/Dunkel und Sprache werden von außen gesetzt (Android-App).
+Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, Hell/Dunkel und Sprache werden von außen gesetzt (Android-App). Das gilt auch für `eu/`; der Umschalter DACH/EU erscheint dann unter der Überschrift.
+
+## EU-Karte
+
+- `eu/data.json` enthält die Fälle außerhalb von Deutschland und Österreich (EU-27); `eu/index.html` ist daraus erzeugt. Deutschland und Österreich liest die Seite zur Laufzeit aus `dach/data.json`, die Schweiz ist nicht EU und fehlt.
+- Neu bauen nach Änderungen an Daten oder Vorlage: `python tools/eu_seite_bauen.py` (benötigt `tools/eu_karte.json`, Kartengeometrie aus Natural Earth, erzeugt mit `python tools/eu_karte_bauen.py`, braucht `shapely`).
+- Die EU-Fälle sind manuell aus öffentlichen Quellen recherchiert und werden noch nicht automatisch ergänzt.
