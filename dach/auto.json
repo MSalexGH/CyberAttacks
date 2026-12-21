@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-21T20:32Z",
+ "stand": "2026-12-21T20:53Z",
  "faelle": [
   {
    "id": "a20261221-ikea",
@@ -19,6 +19,22 @@
     "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister"
    ],
    "erfasst": "2026-12-21T20:28Z"
+  },
+  {
+   "id": "a20261221-zahnarzt-rechenzentrum",
+   "name": "Zahnarzt-Rechenzentrum",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-21",
+   "art": "Cyberangriff",
+   "medien": 7,
+   "schlagzeile": "Cyberkriminalität: Zahnarzt-Rechenzentrum meldet Cyberangriff",
+   "quellen": [
+    "https://www.sueddeutsche.de/bayern/bayern-zahnarzt-rechenzentrum-cyberangriff-li.3599798",
+    "https://www.welt.de/regionales/bayern/article6b2938c69418357c2b2fb749/zahnarzt-rechenzentrum-meldet-cyberangriff.html",
+    "https://www.mainpost.de/bayern/cyberkriminalitaet-zahnarzt-rechenzentrum-meldet-cyberangriff-115932762"
+   ],
+   "erfasst": "2026-12-21T20:53Z"
   },
   {
    "id": "a20261220-lmu",
