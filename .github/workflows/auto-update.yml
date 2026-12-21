@@ -1,0 +1,42 @@
+name: Auto-Update
+
+on:
+  schedule:
+    - cron: "0 5 */3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Erfassen, Gesamtstand bauen, pruefen
+        run: |
+          python tools/auto_update.py --days 5 --report auto-report.md
+          python tools/export_data.py
+          python tools/check.py
+          cat auto-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Veroeffentlichen
+        run: |
+          if git diff --quiet -- dach/auto.json dach/data.json; then
+            echo "Keine Aenderung, nichts zu veroeffentlichen."
+            exit 0
+          fi
+          git config user.name "MSalexGH"
+          git config user.email "MSalexGH@users.noreply.github.com"
+          git add dach/auto.json dach/data.json
+          neu=$(grep '\[NEU\]' auto-report.md | sed -E 's/^- ([^:]+):.*/\1/' | paste -sd, - | sed 's/,/, /g')
+          if [ -n "$neu" ]; then msg="Automatisch erfasst: $neu"; else msg="Automatisch aktualisiert $(date +%d.%m.%Y)"; fi
+          git commit -m "$msg"
+          git push
