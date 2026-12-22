@@ -17,7 +17,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DASHBOARD = ROOT / "dach" / "index.html"
+DASHBOARD = ROOT / "index.html"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; CyberAttacksDACH-Kandidaten/1.0)"}
 
 QUERIES = ["Cyberangriff", "Hackerangriff", "Ransomware", "Datenleck", "Datendiebstahl", "Cyberattacke"]
