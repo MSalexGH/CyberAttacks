@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/dach/",
  "geprueftStand": "MO 21.12.2026, 13:45 · 5. PRÜFRUNDE",
- "autoStand": "2026-12-22T12:25Z",
+ "autoStand": "2026-12-22T16:04Z",
  "geprueft": [
   {
    "id": 50,
@@ -1048,6 +1048,23 @@
  ],
  "automatisch": [
   {
+   "id": "a20261222-vaudoise-versicherungen",
+   "name": "Vaudoise Versicherungen",
+   "land": "CH",
+   "ort": "Lausanne",
+   "datum": "2026-12-22",
+   "art": "Datenleck",
+   "medien": 11,
+   "schlagzeile": "Vaudoise Versicherungen von Datendiebstahl betroffen",
+   "quellen": [
+    "https://www.finanznachrichten.de/nachrichten-2026-12/70450336-vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen-022.htm",
+    "https://www.fuw.ch/boerse/newsticker/202612221815/eqs-vahn-vaudoise-versicherungen-von-datendiebstahl-betroffen",
+    "https://anlegerplus.de/vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen/",
+    "https://www.cash.ch/news/top-news/vaudoise-versicherungen-von-datendiebstahl-betroffen-994526"
+   ],
+   "erfasst": "2026-12-22T16:04Z"
+  },
+  {
    "id": "a20261221-ikea",
    "name": "Ikea",
    "land": "AT",
@@ -1114,6 +1131,24 @@
     "https://www.abendzeitung-muenchen.de/muenchen/lmu-hackerangriff-haengt-wohl-mit-softwareluecke-zusammen-art-1180959"
    ],
    "erfasst": "2026-12-21T20:32Z"
+  },
+  {
+   "id": "a20261220-vaudoise",
+   "name": "Vaudoise",
+   "land": "CH",
+   "ort": "Lausanne",
+   "datum": "2026-12-20",
+   "art": "Datenleck",
+   "medien": 15,
+   "schlagzeile": "Cyberangriff auf Vaudoise – Versicherer warnt vor Identitätsmissbrauch",
+   "quellen": [
+    "https://www.finanznachrichten.de/nachrichten-2026-12/70450336-vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen-022.htm",
+    "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
+    "https://www.fuw.ch/boerse/newsticker/202612221815/eqs-vahn-vaudoise-versicherungen-von-datendiebstahl-betroffen",
+    "https://anlegerplus.de/vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen/",
+    "https://www.cash.ch/news/top-news/vaudoise-versicherungen-von-datendiebstahl-betroffen-994526"
+   ],
+   "erfasst": "2026-12-22T16:04Z"
   }
  ]
 }
