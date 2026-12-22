@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/dach/",
  "geprueftStand": "MO 21.12.2026, 13:45 · 5. PRÜFRUNDE",
- "autoStand": "2026-12-21T20:53Z",
+ "autoStand": "2026-12-22T12:25Z",
  "geprueft": [
   {
    "id": 50,
@@ -1080,6 +1080,24 @@
     "https://www.mainpost.de/bayern/cyberkriminalitaet-zahnarzt-rechenzentrum-meldet-cyberangriff-115932762"
    ],
    "erfasst": "2026-12-21T20:53Z"
+  },
+  {
+   "id": "a20261221-daad",
+   "name": "DAAD",
+   "land": "DE",
+   "ort": "Bonn",
+   "datum": "2026-12-21",
+   "art": "Cyberangriff",
+   "medien": 8,
+   "schlagzeile": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
+   "quellen": [
+    "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html",
+    "https://www.tag24.de/nordrhein-westfalen/cyberangriff-auf-den-daad-wovor-die-einrichtung-jetzt-warnt-3559296",
+    "https://www1.wdr.de/nrw/rheinland/bonn/daad-angriff-it-sicherheit-100.html",
+    "https://www.forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
+    "https://www.radiobonn.de/artikel/cyberangriff-auf-den-bonner-daad-2838930"
+   ],
+   "erfasst": "2026-12-22T12:25Z"
   },
   {
    "id": "a20261220-lmu",
