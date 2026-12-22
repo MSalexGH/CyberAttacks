@@ -3,23 +3,6 @@
  "stand": "2026-12-22T16:04Z",
  "faelle": [
   {
-   "id": "a20261222-vaudoise-versicherungen",
-   "name": "Vaudoise Versicherungen",
-   "land": "CH",
-   "ort": "Lausanne",
-   "datum": "2026-12-22",
-   "art": "Datenleck",
-   "medien": 11,
-   "schlagzeile": "Vaudoise Versicherungen von Datendiebstahl betroffen",
-   "quellen": [
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70450336-vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen-022.htm",
-    "https://www.fuw.ch/boerse/newsticker/202612221815/eqs-vahn-vaudoise-versicherungen-von-datendiebstahl-betroffen",
-    "https://anlegerplus.de/vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen/",
-    "https://www.cash.ch/news/top-news/vaudoise-versicherungen-von-datendiebstahl-betroffen-994526"
-   ],
-   "erfasst": "2026-12-22T16:04Z"
-  },
-  {
    "id": "a20261221-ikea",
    "name": "Ikea",
    "land": "AT",
