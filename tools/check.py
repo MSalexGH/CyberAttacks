@@ -78,7 +78,7 @@ def main():
             fail(pre + "doppelte ID")
         ids.add(f.get("id"))
         k = au.schluessel(n)
-        if k in keys:
+        if any(au.gleicher_name(n, x) for x in keys):
             fail(pre + "doppelter Name")
         keys.add(k)
         if re.search(r"(?<![a-z0-9äöüß])" + re.escape(k) + r"(?![a-z0-9äöüß])", qs):
