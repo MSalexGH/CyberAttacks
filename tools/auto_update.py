@@ -150,6 +150,12 @@ def schluessel(name):
     return re.sub(r"[^a-z0-9äöüß]+", " ", name.lower()).strip()
 
 
+def gleicher_name(a, b):
+    """Gleicher Fall, wenn ein Name als ganze Wortfolge im anderen steckt (Vaudoise / Vaudoise Versicherungen)."""
+    ka, kb = f" {schluessel(a)} ", f" {schluessel(b)} "
+    return ka in kb or kb in ka
+
+
 def domain(url):
     host = urllib.parse.urlparse(url).netloc.lower().split(":")[0]
     parts = host.split(".")
@@ -407,6 +413,9 @@ def main():
             continue
         if key in vorhanden:
             protokoll.append(f"- {name}: schon in auto.json")
+            continue
+        if any(gleicher_name(name, f["name"]) for f in auto["faelle"] + neu):
+            protokoll.append(f"- {name}: anderer Schreibweise nach schon erfasst")
             continue
         if re.search(r"(?<![a-z0-9äöüß])" + re.escape(key) + r"(?![a-z0-9äöüß])", qs):
             protokoll.append(f"- {name}: schon im Dashboard")
