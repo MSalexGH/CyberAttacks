@@ -40,6 +40,10 @@ html.vn .top .zs{display:none}
 .case .cc{margin-block-start:0}
 .case .cn{cursor:pointer}
 .src.srcl li{margin-block-end:2px}
+.tl{grid-template-columns:repeat(var(--days,22),minmax(0,1fr))}
+.fb .chip[data-art]{padding-inline:8px}
+.case .cc,.case .tg[data-art]{cursor:pointer}
+#tl .tln.we{color:var(--dim)}
 <!--KOERPER-->
 <header class="top"><div class="wrap"><div class="brand"><span class="bm"></span><span class="nm">Cyber-Angriffe</span><span class="vs"></span><span class="sub" data-i="sub">EU-Lagekarte</span></div><div class="right" role="group" data-it="Einstellungen" aria-label="Einstellungen"><div class="seg" role="group" data-it="Ansicht" aria-label="Ansicht"><a href="../dach/" data-sw="dach">DACH</a><a href="./" data-sw="eu" aria-current="page">EU</a></div><div class="seg" role="group" aria-label="Sprache"><button type="button" data-lang="de" aria-pressed="true" title="Deutsch">DE</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div><div class="seg zs" role="group" data-it="Größe" aria-label="Größe"><button type="button" id="zo" aria-label="Verkleinern">−</button><button type="button" id="zv" data-it="zv">100 %</button><button type="button" id="zi" aria-label="Vergrößern">+</button></div><button type="button" class="iconbtn" id="theme" data-it="theme" title="Hell/Dunkel umschalten" aria-label="Hell/Dunkel umschalten"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div></div></header>
 <header class="hd wrap">
@@ -48,19 +52,22 @@ html.vn .top .zs{display:none}
 <div class="subl"><i></i><span data-i="subl"></span></div>
 <div class="legend"><span><i class="b b-conf sm"></i><span data-i="lgC">BESTÄTIGT</span></span><span><i class="b b-part sm"></i><span data-i="lgP">TEILBESTÄTIGT</span></span><span><i class="b b-claim sm"></i><span data-i="lgK">NUR BEHAUPTET</span></span></div>
 <section class="zp" aria-label="Lage in Zahlen"><div class="sh"><h2 data-i="kpiH">Lage in Zahlen</h2><span id="kpiR"></span></div><div class="zg" id="kpi"></div></section>
+<section class="tls"><div class="sh"><h2 data-i="tlH">Zeitleiste Dezember</h2><span data-i="tlS"></span></div><div class="tl" id="tl"></div></section>
 </header>
 <nav class="fb" aria-label="Filter"><div class="wrap">
 <div class="fg"><span class="fl" data-i="fS">Status</span><button class="chip" data-s="conf" aria-pressed="true"><i class="b b-conf sm"></i><span data-i="sC">Bestätigt</span></button><button class="chip" data-s="part" aria-pressed="true"><i class="b b-part sm"></i><span data-i="sP">Teilbestätigt</span></button><button class="chip" data-s="claim" aria-pressed="true"><i class="b b-claim sm"></i><span data-i="sK">Behauptet</span></button></div>
 <div class="fg"><span class="fl" data-i="fL">Land</span><select id="cty" data-it="Land" aria-label="Land"></select></div>
 <div class="fg"><span class="fl" data-i="fZ">Zeitraum</span><button class="chip" data-pr="7" aria-pressed="false" data-i="pr7">7 Tage</button><button class="chip" data-pr="14" aria-pressed="false" data-i="pr14">14 Tage</button><button class="chip" data-pr="0" aria-pressed="true" data-i="prA">Alle</button></div>
+<div class="fg"><span class="fl" data-i="fA">Art</span><span class="fg" id="arts"></span><button class="chip" id="onlyNew" aria-pressed="false" data-i="oNew" hidden>Nur neu</button></div>
 <div class="fg"><input id="q" type="search" data-ip="q" placeholder="SUCHE: FIRMA, ORT, BRANCHE …" aria-label="Suche"><select id="sort" data-it="Sortierung" aria-label="Sortierung"><option value="desc" data-i="oD">NEUESTE ZUERST</option><option value="asc" data-i="oA">ÄLTESTE ZUERST</option></select><button id="reset" class="chip" data-i="rs">Zurücksetzen</button></div>
 <div class="count" id="count" aria-live="polite"></div>
 </div></nav>
 <main class="wrap">
 <div class="main">
-<div class="list"><div class="sh"><h2 data-i="lH">Fälle außerhalb von DACH</h2><span id="lN"></span></div><div id="cases"></div><p class="empty" id="empty" hidden data-i="empty">Keine Fälle für diese Auswahl.</p></div>
+<div class="list"><div class="sh"><h2 data-i="lH">Fälle außerhalb von DACH</h2><span id="lN"></span></div><div class="tools"><button type="button" class="chip" id="share" data-i="share">Ansicht teilen</button><button type="button" class="chip" id="csv" data-i="csv">CSV-Export</button><button type="button" class="chip" id="cmp" aria-pressed="false" data-i="cmpB">Kompakt</button></div><div id="cases"></div><p class="empty" id="empty" hidden data-i="empty">Keine Fälle für diese Auswahl.</p></div>
 <aside class="mapcol"><div class="sh"><h2 data-i="mH">Karte</h2><span data-i="mS">Nummer = Fall · anklicken</span></div><div id="mapbox"></div><div class="maplg" id="maplg"></div><p class="note" data-i="mN"></p></aside>
 </div>
+<section class="panel" id="auto" hidden></section>
 <section class="ls" aria-label="Länderwertung"><div class="sh"><h2 data-i="rH">Länderwertung</h2><span data-i="rS">nach Auswahl · Zeile anklicken</span></div><div class="lt" id="rank"></div></section>
 <section class="panel method"><div class="sh"><h2 data-i="meH">Methodik &amp; Hinweise</h2></div><ul id="method"></ul></section>
 </main>
@@ -85,7 +92,7 @@ lgC:'BESTÄTIGT',lgP:'TEILBESTÄTIGT',lgK:'NUR BEHAUPTET',kpiH:'Lage in Zahlen',
 fS:'Status',sC:'Bestätigt',sP:'Teilbestätigt',sK:'Behauptet',fL:'Land',fZ:'Zeitraum',pr7:'7 Tage',pr14:'14 Tage',prA:'Alle',
 q:'SUCHE: FIRMA, ORT, BRANCHE …',oD:'NEUESTE ZUERST',oA:'ÄLTESTE ZUERST',rs:'Zurücksetzen',
 lH:'Fälle außerhalb von DACH',mH:'Karte',mS:'Nummer = Fall · anklicken',
-mN:'Kartenpositionen = Sitz bzw. gemeldeter Ort; nahe Fälle versetzt, Linie zeigt den echten Ort. Kreise mit Zahl: Deutschland und Österreich, Details in der DACH-Ansicht. Kanaren, Madeira, Azoren und Überseegebiete sind nicht abgebildet.',
+mN:'Bei Suche, Art-Filter oder „Nur neu“ zählen nur die Fälle außerhalb von DACH. Kartenpositionen = Sitz bzw. gemeldeter Ort; nahe Fälle versetzt, Linie zeigt den echten Ort. Kreise mit Zahl: Deutschland und Österreich, Details in der DACH-Ansicht. Kanaren, Madeira, Azoren und Überseegebiete sind nicht abgebildet.',
 rH:'Länderwertung',rS:'nach Auswahl · Zeile anklicken',meH:'Methodik & Hinweise',
 empty:'Keine Fälle für diese Auswahl.',all:'Alle Länder',
 fall:'Fall',fälle:'Fälle',von:'von',quellen:'Quellen',dach:'Details in der DACH-Ansicht',
@@ -96,7 +103,11 @@ st:{conf:'Bestätigt',part:'Teilbestätigt',claim:'Nur behauptet'},
 tagS:'Branche',ctyL:'Land',bar:'bestätigt · teilbestätigt · behauptet',
 m1:'<b>Bestätigt</b> = vom betroffenen Unternehmen, einer Behörde oder einer Fachquelle mit Unternehmensstatement belegt. <b>Teilbestätigt</b> = Vorfall belegt, aber Täter, Umfang oder Originalquelle offen. <b>Nur behauptet</b> = Täterbehauptung oder reiner Medienbericht, nicht unabhängig bestätigt.',
 m2:'Geltungsbereich: die 27 EU-Mitgliedstaaten. Deutschland und Österreich stammen aus der geprüften DACH-Ansicht und werden dort laufend aktualisiert; die Schweiz ist nicht EU-Mitglied und deshalb nicht enthalten.',
-m3:'Die Fälle außerhalb von DACH wurden aus öffentlichen Quellen recherchiert; jeder Fall nennt seine Quellen. Sie werden vorerst nicht automatisch ergänzt, der Stand steht oben rechts.',
+m3:'Die Fälle außerhalb von DACH wurden aus öffentlichen Quellen recherchiert; jeder Fall nennt seine Quellen. Der Stand steht oben rechts. Alle drei Tage kommen automatisch erfasste Meldungen dazu, gesondert ausgewiesen.',
+tlH:'Zeitleiste Dezember',tlS:'Fälle außerhalb von DACH · Punkt anklicken',fA:'Art',oNew:'Nur neu',share:'Ansicht teilen',csv:'CSV-Export',cmpB:'Kompakt',
+neu:'Neu',upd:'Aktualisiert',copied:'Link kopiert',exported:'CSV erstellt',close:'Schließen',prev:'Zurück',next:'Weiter',onMap:'Auf Karte',copy:'Link kopieren',status:'Status',
+autoH:'Automatisch erfasst',autoS:'Stand: ',autoN:'Automatisch aus Nachrichtenquellen erfasst: mindestens drei Domains nennen denselben Namen. Keine manuelle Prüfung; diese Meldungen zählen nicht in Kennzahlen, Karte und Länderwertung.',medien:'Medien',
+th:'Nr;Datum;Land;Organisation;Ort;Branche;Art;Status;Text;Quellen',
 m4:'Alle Angaben ohne Gewähr; die Lage ändert sich laufend. Die Übersicht nennt nur öffentlich berichtete Informationen.',
 foot:'Zusammengestellt aus öffentlichen Quellen · alle Einzelquellen je Fall unter „Quellen“ · Alle Angaben ohne Gewähr',
 cnt:function(n,t){return n+' von '+t+' Fällen';},
@@ -111,7 +122,7 @@ lgC:'CONFIRMED',lgP:'PARTIALLY CONFIRMED',lgK:'CLAIMED ONLY',kpiH:'Key figures',
 fS:'Status',sC:'Confirmed',sP:'Partially confirmed',sK:'Claimed',fL:'Country',fZ:'Period',pr7:'7 days',pr14:'14 days',prA:'All',
 q:'SEARCH: COMPANY, PLACE, SECTOR …',oD:'NEWEST FIRST',oA:'OLDEST FIRST',rs:'Reset',
 lH:'Cases outside DACH',mH:'Map',mS:'Number = case · click',
-mN:'Map positions = headquarters or reported location; nearby cases are offset, the line shows the true location. Circles with a number: Germany and Austria, details in the DACH view. Canary Islands, Madeira, Azores and overseas territories are not shown.',
+mN:'With search, type filter or “New only”, only cases outside DACH are counted. Map positions = headquarters or reported location; nearby cases are offset, the line shows the true location. Circles with a number: Germany and Austria, details in the DACH view. Canary Islands, Madeira, Azores and overseas territories are not shown.',
 rH:'Country ranking',rS:'by selection · click a row',meH:'Method & notes',
 empty:'No cases for this selection.',all:'All countries',
 fall:'case',fälle:'cases',von:'of',quellen:'Sources',dach:'Details in the DACH view',
@@ -122,7 +133,11 @@ st:{conf:'Confirmed',part:'Partially confirmed',claim:'Claimed only'},
 tagS:'Sector',ctyL:'Country',bar:'confirmed · partial · claimed',
 m1:'<b>Confirmed</b> = backed by the affected company, an authority or a trade source quoting the company. <b>Partially confirmed</b> = incident documented, but attacker, scope or original source open. <b>Claimed only</b> = attacker claim or plain media report, not independently confirmed.',
 m2:'Scope: the 27 EU member states. Germany and Austria come from the verified DACH view, which is updated continuously; Switzerland is not an EU member and is therefore not included.',
-m3:'Cases outside DACH were researched from public sources; each case lists its sources. They are not added automatically for now; the as-of date is shown top right.',
+m3:'Cases outside DACH were researched from public sources; each case lists its sources. The as-of date is shown top right. Every three days automatically captured reports are added and marked separately.',
+tlH:'December timeline',tlS:'Cases outside DACH · click a dot',fA:'Type',oNew:'New only',share:'Share view',csv:'CSV export',cmpB:'Compact',
+neu:'New',upd:'Updated',copied:'Link copied',exported:'CSV created',close:'Close',prev:'Previous',next:'Next',onMap:'On map',copy:'Copy link',status:'Status',
+autoH:'Automatically captured',autoS:'As of: ',autoN:'Captured automatically from news sources: at least three domains name the same organisation. Not manually verified; these reports do not count towards key figures, map or ranking.',medien:'outlets',
+th:'No;Date;Country;Organisation;Place;Sector;Type;Status;Text;Sources',
 m4:'No guarantee for any information; the situation changes constantly. The overview only reports publicly available information.',
 foot:'Compiled from public sources · all individual sources per case under “Sources” · No guarantee',
 cnt:function(n,t){return n+' of '+t+' cases';},
@@ -147,7 +162,12 @@ var keep=window.cybKeep||[];
 function qs(extra){var p=new URLSearchParams();keep.forEach(function(kv){p.set(kv[0],kv[1]);});if(extra)Object.keys(extra).forEach(function(k){p.set(k,extra[k]);});var s=p.toString();return s?'?'+s:'';}
 
 /* Zustand */
-function init(){return {s:{conf:1,part:1,claim:1},c:'',q:'',from:'',to:'',o:'desc'};}
+var ARTS=['Ransomware','Datenleck','DDoS','Systemausfall','Sonstiges'];
+function init(){var a={};ARTS.forEach(function(x){a[x]=1;});return {s:{conf:1,part:1,claim:1},a:a,neu:false,c:'',q:'',from:'',to:'',o:'desc'};}
+var cmp=false,AUTOD=null,cur=null,lastFocus=null;
+function artOf(f){return ARTS.indexOf(f.art)<0?'Sonstiges':f.art;}
+function isNew(f){return !!f.neu&&f.neu===EUD.stand;}
+function isUpd(f){return !!f.upd&&f.upd===EUD.stand;}
 var st=init();
 var faelle=[],dachF=[],pos={},ref='0000-00-00';
 
@@ -186,13 +206,16 @@ function layout(){
 
 /* Filter */
 function inRange(d){return !(st.from&&d<st.from)&&!(st.to&&d>st.to);}
-function visF(f){
+function visF(f,ohneLand){
   if(!st.s[f.status]||!inRange(f.datum))return false;
-  if(st.c&&f.land!==st.c)return false;
+  if(!st.a[artOf(f)])return false;
+  if(st.neu&&!isNew(f)&&!isUpd(f))return false;
+  if(st.c&&!ohneLand&&f.land!==st.c)return false;
   if(st.q){var h=(f.name+' '+(f.ort||'')+' '+(f.branche||'')+' '+(f.branche_en||'')+' '+f.land+' '+cname(f.land)+' '+f.text+' '+(f.text_en||'')+' '+(f.art||'')).toLowerCase();if(h.indexOf(st.q)<0)return false;}
   return true;
 }
-function dachCount(c){var o={conf:0,part:0,claim:0};dachF.forEach(function(f){if(f.land===c&&st.s[f.status]&&inRange(f.datum))o[f.status]++;});return o;}
+function dachOhne(){return !!(st.q||st.neu||!ARTS.every(function(a){return st.a[a];}));}
+function dachCount(c){var o={conf:0,part:0,claim:0};if(dachOhne())return o;dachF.forEach(function(f){if(f.land===c&&st.s[f.status]&&inRange(f.datum))o[f.status]++;});return o;}
 function sum(o){return o.conf+o.part+o.claim;}
 
 /* Aufbau */
@@ -205,9 +228,12 @@ function buildCards(){
     a.appendChild(badge(f));
     var w=el('div'),ct=el('div','ct');
     var cc=el('span','cc',f.land);cc.title=cname(f.land);ct.appendChild(cc);
+    cc.addEventListener('click',function(){st.c=st.c===f.land?'':f.land;syncUI();render(true);});
     var h=el('h3'),cn=el('span','cn',f.name);cn.setAttribute('role','button');cn.tabIndex=0;h.appendChild(cn);ct.appendChild(h);
     var tg=el('span','tags');
-    if(f.art){var ta=el('span','tg '+(f.art==='Ransomware'?'red':f.art==='Datenleck'?'amber':f.art==='DDoS'?'cyan':'grey'),T('art')[f.art]||f.art);tg.appendChild(ta);}
+    if(isNew(f))tg.appendChild(el('span','tg green',T('neu')));else if(isUpd(f))tg.appendChild(el('span','tg green',T('upd')));
+    if(f.art){var ta=el('span','tg '+(f.art==='Ransomware'?'red':f.art==='Datenleck'?'amber':f.art==='DDoS'?'cyan':'grey'),T('art')[f.art]||f.art);ta.dataset.art=artOf(f);ta.setAttribute('role','button');ta.tabIndex=0;
+      ta.addEventListener('click',function(){onlyArt(artOf(f));});ta.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();onlyArt(artOf(f));}});tg.appendChild(ta);}
     if(f.status!=='conf'){tg.appendChild(el('span','tg '+(f.status==='part'?'amber':'grey'),T('st')[f.status]));}
     ct.appendChild(tg);w.appendChild(ct);
     var br=L==='en'?(f.branche_en||f.branche):f.branche;
@@ -218,7 +244,7 @@ function buildCards(){
       qd.forEach(function(u){var li=el('li'),an=el('a','',u);an.href=u;an.target='_blank';an.rel='noopener noreferrer';li.appendChild(an);ul.appendChild(li);});
       d.appendChild(sm);d.appendChild(ul);w.appendChild(d);}
     a.appendChild(w);box.appendChild(a);cardEls[f.id]=a;
-    function go(){hl(f.id,false);var m=mkEls[f.id];if(m&&m.scrollIntoView&&root.classList.contains('nw'))m.scrollIntoView({behavior:'smooth',block:'center'});}
+    function go(){open(f.id);}
     cn.addEventListener('click',go);
     cn.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
     a.addEventListener('mouseenter',function(){markHl(f.id);});
@@ -253,8 +279,8 @@ function buildMap(){
     g.appendChild(sv('circle',{r:15,'class':f.status==='conf'?'c-conf':f.status==='part'?'c-part':'c-claim'}));
     if(f.status==='part')g.appendChild(sv('path',{'class':'h-part',d:'M 0 -13.2 A 13.2 13.2 0 0 0 0 13.2 Z'}));
     g.appendChild(sv('text',{'class':'mnum',y:'5.6'},String(f.id)));
-    g.addEventListener('click',function(){hl(f.id,true);});
-    g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();hl(f.id,true);}});
+    g.addEventListener('click',function(){open(f.id);});
+    g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(f.id);}});
     gm.appendChild(g);mkEls[f.id]=g;
   });
   ['DE','AT'].forEach(function(c){
@@ -277,6 +303,99 @@ function hl(id,scroll){
 }
 function markHl(id){Object.keys(mkEls).forEach(function(k){mkEls[k].classList.toggle('hl',k===String(id));});}
 
+/* Detailansicht */
+var tt=el('div','toast nz');tt.setAttribute('role','status');tt.hidden=true;doc.body.appendChild(tt);var tto;
+function toast(m){tt.textContent=m;tt.hidden=false;clearTimeout(tto);tto=setTimeout(function(){tt.hidden=true;},2400);}
+function copy(s,ok){
+  function done(){toast(ok);}
+  function fbk(){var t=el('textarea');t.value=s;t.style.cssText='position:fixed;opacity:0';doc.body.appendChild(t);t.select();var r=false;try{r=doc.execCommand('copy');}catch(e){}doc.body.removeChild(t);if(r)done();else toast(s);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(s).then(done,fbk);}else fbk();
+}
+function domain(u){try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return u;}}
+var bd=el('div','dvbd nz'),dv=el('aside','dv nz');
+bd.hidden=dv.hidden=true;dv.setAttribute('role','dialog');dv.setAttribute('aria-modal','true');dv.setAttribute('aria-labelledby','dvt');
+doc.body.appendChild(bd);doc.body.appendChild(dv);
+bd.addEventListener('click',close);
+function order(){var v=[].map.call(doc.querySelectorAll('#cases .case:not([hidden])'),function(c){return String(c.dataset.id);});if(v.indexOf(String(cur))<0)v=[].map.call(doc.querySelectorAll('#cases .case'),function(c){return String(c.dataset.id);});return v;}
+function open(id){var f=byId(id);if(!f)return;if(dv.hidden)lastFocus=doc.activeElement;cur=f.id;build();bd.hidden=dv.hidden=false;root.classList.add('dvo');hl(f.id,false);var x=dv.querySelector('.x');if(x)x.focus();setHash('#e'+f.id);}
+function close(){if(dv.hidden)return;bd.hidden=dv.hidden=true;root.classList.remove('dvo');cur=null;setHash('');if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function setHash(h){try{history.replaceState(null,'',location.pathname+location.search+h);}catch(e){}}
+function go(d){var v=order(),i=v.indexOf(String(cur))+d;if(i>=0&&i<v.length)open(v[i]);}
+function build(){
+  var f=byId(cur);if(!f)return;
+  var v=order(),i=v.indexOf(String(f.id));
+  dv.textContent='';
+  var hd=el('header'),h=el('h2','',f.name),x=el('button','x','✕');h.id='dvt';x.setAttribute('aria-label',T('close'));x.addEventListener('click',close);
+  hd.appendChild(badge(f));var cc=el('span','cc',f.land);cc.title=cname(f.land);hd.appendChild(cc);hd.appendChild(h);hd.appendChild(x);
+  var bo=el('div','dvb');
+  var br=L==='en'?(f.branche_en||f.branche):f.branche;
+  bo.appendChild(el('div','meta',[fdl(f.datum),f.ort,cname(f.land),br].filter(Boolean).join(' · ')));
+  bo.appendChild(el('div','dvs',T('status')+': '+T('st')[f.status]+' · '+(T('art')[artOf(f)]||artOf(f))));
+  bo.appendChild(el('p','',L==='en'?(f.text_en||f.text):f.text));
+  bo.appendChild(el('h4','',T('quellen')+' ('+(f.quellen||[]).length+')'));
+  var ul=el('ul','srcl');(f.quellen||[]).forEach(function(u){var li=el('li'),a=el('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.appendChild(el('b','',domain(u)));a.appendChild(doc.createTextNode(u));li.appendChild(a);ul.appendChild(li);});
+  bo.appendChild(ul);
+  var row=el('div','row');row.style.marginBlockStart='18px';
+  var bm=el('button','chip',T('onMap'));bm.addEventListener('click',function(){var id=f.id;close();markHl(id);var m=mkEls[id];if(m&&m.scrollIntoView)m.scrollIntoView({behavior:'smooth',block:'center'});});
+  var bc=el('button','chip',T('copy'));bc.addEventListener('click',function(){copy(location.origin+location.pathname+qs()+'#e'+f.id,T('copied'));});
+  row.appendChild(bm);row.appendChild(bc);bo.appendChild(row);
+  var ft=el('div','dvf'),p=el('button','chip','← '+T('prev')),nx=el('button','chip',T('next')+' →');
+  p.disabled=i<=0;nx.disabled=i>=v.length-1;p.addEventListener('click',function(){go(-1);});nx.addEventListener('click',function(){go(1);});
+  ft.appendChild(p);ft.appendChild(el('span','cnt',(i+1)+' / '+v.length));ft.appendChild(el('span','sp'));ft.appendChild(nx);
+  dv.appendChild(hd);dv.appendChild(bo);dv.appendChild(ft);
+}
+doc.addEventListener('keydown',function(e){if(dv.hidden)return;
+  if(e.key==='Escape')close();else if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);
+  else if(e.key==='Tab'){var fs=dv.querySelectorAll('button:not([disabled]),a[href]');if(!fs.length)return;var a=fs[0],z=fs[fs.length-1];if(e.shiftKey&&doc.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&doc.activeElement===z){e.preventDefault();a.focus();}}});
+
+/* Zeitleiste, Art-Filter, Export, automatisch erfasste Fälle */
+function buildTl(){
+  var box=doc.getElementById('tl');box.textContent='';
+  var last=+ref.slice(8,10)||1;box.style.setProperty('--days',last);
+  for(var d=1;d<=last;d++){
+    var iso='2026-12-'+(d<10?'0':'')+d,col=el('div','tlc'),k=el('div','tlk');
+    faelle.forEach(function(f){if(f.datum!==iso)return;var b=el('button','tld b-'+f.status);b.dataset.id=f.id;b.title=f.id+' · '+f.name+' ('+T('st')[f.status]+')';b.setAttribute('aria-label',f.name);
+      b.addEventListener('click',function(){open(f.id);});k.appendChild(b);});
+    var wd=new Date(iso+'T00:00:00Z').getUTCDay();
+    col.appendChild(k);col.appendChild(el('div','tln'+(wd===0||wd===6?' we':''),String(d)));box.appendChild(col);
+  }
+}
+function buildArts(){
+  var box=doc.getElementById('arts');box.textContent='';
+  ARTS.forEach(function(a){
+    if(!faelle.some(function(f){return artOf(f)===a;}))return;
+    var b=el('button','chip',T('art')[a]||a);b.dataset.art=a;b.setAttribute('aria-pressed',st.a[a]?'true':'false');
+    b.addEventListener('click',function(){st.a[a]=st.a[a]?0:1;syncUI();render();});box.appendChild(b);
+  });
+  var on=doc.getElementById('onlyNew');on.hidden=!faelle.some(function(f){return isNew(f)||isUpd(f);});
+}
+function onlyArt(a){var only=ARTS.every(function(x){return st.a[x]===(x===a?1:0);});ARTS.forEach(function(x){st.a[x]=only||x===a?1:0;});syncUI();render();}
+function cell(v){v=String(v==null?'':v);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}
+function exportCsv(){
+  var rows=faelle.filter(visF).sort(function(a,b){return a.datum<b.datum?1:-1;});
+  var out=[T('th').split(';').map(cell).join(';')].concat(rows.map(function(f){return [f.id,f.datum,cname(f.land),f.name,f.ort,L==='en'?(f.branche_en||f.branche):f.branche,T('art')[artOf(f)],T('st')[f.status],L==='en'?(f.text_en||f.text):f.text,(f.quellen||[]).join(' ')].map(cell).join(';');}));
+  var a=el('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+out.join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='cyber-angriffe-eu-'+ref+'.csv';doc.body.appendChild(a);a.click();doc.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(a.href);},1000);toast(T('exported'));
+}
+function buildAuto(){
+  var sec=doc.getElementById('auto');sec.textContent='';
+  var list=((AUTOD&&AUTOD.faelle)||[]).filter(function(f){return CT[f.land]&&!DACH[f.land];});
+  sec.hidden=!list.length;if(!list.length)return;
+  var h=el('div','sh am');h.appendChild(el('h2','',T('autoH')));h.appendChild(el('span','',T('autoS')+fdl(String(AUTOD.stand||'').slice(0,10))));sec.appendChild(h);
+  sec.appendChild(el('p','note',T('autoN')));
+  var ul=el('ul','rows');
+  list.forEach(function(f){
+    var li=el('li'),who=el('div','who');who.appendChild(el('span','cc',f.land));who.appendChild(el('span','',f.name+' · '+fd(f.datum)));
+    var what=el('div','what',f.schlagzeile||'');what.appendChild(el('span','sl',(T('art')[f.art]||f.art)+' · '+f.medien+' '+T('medien')));
+    var d=el('details'),sm=el('summary','',T('quellen')+' ('+(f.quellen||[]).length+')');d.appendChild(sm);
+    (f.quellen||[]).forEach(function(u){if(!/^https?:/.test(u))return;var a=el('a','',u);a.href=u;a.target='_blank';a.rel='noopener noreferrer';d.appendChild(a);});
+    what.appendChild(d);li.appendChild(who);li.appendChild(what);li.appendChild(el('span','tg grey',cname(f.land)));ul.appendChild(li);
+  });
+  sec.appendChild(ul);
+}
+doc.getElementById('csv').addEventListener('click',exportCsv);
+doc.getElementById('share').addEventListener('click',function(){copy(location.href,T('copied'));});
+doc.getElementById('cmp').addEventListener('click',function(){cmp=!cmp;syncUI();writeURL();});
+doc.getElementById('onlyNew').addEventListener('click',function(){st.neu=!st.neu;syncUI();render();});
 function buildStatic(){
   [].forEach.call(doc.querySelectorAll('[data-i]'),function(e){var v=T(e.dataset.i);if(typeof v==='string'){if(/<b>/.test(v))e.innerHTML=v;else e.textContent=v;}});
   [].forEach.call(doc.querySelectorAll('[data-ip]'),function(e){e.setAttribute('placeholder',T(e.dataset.ip));});
@@ -316,7 +435,7 @@ function buildRank(){
   var rows=[];
   Object.keys(CT).forEach(function(c){
     var o=DACH[c]?dachCount(c):{conf:0,part:0,claim:0};
-    if(!DACH[c])faelle.forEach(function(f){if(f.land===c&&st.s[f.status]&&inRange(f.datum)&&(!st.q||visQ(f)))o[f.status]++;});
+    if(!DACH[c])faelle.forEach(function(f){if(f.land===c&&visF(f,true))o[f.status]++;});
     if(sum(o)>0)rows.push({c:c,o:o,n:sum(o)});
   });
   rows.sort(function(a,b){return b.n-a.n||cname(a.c).localeCompare(cname(b.c),L);});
@@ -334,8 +453,7 @@ function buildRank(){
     box.appendChild(d);
   });
 }
-function visQ(f){var q=st.q;var h=(f.name+' '+(f.ort||'')+' '+(f.branche||'')+' '+(f.branche_en||'')+' '+f.land+' '+cname(f.land)+' '+f.text+' '+(f.text_en||'')+' '+(f.art||'')).toLowerCase();return h.indexOf(q)>=0;}
-function buildAll(){buildStatic();buildKpi();buildCards();buildMap();render(false);}
+function buildAll(){buildStatic();buildKpi();buildTl();buildArts();buildCards();buildMap();buildAuto();render(false);if(!dv.hidden)build();}
 
 function render(scrollMap){
   var n=0,on={},byC={};
@@ -357,8 +475,8 @@ function render(scrollMap){
   var dn=sum(dc.DE)+sum(dc.AT);
   doc.getElementById('count').textContent=T('cnt')(n+(st.c?0:dn),faelle.length+dachF.length);
   Object.keys(cardEls).forEach(function(k){cardEls[k].classList.remove('hl');});
+  [].forEach.call(doc.querySelectorAll('#tl .tld'),function(b){b.classList.toggle('off',!on[b.dataset.id]);});
   buildRank();syncPr();writeURL();
-  if(scrollMap){var lst=doc.querySelector('.list');if(lst&&root.classList.contains('nw')&&st.c){}}
 }
 function sortCards(){
   var box=doc.getElementById('cases'),arr=[].slice.call(box.querySelectorAll('.case'));
@@ -371,10 +489,13 @@ function syncPr(){[].forEach.call(doc.querySelectorAll('.chip[data-pr]'),functio
 function syncUI(){
   [].forEach.call(doc.querySelectorAll('.chip[data-s]'),function(b){b.setAttribute('aria-pressed',st.s[b.dataset.s]?'true':'false');});
   doc.getElementById('q').value=st.q;doc.getElementById('sort').value=st.o;doc.getElementById('cty').value=st.c;
+  [].forEach.call(doc.querySelectorAll('.chip[data-art]'),function(b){b.setAttribute('aria-pressed',st.a[b.dataset.art]?'true':'false');});
+  doc.getElementById('onlyNew').setAttribute('aria-pressed',st.neu?'true':'false');doc.getElementById('cmp').setAttribute('aria-pressed',cmp?'true':'false');doc.querySelector('.main').classList.toggle('compact',cmp);
 }
 function writeURL(){
   var p=new URLSearchParams();keep.forEach(function(kv){p.set(kv[0],kv[1]);});
   var on=Object.keys(st.s).filter(function(k){return st.s[k];});if(on.length<3)p.set('s',on.join(','));
+  var ar=ARTS.filter(function(k){return st.a[k];});if(ar.length<ARTS.length)p.set('a',ar.join(','));if(st.neu)p.set('neu','1');if(cmp)p.set('k','1');
   if(st.c)p.set('c',st.c);if(st.q)p.set('q',st.q);if(st.from)p.set('von',st.from);if(st.to)p.set('bis',st.to);if(st.o==='asc')p.set('o','asc');
   var u=p.toString();try{history.replaceState(null,'',location.pathname+(u?'?'+u:'')+location.hash);}catch(e){}
 }
@@ -382,6 +503,8 @@ function readURL(){
   var p;try{p=new URLSearchParams(location.search);}catch(e){return;}
   var s=p.get('s');if(s!==null){Object.keys(st.s).forEach(function(k){st.s[k]=0;});s.split(',').forEach(function(x){if(x in st.s)st.s[x]=1;});}
   var c=p.get('c');if(c&&CT[c]&&!DACH[c])st.c=c;
+  var ar=p.get('a');if(ar!==null){ARTS.forEach(function(k){st.a[k]=0;});ar.split(',').forEach(function(x){if(ARTS.indexOf(x)>=0)st.a[x]=1;});}
+  st.neu=p.get('neu')==='1';cmp=p.get('k')==='1';
   st.q=(p.get('q')||'').toLowerCase();
   var dt=/^\d{4}-\d\d-\d\d$/,f=p.get('von'),t=p.get('bis');if(dt.test(f||''))st.from=f;if(dt.test(t||''))st.to=t;
   if(p.get('o')==='asc')st.o='asc';
@@ -391,7 +514,7 @@ function readURL(){
 doc.getElementById('cty').addEventListener('change',function(e){st.c=e.target.value;render(true);});
 doc.getElementById('q').addEventListener('input',function(e){st.q=e.target.value.trim().toLowerCase();render();});
 doc.getElementById('sort').addEventListener('change',function(e){st.o=e.target.value;sortCards();render();});
-doc.getElementById('reset').addEventListener('click',function(){st=init();syncUI();sortCards();render();});
+doc.getElementById('reset').addEventListener('click',function(){st=init();cmp=false;syncUI();sortCards();render();});
 doc.addEventListener('keydown',function(e){if(e.key==='/'&&!/^(INPUT|SELECT|TEXTAREA)$/.test((doc.activeElement||{}).nodeName||'')){e.preventDefault();doc.getElementById('q').focus();}});
 
 /* Ansicht: Sprache, Hell/Dunkel, Größe */
@@ -425,11 +548,13 @@ function start(){
   L=lg==='en'?'en':'de';
   [].forEach.call(doc.querySelectorAll('[data-lang]'),function(b){b.setAttribute('aria-pressed',b.dataset.lang===L?'true':'false');});
   buildAll();syncUI();sortCards();
+  var m=location.hash.match(/^#e(\d+)$/);if(m)open(m[1]);
 }
 window.cybApp={setTheme:function(t){setTheme(t==='light'?'light':'dark',true);},setLang:function(l){l=l==='en'?'en':'de';if(l!==L)setLang(l,true);}};
 start();
 function laden(url,cb){if(location.protocol==='file:')return;try{fetch(url+(url.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)cb(j);}).catch(function(){});}catch(e){}}
 laden('data.json',function(j){if(j&&j.faelle&&JSON.stringify(j)!==JSON.stringify(EUD)){EUD=j;prepare();buildAll();syncUI();sortCards();}});
+laden('auto.json',function(j){if(j&&j.faelle){AUTOD=j;buildAuto();}});
 laden('../dach/data.json',function(j){if(j&&j.geprueft){DACHD=j.geprueft.map(function(f){return {id:f.id,land:f.land,status:f.status,datum:f.datum};});prepare();buildAll();syncUI();sortCards();}});
 window.cybEU={st:function(){return st;},render:render,faelle:function(){return faelle;},dach:function(){return dachF;}};
 })();

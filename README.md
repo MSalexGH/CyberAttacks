@@ -52,4 +52,5 @@ Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, H
 
 - `eu/data.json` enthält die Fälle außerhalb von Deutschland und Österreich (EU-27); `eu/index.html` ist daraus erzeugt. Deutschland und Österreich liest die Seite zur Laufzeit aus `dach/data.json`, die Schweiz ist nicht EU und fehlt.
 - Neu bauen nach Änderungen an Daten oder Vorlage: `python tools/eu_seite_bauen.py` (benötigt `tools/eu_karte.json`, Kartengeometrie aus Natural Earth, erzeugt mit `python tools/eu_karte_bauen.py`, braucht `shapely`).
-- Die EU-Fälle sind manuell aus öffentlichen Quellen recherchiert und werden noch nicht automatisch ergänzt.
+- Die EU-Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im 3-Tage-Lauf neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite zeigt sie getrennt als „Automatisch erfasst“.
+- Die Seite bietet Detailansicht (Direktlink `#e45`), Zeitleiste, Filter nach Status, Land, Zeitraum und Art, CSV-Export und Teilen der Ansicht.
