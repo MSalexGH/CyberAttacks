@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "faelle": [
   {
    "id": 1,
@@ -296,12 +296,13 @@
    "branche": "Steuerverwaltung",
    "branche_en": "Tax administration",
    "status": "conf",
-   "text": "Der Finanzdienst bestätigte auf seiner Website einen Cyberangriff, bei dem Daten von rund 600.000 Belgiern (v. a. Namen und Postleitzahlen, teils Adressen und Kontonummern) abflossen. CCB, Datenschutzbehörde und Bundespolizei wurden informiert; Täter nicht genannt.",
-   "text_en": "The federal finance service confirmed on its website a cyberattack in which data of about 600,000 Belgians (mainly names and postal codes, in some cases addresses and bank account numbers) was taken. The CCB, the data protection authority and federal police were informed; perpetrator not stated.",
+   "text": "Der Finanzdienst bestätigte einen Cyberangriff, bei dem Daten von rund 600.000 Belgiern (v. a. Namen und Postleitzahlen) abflossen; bei etwa 27.000 älteren Dossiers (vor Mitte 2020) auch Adressen und Kontonummern. CCB, Datenschutzbehörde und Bundespolizei wurden informiert; Täter nicht genannt.",
+   "text_en": "The federal finance service confirmed a cyberattack in which data of about 600,000 Belgians (mainly names and postal codes) was taken, including addresses and bank account numbers for about 27,000 older files (before mid-2020). The CCB, data protection authority and federal police were informed; perpetrator not stated.",
    "quellen": [
     "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
     "https://www.hln.be/binnenland/fod-financien-slachtoffer-van-cyberaanval-persoonsgegevens-van-zon-600-000-belgen-buitgemaakt-ook-bankrekeningnummers~ae603d64/"
-   ]
+   ],
+   "upd": "2026-12-22"
   },
   {
    "id": 17,
@@ -504,12 +505,14 @@
    "branche": "Öffentliche Verwaltung",
    "branche_en": "Public administration",
    "status": "conf",
-   "text": "Das Ministerium meldete am 10. Dezember einen Cyberangriff und trennte seine Systeme vom Netz; Portál občana, Portál veřejné správy und eDoklady sowie Webseiten von Polizei und Feuerwehr waren nicht erreichbar. Die Herkunft ist laut Minister nicht bestätigt; der Angriff zielte laut Ministerium nicht auf Basisregister.",
-   "text_en": "The ministry reported a cyberattack on 10 December and disconnected its systems; the citizen portal, the public administration portal and eDoklady as well as police and fire service websites were unavailable. The origin is unconfirmed per the minister; the ministry says the attack did not target core registers.",
+   "text": "Nach dem Angriff vom 10. Dezember, der laut Innenressort über eine am Netz hängende Gewerkschaftsanwendung mit einem Passwort von 2014 erfolgte, entließ die Regierung am 21. Dezember den Direktor der Cyberagentur NÚKIB, Lukáš Kintr, der die Begründung zurückweist. Der Angreifer ist nicht identifiziert; ein früherer Eindringling war laut Ressort etwa von Oktober 2023 bis Februar 2025 im Ministeriumsnetz.",
+   "text_en": "After the 10 December attack, which according to the Interior Ministry came through an internet-connected trade union application using a password dating from 2014, the government dismissed Lukáš Kintr, director of the cyber agency NÚKIB, on 21 December; he rejects the justification. The attacker has not been identified; an earlier intruder was inside the ministry network from about October 2023 to February 2025, the ministry says.",
    "quellen": [
-    "https://www.aktualnosti.cz/ministerstvo-vnitra-kyberneticky-utok-edoklady/",
+    "https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/",
+    "https://www.techtimes.com/articles/332850/20261222/czech-cyber-chief-lukas-kintr-fired-after-hackers-breach-interior-ministry.htm",
     "https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-technicky-souhrn/"
-   ]
+   ],
+   "upd": "2026-12-22"
   },
   {
    "id": 28,
@@ -523,12 +526,13 @@
    "branche": "Bank",
    "branche_en": "Banking",
    "status": "conf",
-   "text": "Die staatliche Bank bestätigte einen am 20. Dezember von internen Sicherheitssystemen erkannten Cyberangriff (unbefugter Zugriff) und setzte Website und App vorsorglich aus; Geldautomaten und Kartenzahlungen funktionieren. Laut CGD und der Behörde CNCS gibt es keine Hinweise auf Datenmissbrauch oder Kontozugriffe.",
-   "text_en": "The state-owned bank confirmed a cyberattack (unauthorised access) detected by internal security systems on 20 December and suspended its website and app as a precaution; ATMs and card payments work. According to CGD and the CNCS authority there is no evidence of data misuse or account access.",
+   "text": "Die staatliche Bank bestätigte einen am 20. Dezember erkannten Cyberangriff und setzte Website und App vorsorglich aus; laut CNCS gibt es bislang keine Hinweise auf kompromittierte Kundendaten oder Konten. Seit dem Abend des 21. Dezember ist die Website wieder erreichbar, die übrigen Dienste werden schrittweise wiederhergestellt (laut CNCS voraussichtlich bis 23. Dezember).",
+   "text_en": "The state-owned bank confirmed a cyberattack detected on 20 December and suspended its website and app as a precaution; according to the CNCS there is so far no evidence that customer data or accounts were compromised. The website has been back since the evening of 21 December and other services are being restored gradually (expected by 23 December, per the CNCS).",
    "quellen": [
-    "https://www.tsf.pt/economia/artigo/cgd-alvo-de-ciberataque-suspenso-acesso-ao-site-e-aplicacao/18161256",
-    "https://cincodias.elpais.com/companias/2026-12-21/el-mayor-banco-de-portugal-caixa-geral-de-depositos-suspende-toda-su-operativa-online-por-un-ciberataque.html"
-   ]
+    "https://www.rtp.pt/noticias/economia/ciberataque-cgd-retoma-disponibilizacao-de-servicos_n1787160",
+    "https://www.tsf.pt/economia/artigo/cgd-alvo-de-ciberataque-suspenso-acesso-ao-site-e-aplicacao/18161256"
+   ],
+   "upd": "2026-12-22"
   },
   {
    "id": 29,
@@ -708,12 +712,15 @@
    "art": "Ransomware",
    "branche": "Gesundheitswesen",
    "branche_en": "Healthcare",
-   "status": "part",
-   "text": "Die Gruppe Rhysida reklamierte am 9. Dezember den Diebstahl von rund 2,5 Millionen DICOM-Objekten (ca. 193.000 Untersuchungen); die Authentizität ist nicht bestätigt. Liguria Digitale bestätigte laut der abgerufenen Quelle den Zugriff auf das PACS-System im Rechenzentrum der früheren ASL.",
-   "text_en": "The group Rhysida claimed on 9 December to have stolen about 2.5 million DICOM objects (approx. 193,000 examinations); authenticity is not confirmed. According to the source retrieved, Liguria Digitale confirmed access to the PACS system in the former ASL's data centre.",
+   "status": "media",
+   "text": "Die Gruppe Rhysida reklamierte am 9. Dezember den Diebstahl von rund 2,5 Millionen DICOM-Objekten aus dem PACS-System der früheren ASL 2 Savonese. ATS Liguria erklärte am 10. Dezember, die bisherigen Kontrollen hätten keinen Beleg für ein Eindringen ergeben und ein Datendiebstahl sei nicht bestätigt.",
+   "text_en": "The group Rhysida claimed on 9 December to have stolen about 2.5 million DICOM objects from the PACS system of the former ASL 2 Savonese. ATS Liguria stated on 10 December that checks so far had found no evidence of an intrusion and that no data theft was confirmed.",
    "quellen": [
+    "https://www.atsliguria.it/comunicati-stampa/sicurezza-informatica-asl2-furto-dati-non-confermato.html",
+    "https://www.ansa.it/liguria/notizie/2026/12/10/attacco-hacker-alla-asl-2-di-savona-nessun-furto-di-dati-confermato_44bcfc54-3939-4e02-8d69-15d5b0e30e2f.html",
     "https://nakedpact.com/it/blog/asl-savona-sotto-attacco-ransomware-193mila-referti-medici-a-rischio"
-   ]
+   ],
+   "upd": "2026-12-22"
   },
   {
    "id": 39,
@@ -752,6 +759,490 @@
     "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3148116/po-zinios-apie-16-incidentu-rc-sustabde-9-istaigu-prieiga-prie-sistemu-duomenu",
     "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/18/news/registru-centras-laikinai-sustabde-devyniu-istaigu-prieiga-prie-sistemu-duomenu-45426357"
    ]
+  },
+  {
+   "id": 41,
+   "name": "Call Waves Solutions Finland (Kundenservice u. a. für Helen, VAV, Kela-Taxis, Ruokavirasto)",
+   "land": "FI",
+   "ort": "Helsinki",
+   "lat": 60.17,
+   "lon": 24.94,
+   "datum": "2026-12-11",
+   "art": "Datenleck",
+   "branche": "Kundenservice-Dienstleister",
+   "branche_en": "Customer service provider",
+   "status": "conf",
+   "text": "Der Kundenservice-Dienstleister Call Waves Solutions Finland wurde am 11. Dezember Ziel eines Cyberangriffs; betroffen sind Auftraggeber wie der Energieversorger Helen, die Wohnungsgesellschaft VAV und die Lebensmittelbehörde Ruokavirasto (Hunderegister). Laut Ruokavirasto können Namen, Personenkennzahlen und Kontaktdaten abgeflossen sein; der Täter wird nicht genannt.",
+   "text_en": "Customer service provider Call Waves Solutions Finland was hit by a cyberattack on 11 December; affected clients include energy utility Helen, housing company VAV and the Finnish Food Authority Ruokavirasto (dog register). According to Ruokavirasto, names, personal identity codes and contact details may have leaked; the perpetrator is not stated.",
+   "quellen": [
+    "https://www.ruokavirasto.fi/tietoa-meista/uutiset/koirarekisterin-asiakaspalvelun-alihankkijayritykseen-on-kohdistunut-tietomurto/",
+    "https://www.stara.fi/2026/12/18/asiakaspalveluyhtioon-tietomurto-sahkoyhtioiden-ja-kela-taksien-asiakastietoja-ehka-vuotanut/",
+    "https://www.vantaansanomat.fi/paikalliset/10050099"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 42,
+   "name": "Mtech Digital Solutions",
+   "land": "FI",
+   "ort": "Helsinki",
+   "lat": 60.17,
+   "lon": 24.94,
+   "datum": "2026-12-19",
+   "art": "Datenleck",
+   "branche": "IT / Agrarsoftware",
+   "branche_en": "IT / agricultural software",
+   "status": "conf",
+   "text": "Ein Angreifer nutzte am Wochenende des 19. Dezember eine Schwachstelle in einem Webdienst von Mtech, worauf das Unternehmen alle Dienste vom Internet trennte. Aus dem Kundenverwaltungssystem wurden Namen, Telefonnummern, E-Mail- und Postadressen von Landwirtschaftskunden kopiert; das Kyberturvallisuuskeskus und der Datenschutzbeauftragte wurden informiert, der Täter wird nicht genannt.",
+   "text_en": "On the weekend of 19 December an attacker exploited a vulnerability in one of Mtech's web services, after which the company disconnected all its services from the internet. Names, phone numbers, email and postal addresses of farm customers were copied from the customer management system; the National Cyber Security Centre and the data protection ombudsman were informed, the perpetrator is not stated.",
+   "quellen": [
+    "https://www.faba.fi/fi/post/2026/12/tietoa-mtechin-tietomurrosta-ja-palveluiden-palauttamisesta"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 43,
+   "name": "Directo",
+   "land": "EE",
+   "ort": "Tallinn",
+   "lat": 59.44,
+   "lon": 24.75,
+   "datum": "2026-12-19",
+   "art": "Sonstiges",
+   "branche": "IT / Unternehmenssoftware",
+   "branche_en": "IT / business software",
+   "status": "conf",
+   "text": "Der estnische Anbieter von Unternehmenssoftware wurde am 19. Dezember Ziel eines Cyberangriffs, bei dem ein Angreifer auf einen Teil der Server gelangte. Laut Firma blieben die Daten der meisten Kunden unberührt, einzelne Dienste (Smart-ID-Login, EDI, Bankschnittstellen) wurden noch wiederhergestellt, die Aufklärung läuft mit der Behörde RIA; Täter nicht genannt.",
+   "text_en": "The Estonian business software provider was hit by a cyberattack on 19 December in which an attacker gained access to part of its servers. The company says most customers' data was unaffected, some services (Smart-ID login, EDI, bank links) were still being restored and the incident is being investigated with the authority RIA; perpetrator not stated.",
+   "quellen": [
+    "https://www.postimees.ee/majandus/8605186/kuberrunnak-hairis-eesti-tarkvarafirma-tood",
+    "https://www.aripaev.ee/uudised/2026/12/21/eesti-aritarkvarafirmat-tabas-kuberrunnak"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 44,
+   "name": "Latvijas Sabiedriskais medijs (LSM.lv)",
+   "land": "LV",
+   "ort": "Riga",
+   "lat": 56.95,
+   "lon": 24.11,
+   "datum": "2026-12-18",
+   "art": "DDoS",
+   "branche": "Medien (öffentlich-rechtlich)",
+   "branche_en": "Media (public broadcaster)",
+   "status": "conf",
+   "text": "Der öffentlich-rechtliche Medienanbieter meldete, dass am 18. Dezember rund eine halbe Stunde lang massenhaft automatisierte Anfragen auf lsm.lv gerichtet wurden. Die Abwehrsysteme blockierten die Anfragen, Betrieb und digitale Dienste waren laut LSM nicht beeinträchtigt; Täter nicht genannt.",
+   "text_en": "The public broadcaster reported that on 18 December its website lsm.lv was targeted with mass automated requests for about half an hour. Its defences blocked the requests and LSM says operations and digital services were not affected; perpetrator not stated.",
+   "quellen": [
+    "https://lasi.lv/par-svarigo/latvija/pret-portalu-lsm-lv-versts-kiberuzbrukums.53001",
+    "https://www.la.lv/lsm-sodien-piedzivoja-kiberuzbrukumu"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 45,
+   "name": "Muziker",
+   "land": "SK",
+   "ort": "Lozorno",
+   "lat": 48.33,
+   "lon": 17.04,
+   "datum": "2026-12-17",
+   "art": "Datenleck",
+   "branche": "Online-Handel (Musikinstrumente)",
+   "branche_en": "Online retail (musical instruments)",
+   "status": "conf",
+   "text": "Der Online-Händler informierte Kunden, dass sich am 17. Dezember eine unbekannte Person Zugriff auf seine Systeme verschaffte; betroffen sind Namen, Kontaktdaten, Adressen und Bestelldaten, teils auch Passwörter in unlesbarer Form und Bankkontonummern. Zahlungskartendaten sind laut Muziker nicht betroffen, Zahl der Betroffenen und Täter nicht genannt.",
+   "text_en": "The online retailer told customers that an unknown person gained access to its systems on 17 December; names, contact details, addresses and order data were affected, in some cases also protected passwords and bank account numbers. Muziker says payment card data is not affected; number of people affected and perpetrator not stated.",
+   "quellen": [
+    "https://www.aktuality.sk/clanok/qUuM84h/unik-dat-z-e-shopu-muziker-neznamy-utocnik-ziskal-pristup-k-udajom-zakaznikov/",
+    "https://www.bitdefender.com/en-us/blog/hotforsecurity/muziker-data-breach"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 46,
+   "name": "Verkehrsministerium der Slowakischen Republik (Ministerstvo dopravy SR)",
+   "land": "SK",
+   "ort": "Bratislava",
+   "lat": 48.15,
+   "lon": 17.11,
+   "datum": "2026-12-11",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung / Verkehr",
+   "branche_en": "Public administration / transport",
+   "status": "conf",
+   "text": "Das Ministerium wurde am 11. Dezember Ziel eines Cyberangriffs, trennte alle Systeme vom Internet und arbeitete danach nur eingeschränkt. Öffentliche Dienste wie das Straßenverkehrs-Informationssystem JISCD blieben verfügbar; Täter nicht genannt.",
+   "text_en": "The ministry was hit by a cyberattack on 11 December, disconnected all systems from the internet and then worked in limited mode. Public services such as the road transport information system JISCD remained available; perpetrator not stated.",
+   "quellen": [
+    "https://hnonline.sk/finweb/ekonomika/96318461-ministerstvo-dopravy-riesi-nasledky-kyberutoku-muselo-odpojit-vsetky-systemy",
+    "https://www.topky.sk/cl/10/9580445/Ministerstvo-dopravy-celilo-kybernetickemu-utoku--Vsetky-systemy-odpojilo-od-internetu--komunikacia-je-obmedzena",
+    "https://it-dk.sk/blog/hackerske-utoky-december-2026"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 47,
+   "name": "Universität Maribor (Univerza v Mariboru)",
+   "land": "SI",
+   "ort": "Maribor",
+   "lat": 46.56,
+   "lon": 15.65,
+   "datum": "2026-12-06",
+   "art": "Sonstiges",
+   "branche": "Hochschule",
+   "branche_en": "Higher education",
+   "status": "part",
+   "text": "Die Universität bestätigte einen am 6. Dezember erkannten Sicherheitsvorfall mit Netzwerk-Scans, Zugriffsversuchen und kompromittierten Systemen unter Einsatz eines KI-basierten Werkzeugs. Eine Gruppe „NCO Group“ bietet angeblich rund 92.000 Datensätze an; einen Abfluss aus den zentralen Datenbanken hat die Universität nach eigenen Angaben nicht festgestellt.",
+   "text_en": "The university confirmed a security incident detected on 6 December involving network scanning, access attempts and compromised systems, using an AI-based tool. A group called \"NCO Group\" claims to offer about 92,000 records; the university says it has not detected any outflow from its central databases.",
+   "quellen": [
+    "https://www.24ur.com/novice/znanost-in-tehnologija/hekerji-trdijo-da-prodajajo-podatke-univerze-v-mariboru-omenili-tudi-policijo.html",
+    "https://www.rtvslo.si/znanost-in-tehnologija/univerza-v-mariboru-in-policija-domnevno-zrtvi-kibernetskega-napada/802544"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 48,
+   "name": "Fina (Financijska agencija)",
+   "land": "HR",
+   "ort": "Zagreb",
+   "lat": 45.81,
+   "lon": 15.98,
+   "datum": "2026-12-01",
+   "art": "Datenleck",
+   "branche": "Staatlicher Finanzdienstleister",
+   "branche_en": "State financial services agency",
+   "status": "conf",
+   "text": "Die Finanzagentur stellte am 1. Dezember eine Datenschutzverletzung nach einem Cyberangriff auf einen externen Dienstleister ihrer Website fest. Potenziell betroffen sind Angaben aus Kontakt- und Newsletterformularen (u. a. Name, E-Mail, Steuernummer OIB, Telefon); Finas interne Systeme sind nach eigenen Angaben nicht betroffen.",
+   "text_en": "The financial agency identified a personal data breach on 1 December following a cyberattack on an external provider servicing its website. Data from contact and newsletter forms (including name, email, tax number OIB, phone) is potentially affected; Fina says its internal systems were not affected.",
+   "quellen": [
+    "https://www.fina.hr/novosti/obavijest-o-povredi-osobnih-podataka",
+    "https://www.glasistre.hr/hrvatska/2026/12/05/fina-na-udaru-hakera-gradanima-upuceno-vazno-upozorenje-1092402"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 49,
+   "name": "Nationales Statistikinstitut Bulgariens (NSI)",
+   "land": "BG",
+   "ort": "Sofia",
+   "lat": 42.7,
+   "lon": 23.32,
+   "datum": "2026-12-18",
+   "art": "Sonstiges",
+   "branche": "Öffentliche Verwaltung / Statistik",
+   "branche_en": "Public administration / statistics",
+   "status": "conf",
+   "text": "Das Statistikinstitut wurde in der Nacht zum 18. Dezember Ziel eines externen Hackerangriffs, worauf Website und elektronische Dienste vorübergehend eingeschränkt wurden. Laut Institutspräsident sind keine statistischen Daten kompromittiert, die Wiederherstellung wurde für den 22. Dezember erwartet; Täter nicht genannt.",
+   "text_en": "The statistics institute was hit by an external hacking attack overnight into 18 December, after which its website and electronic services were temporarily restricted. According to its president no statistical data was compromised and restoration was expected on 22 December; perpetrator not stated.",
+   "quellen": [
+    "https://www.bta.bg/bg/news/economy/1272154-saytat-na-nsi-shte-bade-vazstanoven-dnes-sled-hakerskata-ataka-nyama-komprometi",
+    "https://eurocom.bg/2026/12/22/hakerska-ataka-sreshtu-nsi-spored-instituta-nyama-tech-na-danni/"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 50,
+   "name": "Fio banka",
+   "land": "CZ",
+   "ort": "Prag",
+   "lat": 50.08,
+   "lon": 14.44,
+   "datum": "2026-12-21",
+   "art": "Sonstiges",
+   "branche": "Bank",
+   "branche_en": "Banking",
+   "status": "conf",
+   "text": "Die Bank (Tschechien und Slowakei) bestätigte, dass ein Angreifer am 21. Dezember über öffentlich bekannte Nummern von Transparenzkonten betrügerische Zahlungen bei rund 30 Kunden auslöste. Den Schaden schätzt sie auf 500.000 Euro, die Kunden werden entschädigt; Täter nicht genannt.",
+   "text_en": "The bank (Czech Republic and Slovakia) confirmed that on 21 December an attacker used publicly known transparent-account numbers to execute fraudulent payments affecting about 30 customers. It estimates the damage at EUR 500,000 and is refunding customers; perpetrator not stated.",
+   "quellen": [
+    "https://www.denik.cz/evropa/kyberutok-pripravil-klienty-fio-banky-o-12-milionu-banka-jim-penize-vraci/",
+    "https://www.finsider.sk/ucty/fio-banka-kyberutok-december-2026/"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 51,
+   "name": "Organización Nacional de Trasplantes (ONT)",
+   "land": "ES",
+   "ort": "Madrid",
+   "lat": 40.42,
+   "lon": -3.7,
+   "datum": "2026-12-11",
+   "art": "Sonstiges",
+   "branche": "Gesundheitswesen / Organtransplantation",
+   "branche_en": "Healthcare / organ transplantation",
+   "status": "conf",
+   "text": "Die nationale Transplantationsorganisation meldete am 11. Dezember einen Cyberangriff, kappte den Fernzugriff auf ihre Informationssysteme und aktivierte einen Notfallplan. Spenden und Transplantationen liefen verlangsamt weiter, das Kryptologiezentrum CCN ermittelt; sensible Daten waren laut Berichten nicht kompromittiert, Täter nicht genannt.",
+   "text_en": "The national transplant organisation reported a cyberattack on 11 December, cut remote access to its information systems and activated a contingency plan. Donation and transplants continued at a slower pace and the CCN is investigating; according to reports no sensitive data was compromised, perpetrator not stated.",
+   "quellen": [
+    "https://www.rtve.es/noticias/20261211/organizacion-nacional-trasplantes-sufre-ciberataque-pero-no-paraliza-donaciones/17354196.shtml",
+    "https://es.euronews.com/2026/12/11/organizacion-nacional-trasplantes-sufre-ciberataque-ralentiza-funcionamiento"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 52,
+   "name": "Kutxabank",
+   "land": "ES",
+   "ort": "Bilbao",
+   "lat": 43.26,
+   "lon": -2.93,
+   "datum": "2026-12-21",
+   "art": "Datenleck",
+   "branche": "Bank",
+   "branche_en": "Banking",
+   "status": "conf",
+   "text": "Die Bank meldete am 21. Dezember einen unbefugten Zugriff auf Server eines externen Anbieters, die Nebenwebsites und Kontaktformulare mit personenbezogenen Daten hosten. Bankdaten sind nach ersten Analysen nicht betroffen, Behörden und Betroffene werden informiert; Umfang und Täter nicht genannt.",
+   "text_en": "On 21 December the bank reported unauthorised access to servers run by an external provider that host secondary websites and contact forms containing personal data. Initial analysis indicates no banking data is affected, and authorities and affected people are being informed; scope and perpetrator not stated.",
+   "quellen": [
+    "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/",
+    "https://www.rtve.es/noticias/20261222/kutxabank-detecta-ciberataque-acceso-datos-personales-clientes-formularios-contacto/17370691.shtml"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 53,
+   "name": "E.Leclerc (Kundenkarten)",
+   "land": "FR",
+   "ort": "Ivry-sur-Seine",
+   "lat": 48.81,
+   "lon": 2.39,
+   "datum": "2026-12-18",
+   "art": "Datenleck",
+   "branche": "Einzelhandel",
+   "branche_en": "Retail",
+   "status": "conf",
+   "text": "E.Leclerc bestätigte einen am 18. Dezember erkannten unbefugten Zugriff auf eine Datenbank mit Daten von Kundenkarteninhabern (u. a. Namen, Geburtsdaten, Adressen, Telefonnummern, E-Mail, Kartennummern). Bankdaten, Geheimcodes und Passwörter sind laut Unternehmen nicht betroffen, die CNIL wurde informiert; Zahl und Täter nicht genannt.",
+   "text_en": "E.Leclerc confirmed unauthorised access, detected on 18 December, to a database of loyalty card holders (including names, dates of birth, addresses, phone numbers, emails, card numbers). The company says bank data, secret codes and passwords are not affected and the CNIL was informed; number affected and perpetrator not stated.",
+   "quellen": [
+    "https://www.lefigaro.fr/societes/noms-adresses-numeros-de-telephone-e-leclerc-victime-d-une-cyberattaque-visant-les-detenteurs-de-cartes-de-fidelite-20261220",
+    "https://www.france24.com/fr/info-en-continu/20261220-e-leclerc-cibl%C3%A9-par-une-cyberattaque-des-donn%C3%A9es-de-cartes-de-fid%C3%A9lit%C3%A9-compromises"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 54,
+   "name": "Fnac Darty",
+   "land": "FR",
+   "ort": "Ivry-sur-Seine",
+   "lat": 48.81,
+   "lon": 2.39,
+   "datum": "2026-12-21",
+   "art": "Datenleck",
+   "branche": "Einzelhandel",
+   "branche_en": "Retail",
+   "status": "conf",
+   "text": "Fnac Darty informierte am 21. Dezember Kunden, dass ein Angreifer über eine Anwendungsschwachstelle Daten aus einer Datenbank extrahiert hat (Namen, E-Mail- und Postadressen). Bankdaten und Passwörter sind laut Konzern nicht betroffen; Zahl der Betroffenen und Täter nicht genannt.",
+   "text_en": "On 21 December Fnac Darty told customers that an attacker exploited an application flaw to extract data from a database (names, email and postal addresses). The group says bank data and passwords are not affected; number of people affected and perpetrator not stated.",
+   "quellen": [
+    "https://www.france24.com/fr/info-en-continu/20261221-fnac-darty-vis%C3%A9-par-une-cyberattaque-des-coordonn%C3%A9es-susceptibles-d-%C3%AAtre-compromises",
+    "https://www.leparisien.fr/high-tech/fnac-darty-et-ikea-victimes-de-cyberattaques-des-noms-et-adresses-e-mail-compromises-21-12-2026-45OMHI252BDIPOL2YIOOK4DG6I.php",
+    "https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 55,
+   "name": "Sumeria (Lydia Solutions)",
+   "land": "FR",
+   "ort": "Paris",
+   "lat": 48.86,
+   "lon": 2.35,
+   "datum": "2026-12-21",
+   "art": "Datenleck",
+   "branche": "Online-Bank",
+   "branche_en": "Online banking",
+   "status": "conf",
+   "text": "Die Online-Bank der Lydia-Gruppe meldete am 21. Dezember einen Cyberangriff auf mehrere Dienste und schränkte einzelne vorsorglich ein. Nach ersten Erkenntnissen wurden Namen, E-Mail-Adressen und Kontostände von weniger als 300 Kunden abgezogen, ein finanzieller Schaden ist nicht festgestellt; CNIL informiert und Anzeige erstattet.",
+   "text_en": "Lydia Group's online bank reported a cyberattack on several services on 21 December and restricted some of them as a precaution. Initial findings show names, email addresses and account balances of fewer than 300 customers were extracted, with no financial impact identified; the CNIL was informed and a complaint filed.",
+   "quellen": [
+    "https://www.leparisien.fr/faits-divers/la-banque-en-ligne-sumeria-annonce-avoir-ete-victime-dune-cyberattaque-des-donnees-personnelles-de-300-clients-volees-22-12-2026-JFJDPLKKQBCMRGHVZFSOQLGH4Y.php",
+    "https://www.moneyvox.fr/banque-en-ligne/actualites/111836/la-banque-en-ligne-sumeria-victime-une-cyberattaque-les-donnees-personnelles-de-300-clients-volees"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 56,
+   "name": "Polskie Sieci Elektroenergetyczne (PSE)",
+   "land": "PL",
+   "ort": "Konstancin-Jeziorna",
+   "lat": 52.09,
+   "lon": 21.12,
+   "datum": "2026-12-21",
+   "art": "Systemausfall",
+   "branche": "Energie / Übertragungsnetz",
+   "branche_en": "Energy / transmission grid",
+   "status": "conf",
+   "text": "Der polnische Übertragungsnetzbetreiber nahm am 21. Dezember nach einem Cyberangriff seine Unternehmenswebsite pse.pl vorübergehend offline. Netzführungssysteme und Stromversorgung waren laut PSE nicht betroffen; Täter nicht genannt.",
+   "text_en": "Poland's transmission system operator temporarily took its corporate website pse.pl offline after a cyberattack on 21 December. PSE says grid management systems and the power supply were not affected; perpetrator not stated.",
+   "quellen": [
+    "https://www.polskieradio.pl/395/7784/Artykul/3766073,polish-power-grid-operator-pse-hit-by-cyberattack-power-system-unaffected",
+    "https://biznes.pap.pl/wiadomosci/firmy/strona-internetowa-zostala-pse-zaatakowana-wewnetrzne-systemy-pracuja-poprawnie"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 57,
+   "name": "Coop Sverige / PayEx (Coop Matkonto)",
+   "land": "SE",
+   "ort": "Stockholm",
+   "lat": 59.33,
+   "lon": 18.07,
+   "datum": "2026-12-11",
+   "art": "Datenleck",
+   "branche": "Einzelhandel / Zahlungskarten",
+   "branche_en": "Retail / payment cards",
+   "status": "conf",
+   "text": "Über einen Systemlieferanten des Kartenherausgebers PayEx verschaffte sich ein Unbefugter Zugang zu Daten; betroffen sind rund 200.000 aktuelle und frühere Inhaber der Karte Coop Matkonto (möglich: Namen, E-Mail, Telefon, Personennummer). Coops eigene Systeme und die Guthaben sind nicht betroffen, IMY wurde informiert; Täter nicht genannt.",
+   "text_en": "An unauthorised party gained access to data via a system supplier of card issuer PayEx; about 200,000 current and former holders of the Coop Matkonto card are affected (possibly names, email, phone, personal identity number). Coop's own systems and account balances are not affected and IMY was notified; perpetrator not stated.",
+   "quellen": [
+    "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
+    "https://ebuildersecurity.se/cyber-news/dataintrang-coop-payex-matkonto-200000-kunder/"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 58,
+   "name": "Lunar (Digitalbank)",
+   "land": "DK",
+   "ort": "Aarhus",
+   "lat": 56.16,
+   "lon": 10.2,
+   "datum": "2026-12-11",
+   "art": "Datenleck",
+   "branche": "Bank",
+   "branche_en": "Banking",
+   "status": "conf",
+   "text": "Angreifer drangen am 11. Dezember in ein internes System der Digitalbank ein und erlangten bei 1.126 dänischen Kunden Kopien von Führerscheinen und Gesundheitskarten sowie weitere sensible Daten. Bei weiteren 1.341 Kunden in Dänemark, Norwegen und Schweden wurden Kontaktdaten kompromittiert; Konten waren nicht betroffen, Täter unbekannt.",
+   "text_en": "Attackers broke into an internal system of the digital bank on 11 December and obtained copies of driving licences and health cards plus other sensitive data of 1,126 Danish customers. Contact details of a further 1,341 customers in Denmark, Norway and Sweden were compromised; accounts were not affected, perpetrator unknown.",
+   "quellen": [
+    "https://www.berlingske.dk/business/kunder-hos-onlinebank-har-faaet-laekket-personfoelsomme-oplysninger",
+    "https://icare.dk/lunar-hackerangreb-id-kopier-stjaalet/",
+    "https://www.recordere.dk/2026/12/hackere-slap-ind-hos-lunar-billeder-af-koerekort-og-sygesikringsbevis-er-laekket/"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 59,
+   "name": "Stichting Epilepsie Instellingen Nederland (SEIN)",
+   "land": "NL",
+   "ort": "Heemstede",
+   "lat": 52.35,
+   "lon": 4.62,
+   "datum": "2026-12-02",
+   "art": "Datenleck",
+   "branche": "Gesundheitswesen",
+   "branche_en": "Healthcare",
+   "status": "conf",
+   "text": "Über eine externe Datenplattform stahlen Hacker beim Epilepsie- und Schlafzentrum SEIN Personendaten inklusive Bürgerservicenummern sowie Medikationsübersichten, Diagnosen und Aufnahmedaten. SEIN geht davon aus, dass alle 49.000 aktuellen und früheren Patienten betroffen sind (noch in Prüfung); Täter nicht genannt.",
+   "text_en": "Via an external data platform, hackers stole personal data including citizen service numbers as well as medication overviews, diagnoses and admission data from the epilepsy and sleep centre SEIN. SEIN assumes all 49,000 current and former patients are affected (still being verified); perpetrator not stated.",
+   "quellen": [
+    "https://nos.nl/artikel/2644004-medische-gegevens-van-tienduizenden-epilepsiepatienten-gestolen",
+    "https://www.gezondermeer.nl/datalek-epilepsiecentrum-sein/"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 60,
+   "name": "Vilniaus Centro poliklinika",
+   "land": "LT",
+   "ort": "Vilnius",
+   "lat": 54.69,
+   "lon": 25.28,
+   "datum": "2026-12-18",
+   "art": "Datenleck",
+   "branche": "Gesundheitswesen (Poliklinik)",
+   "branche_en": "Healthcare (outpatient clinic)",
+   "status": "conf",
+   "text": "Die Poliklinik bestätigte einen Cybervorfall im Zusammenhang mit der Microsoft-Schwachstelle NemesisIIS; nach vorläufigen Angaben können Daten von mehr als 120.000 Patienten (Namen, Personenkennzahlen, Telefon, E-Mail, Anschrift) abgeflossen sein. Gesundheitsdaten sind laut Poliklinik sicher, Experten von ENISA wurden hinzugezogen.",
+   "text_en": "The clinic confirmed a cyber incident linked to the Microsoft vulnerability NemesisIIS; according to preliminary information, data of more than 120,000 patients (names, personal codes, phone, email, address) may have leaked. The clinic says health data is safe and ENISA experts were brought in.",
+   "quellen": [
+    "https://www.lrt.lt/naujienos/sveikata/682/3151325/per-kibernetine-ataka-galejo-nuteketi-per-120-tukst-centro-poliklinikos-pacientu-duomenu",
+    "https://www.lrt.lt/naujienos/sveikata/682/3148192/po-kibernetinio-incidento-centro-poliklinika-aiskinasi-kokie-duomenys-buvo-paveikti"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 61,
+   "name": "Verteidigungsministerium und Streitkräfte Litauens (KAM / Lietuvos kariuomenė)",
+   "land": "LT",
+   "ort": "Vilnius",
+   "lat": 54.69,
+   "lon": 25.28,
+   "datum": "2026-12-18",
+   "art": "Datenleck",
+   "branche": "Verteidigung",
+   "branche_en": "Defence",
+   "status": "conf",
+   "text": "Verteidigungsminister Robertas Kaunas bestätigte am 22. Dezember, dass Angreifer in der Vorwoche in die öffentlichen E-Mail-Server von Ministerium und Streitkräften eindrangen und Zugriff auf dienstliche Korrespondenz und nicht eingestufte Dokumente erhielten. Verschlusssachen sind laut Minister nicht abgeflossen, der Umfang wird untersucht; Täter nicht genannt.",
+   "text_en": "Defence Minister Robertas Kaunas confirmed on 22 December that attackers had broken into the public email servers of the ministry and armed forces the previous week and gained access to work correspondence and unclassified documents. The minister says no classified information leaked and the scope is being investigated; perpetrator not stated.",
+   "quellen": [
+    "https://www.lrt.lt/naujienos/lietuvoje/2/3152455/kaunas-patvirtino-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius",
+    "https://www.delfi.lt/naujienos/politika/kaunas-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius-120352123"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 62,
+   "name": "EPAL (Wasserversorger Lissabon)",
+   "land": "PT",
+   "ort": "Lissabon",
+   "lat": 38.72,
+   "lon": -9.14,
+   "datum": "2026-12-08",
+   "art": "Datenleck",
+   "branche": "Wasserversorgung",
+   "branche_en": "Water utility",
+   "status": "conf",
+   "text": "Die EPAL bestätigte am 8. Dezember einen Cyberangriff auf Teile ihrer Informationssysteme inklusive Website; Versorgung und Wasserqualität waren nicht betroffen. Laut Unternehmen sind Daten interner Nutzer und direkter Kunden betroffen bzw. eine Betroffenheit von Identifikations- und Vertragsdaten nicht auszuschließen; CNCS, Datenschutzbehörde und Kriminalpolizei sind eingeschaltet.",
+   "text_en": "EPAL confirmed on 8 December a cyberattack affecting parts of its information systems including the website; supply and water quality were not affected. According to the company, data of internal users and direct customers is concerned and impact on identification and contract data cannot be ruled out; the CNCS, data protection authority and judicial police are involved.",
+   "quellen": [
+    "https://www.epal.pt/EPAL/menu/legal/not%C3%ADcias/2026/12/08/informa%C3%A7%C3%A3o-sobre-ataque-inform%C3%A1tico",
+    "https://www.epal.pt/EPAL/menu/legal/not%C3%ADcias/2026/12/17/ataque-inform%C3%A1tico---atualiza%C3%A7%C3%A3o-de-informa%C3%A7%C3%A3o",
+    "https://www.ciberseguranca.pt/atualizacao-epal-admite-acesso-a-dados-de-clientes-o-que-ainda-falta-saber/"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 63,
+   "name": "Unas Online Kft. (Webshop-Plattform)",
+   "land": "HU",
+   "ort": "Budapest",
+   "lat": 47.5,
+   "lon": 19.04,
+   "datum": "2026-12-14",
+   "art": "Datenleck",
+   "branche": "IT / E-Commerce-Plattform",
+   "branche_en": "IT / e-commerce platform",
+   "status": "conf",
+   "text": "Am 14. Dezember drang eine unbefugte Person über eine bis dahin unbekannte Schwachstelle in das System des ungarischen Webshop-Anbieters ein, der zahlreiche Händler bedient. Möglicherweise betroffen sind Namen, Kontakt- und Adressdaten, Bestellungen, IP-Adressen und Passwort-Hashes; ein Abruf ist laut Anbieter bisher nicht belegt, die Behörde NAIH wurde informiert.",
+   "text_en": "On 14 December an unauthorised person exploited a previously unknown vulnerability to access the system of the Hungarian webshop platform provider, which serves many retailers. Names, contact and address data, orders, IP addresses and password hashes may be affected; no evidence of data being viewed or copied so far, and the authority NAIH was notified.",
+   "quellen": [
+    "https://unas.hu/vasarloi_tajekoztato_sablon.html",
+    "https://444.hu/2026/12/22/megszaporodtak-az-adatvedelmi-incidensek-az-ev-vegere-tobb-nagy-ceg-ugyfelei-is-figyelmeztetest-kaptak"
+   ],
+   "neu": "2026-12-22"
+  },
+  {
+   "id": 64,
+   "name": "Dedeman",
+   "land": "RO",
+   "ort": "Bacău",
+   "lat": 46.57,
+   "lon": 26.91,
+   "datum": "2026-12-16",
+   "art": "Datenleck",
+   "branche": "Einzelhandel (Baumärkte)",
+   "branche_en": "Retail (DIY stores)",
+   "status": "conf",
+   "text": "Die Baumarktkette informierte Kunden ab dem 16. Dezember, dass aus einem früheren Anmeldesystem von dedeman.ro E-Mail-Adressen und Passwort-Hashes unbefugt extrahiert wurden. Bank-, Karten- und Personendaten wie CNP sind laut Unternehmen nicht betroffen; Zahl der Betroffenen und Täter nicht genannt.",
+   "text_en": "From 16 December the DIY chain told customers that email addresses and password hashes had been extracted without authorisation from a former login system of dedeman.ro. The company says bank and card data and personal numbers (CNP) are not affected; number of people affected and perpetrator not stated.",
+   "quellen": [
+    "https://www.go4it.ro/securitate-informatica/bresa-de-securitate-la-dedeman-adresele-de-e-mail-si-hashurile-parolelor-clientilor-au-fost-compromise-dintr-un-vechi-sistem-de-autentificare-19291649/",
+    "https://www.euronews.ro/articole/val-de-atacuri-informatice-inainte-de-craciun-datele-clientilor-dedeman-flanco-ik"
+   ],
+   "neu": "2026-12-22"
   }
  ]
 }

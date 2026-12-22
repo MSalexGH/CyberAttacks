@@ -25,18 +25,19 @@ jobs:
         run: |
           python tools/auto_update.py --days 5 --report auto-report.md
           python tools/export_data.py
+          python tools/eu_auto_update.py --days 5 --report eu-report.md
           python tools/check.py
-          cat auto-report.md >> "$GITHUB_STEP_SUMMARY"
+          cat auto-report.md eu-report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Veroeffentlichen
         run: |
-          if git diff --quiet -- dach/auto.json dach/data.json; then
+          git add dach/auto.json dach/data.json eu/auto.json
+          if git diff --cached --quiet; then
             echo "Keine Aenderung, nichts zu veroeffentlichen."
             exit 0
           fi
           git config user.name "MSalexGH"
           git config user.email "MSalexGH@users.noreply.github.com"
-          git add dach/auto.json dach/data.json
-          neu=$(grep '\[NEU\]' auto-report.md | sed -E 's/^- ([^:]+):.*/\1/' | paste -sd, - | sed 's/,/, /g')
+          neu=$(cat auto-report.md eu-report.md | grep '\[NEU\]' | sed -E 's/^- ([^:]+):.*/\1/' | paste -sd, - | sed 's/,/, /g')
           if [ -n "$neu" ]; then msg="Automatisch erfasst: $neu"; else msg="Automatisch aktualisiert $(date +%d.%m.%Y)"; fi
           git commit -m "$msg"
           git push
