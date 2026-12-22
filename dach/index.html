@@ -271,7 +271,7 @@ html.dvo{overflow:hidden}
 .dvbd{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55)}
 .dv{position:fixed;inset-block:0;inset-inline-end:0;inline-size:min(540px,100vw);z-index:51;display:flex;flex-direction:column;background:var(--panel);border-inline-start:1px solid var(--line);box-shadow:-14px 0 40px rgba(0,0,0,.45)}
 .dv header{display:flex;align-items:center;gap:14px;padding:16px 18px;border-block-end:1px solid var(--line)}
-.dv h2{flex:1;margin:0;font:700 22px/1.15 var(--cond);color:var(--white);text-transform:uppercase;letter-spacing:.01em}
+.dv h2{flex:1;min-inline-size:0;overflow-wrap:anywhere;margin:0;font:700 22px/1.15 var(--cond);color:var(--white);text-transform:uppercase;letter-spacing:.01em}
 .dv .x{flex:none;inline-size:34px;block-size:34px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--txt);font:700 15px var(--mono);cursor:pointer}
 .dv .x:hover{color:var(--white);border-color:var(--grey)}
 .dvb{flex:1;overflow:auto;padding:16px 18px 20px}
