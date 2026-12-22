@@ -4,10 +4,14 @@ Lagebilder und Dashboards zu Cyber-Angriffen.
 
 ## Inhalt
 
-| Projekt | Live | Beschreibung |
-|---|---|---|
-| DACH · Dezember 2026 | https://msalexgh.github.io/CyberAttacks/dach/ | Interaktives Dashboard (DE/EN, Hell/Dunkel, Zoom, Filter, Detailansicht, Direktlinks, CSV-Export, Grafik-Download), 62 Fälle, Länderwertung |
-| EU · Dezember 2026 | https://msalexgh.github.io/CyberAttacks/eu/ | Europakarte mit belegten Vorfällen in der EU, Umschalter DACH/EU in der oberen Leiste, Filter nach Status, Land und Zeitraum, Länderwertung |
+**Eine Seite:** https://msalexgh.github.io/CyberAttacks/ – oben im Menü zwischen **DACH** und **Europa** umschalten, ohne Seitenwechsel.
+
+| Ansicht | Inhalt |
+|---|---|
+| DACH | 62 geprüfte Fälle, Karte, Länderwertung, Zeitleiste, Filter, Detailansicht, CSV-Export, Grafik-Download (DE/EN, Hell/Dunkel, Zoom) |
+| Europa (EU-27) | Europakarte, Fälle außerhalb von Deutschland und Österreich, Zeitleiste, Filter nach Status, Land, Zeitraum und Art, Detailansicht, CSV-Export, Länderwertung |
+
+Direktlinks: `…/?v=eu` öffnet die Europa-Ansicht. Die früheren Adressen `…/dach/` und `…/eu/` leiten weiter (installierte App, geteilte Links).
 
 Grafiken (PNG/PDF/HTML) liegen unter `dach/poster/`:
 - `dach-dezember-2026-uebersicht-16x9` – Übersicht im 16:9-Format
@@ -21,7 +25,7 @@ Stand der DACH-Auswertung: 21.12.2026 (5. Prüfrunde). Alle Angaben stützen sic
 ## Bedienung des Dashboards
 
 - **Firmenname anklicken** öffnet die Detailansicht (Status, Beschreibung, alle Quellen, ähnliche Fälle filtern, Link kopieren, auf der Karte zeigen). Mit den Pfeiltasten oder „Zurück/Weiter“ blättert man durch die gefilterten Fälle, `Esc` schließt.
-- **Direktlinks:** `…/dach/#c50` öffnet Fall 50. Die Filteransicht steckt in der Adresse (`?l=AT&s=conf&q=wien`), „Ansicht teilen“ kopiert sie.
+- **Direktlinks:** `…/#c50` öffnet Fall 50. Die Filteransicht steckt in der Adresse (`?l=AT&s=conf&q=wien`), „Ansicht teilen“ kopiert sie.
 - **Klick auf Gruppen- oder Dienstleister-Marke** filtert auf alle Fälle dazu, **Klick auf eine Länderzeile** in der Länderwertung auf dieses Land.
 - **Kompakt**, **Quellen aufklappen**, **CSV exportieren** (nur die gefilterten Fälle, Excel-tauglich).
 - **NEU:** Fälle, die seit dem letzten Besuch hinzugekommen sind, sind markiert und mit „Nur neu“ filterbar (wird nur im Browser gespeichert).
@@ -38,7 +42,7 @@ Ein Fall wird nur übernommen, wenn alle Prüfungen bestehen (`tools/auto_update
 3. Das Land (AT/DE/CH) ergibt sich eindeutig aus den Artikeltexten; das Ausland überwiegt in der Umgebung des Namens nicht.
 4. Der Fall steht weder im Dashboard noch bereits in `dach/auto.json`.
 
-Danach läuft die Prüfschranke `tools/check.py` (Datenformat, Quellen, Dubletten, Unversehrtheit von `dach/index.html`). Schlägt sie fehl, wird nichts veröffentlicht und der Lauf meldet einen Fehler.
+Danach läuft die Prüfschranke `tools/check.py` (Datenformat, Quellen, Dubletten, Unversehrtheit von `index.html`). Schlägt sie fehl, wird nichts veröffentlicht und der Lauf meldet einen Fehler.
 
 - **Ergebnis:** `dach/auto.json` (automatisch erfasst) und `dach/data.json` (Gesamtstand für die App). Das Dashboard zeigt die automatischen Fälle im eigenen Abschnitt **„Automatisch erfasst“**, klar als nicht manuell geprüft gekennzeichnet. Sie zählen nicht in Kennzahlen, Karte und Länderwertung.
 - **Manuell geprüfte Fälle** (Quellen im Volltext) und Poster ändern sich nur nach Prüfung und Freigabe; wird ein automatischer Fall dort aufgenommen, entfällt er aus `auto.json`. Einträge älter als 120 Tage werden entfernt.
@@ -46,11 +50,10 @@ Danach läuft die Prüfschranke `tools/check.py` (Datenformat, Quellen, Dublette
 
 ## App-Modus
 
-Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, Hell/Dunkel und Sprache werden von außen gesetzt (Android-App). Das gilt auch für `eu/`; der Umschalter DACH/EU erscheint dann unter der Überschrift.
+Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, Hell/Dunkel und Sprache werden von außen gesetzt (Android-App). Der Umschalter DACH/Europa erscheint dann unter der Überschrift.
 
-## EU-Karte
+## Europa-Ansicht
 
-- `eu/data.json` enthält die Fälle außerhalb von Deutschland und Österreich (EU-27); `eu/index.html` ist daraus erzeugt. Deutschland und Österreich liest die Seite zur Laufzeit aus `dach/data.json`, die Schweiz ist nicht EU und fehlt.
-- Neu bauen nach Änderungen an Daten oder Vorlage: `python tools/eu_seite_bauen.py` (benötigt `tools/eu_karte.json`, Kartengeometrie aus Natural Earth, erzeugt mit `python tools/eu_karte_bauen.py`, braucht `shapely`).
-- Die EU-Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im 3-Tage-Lauf neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite zeigt sie getrennt als „Automatisch erfasst“.
-- Die Seite bietet Detailansicht (Direktlink `#e45`), Zeitleiste, Filter nach Status, Land, Zeitraum und Art, CSV-Export und Teilen der Ansicht.
+- `eu/data.json` enthält die Fälle außerhalb von Deutschland und Österreich (EU-27). Deutschland und Österreich liest die Seite aus `dach/data.json`, die Schweiz ist nicht EU und fehlt dort.
+- `python tools/eu_seite_bauen.py` setzt die Ansicht aus `tools/eu_vorlage.html`, `tools/eu_karte.json` und `eu/data.json` in `index.html` ein (nach Änderungen an Daten oder Vorlage ausführen). Die Kartengeometrie (Natural Earth) erzeugt `python tools/eu_karte_bauen.py` (braucht `shapely`).
+- Die Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im 3-Tage-Lauf neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite zeigt sie getrennt als „Automatisch erfasst“.
