@@ -33,13 +33,13 @@ def main():
 
     try:
         diff = subprocess.run(
-            ["git", "-C", str(ROOT), "diff", "--quiet", "--", "dach/index.html", "dach/poster", "eu/index.html", "eu/data.json"],
+            ["git", "-C", str(ROOT), "diff", "--quiet", "--", "index.html", "dach/poster", "eu/data.json"],
             capture_output=True,
         )
         if diff.returncode not in (0, 1):
             pass
         elif diff.returncode == 1 and "--erlaube-index" not in sys.argv:
-            fail("Geprüfte Dateien (dach/index.html, dach/poster, eu/index.html, eu/data.json) wurden im Lauf verändert")
+            fail("Geprüfte Dateien (index.html, dach/poster, eu/data.json) wurden im Lauf verändert")
     except FileNotFoundError:
         pass
 

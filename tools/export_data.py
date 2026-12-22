@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt dach/data.json (Gesamtstand für die App) aus dach/index.html und dach/auto.json.
+"""Erzeugt dach/data.json (Gesamtstand für die App) aus index.html und dach/auto.json.
 
 Die manuell geprüften Fälle werden aus den Karten des Dashboards gelesen, die automatisch
 erfassten aus auto.json. Aufruf: python tools/export_data.py [--check]
@@ -13,7 +13,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-INDEX = ROOT / "dach" / "index.html"
+INDEX = ROOT / "index.html"
 AUTO = ROOT / "dach" / "auto.json"
 OUT = ROOT / "dach" / "data.json"
 
@@ -56,7 +56,7 @@ def bauen():
         auto = json.loads(AUTO.read_text(encoding="utf-8"))
     return {
         "version": 1,
-        "quelle": "https://msalexgh.github.io/CyberAttacks/dach/",
+        "quelle": "https://msalexgh.github.io/CyberAttacks/",
         "geprueftStand": stand.group(1).strip() if stand else "",
         "autoStand": auto.get("stand"),
         "geprueft": geprueft(page),

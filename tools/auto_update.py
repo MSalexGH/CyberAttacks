@@ -3,7 +3,7 @@
 
 Ablauf: Meldungen aus öffentlichen Feeds sammeln, Firmennamen aus den Schlagzeilen
 ziehen, Quellen auflösen und im Volltext prüfen. Nur Fälle, die alle Prüfungen
-bestehen, werden in dach/auto.json eingetragen. dach/index.html wird nie verändert.
+bestehen, werden in dach/auto.json eingetragen. index.html wird nie verändert.
 
 Prüfungen je Fall (alle müssen bestehen):
   1. Der Name steht in den Schlagzeilen von mindestens 3 verschiedenen Medien.
