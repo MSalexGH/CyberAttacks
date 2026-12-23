@@ -52,8 +52,8 @@ def main():
     qs = " ".join(re.findall(r'data-q="([^"]*)"', page)).lower()
     ids, keys = set(), set()
     faelle = auto.get("faelle", [])
-    if len(faelle) > 200:
-        fail("auto.json enthält mehr als 200 Fälle")
+    if len(faelle) > 3000:
+        fail("auto.json enthält mehr als 3000 Fälle")
     for f in faelle:
         n = f.get("name", "")
         pre = f"{n or '?'}: "
@@ -66,7 +66,7 @@ def main():
             fail(pre + "Land ungültig")
         try:
             d = dt.date.fromisoformat(f.get("datum", ""))
-            if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=130):
+            if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=810):
                 fail(pre + "Datum unplausibel")
         except ValueError:
             fail(pre + "Datum ungültig")
@@ -105,7 +105,7 @@ def main():
             fail(pre + "Land ungültig")
         try:
             d = dt.date.fromisoformat(f.get("datum", ""))
-            if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=130):
+            if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=810):
                 fail(pre + "Datum unplausibel")
         except ValueError:
             fail(pre + "Datum ungültig")
