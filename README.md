@@ -30,6 +30,7 @@ Stand der DACH-Auswertung: 21.12.2026 (5. Prüfrunde). Alle Angaben stützen sic
 - **Kompakt**, **Quellen aufklappen**, **CSV exportieren** (nur die gefilterten Fälle, Excel-tauglich).
 - **NEU:** Fälle, die seit dem letzten Besuch hinzugekommen sind, sind markiert und mit „Nur neu“ filterbar (wird nur im Browser gespeichert).
 - `/` springt in die Suche.
+- **Monat** (Archiv) und **Branche** lassen sich in der Filterleiste wählen; die Monatsliste wächst mit neuen Fällen.
 - **A–Z:** Die Buchstabenleiste über der Liste filtert nach Anfangsbuchstaben; die Sortierung „Name A–Z“ ordnet nach Namen.
 
 ## Automatische Aktualisierung (alle 3 Tage)
@@ -46,7 +47,7 @@ Ein Fall wird nur übernommen, wenn alle Prüfungen bestehen (`tools/auto_update
 Danach läuft die Prüfschranke `tools/check.py` (Datenformat, Quellen, Dubletten, Unversehrtheit von `index.html`). Schlägt sie fehl, wird nichts veröffentlicht und der Lauf meldet einen Fehler.
 
 - **Ergebnis:** `dach/auto.json` (automatisch erfasst) und `dach/data.json` (Gesamtstand für die App). Die automatischen Fälle stehen in der Fall-Liste im Abschnitt **„Automatisch erfasst“** mit eigenem Status, sind durchsuch- und filterbar und klar als nicht redaktionell geprüft gekennzeichnet. Sie zählen nicht in Kennzahlen, Karte und Länderwertung.
-- **Manuell geprüfte Fälle** (Quellen im Volltext) und Poster ändern sich nur nach Prüfung und Freigabe; wird ein automatischer Fall dort aufgenommen, entfällt er aus `auto.json`. Einträge älter als 120 Tage werden entfernt.
+- **Manuell geprüfte Fälle** (Quellen im Volltext) und Poster ändern sich nur nach Prüfung und Freigabe; wird ein automatischer Fall dort aufgenommen, entfällt er aus `auto.json`. Einträge bleiben für das Monatsarchiv rund zwei Jahre erhalten.
 - Skripte (nur Python-Standardbibliothek): `python tools/auto_update.py --dry-run`, `python tools/export_data.py`, `python tools/check.py`; `tools/kandidaten.py` bleibt als reine Schlagzeilenliste.
 
 ## App-Modus

@@ -65,6 +65,7 @@ html.vn .er{grid-template-columns:100px minmax(0,1fr) 40px}html.vn .er .en{font-
 <div class="fg"><span class="fl" data-i="fL">Land</span><select id="eu-cty" data-it="Land" aria-label="Land"></select></div>
 <div class="fg"><span class="fl" data-i="fZ">Zeitraum</span><button class="chip" data-pr="7" aria-pressed="false" data-i="pr7">7 Tage</button><button class="chip" data-pr="14" aria-pressed="false" data-i="pr14">14 Tage</button><button class="chip" data-pr="0" aria-pressed="true" data-i="prA">Alle</button></div>
 <div class="fg"><span class="fl" data-i="fA">Art</span><span class="fg" id="eu-arts"></span><button class="chip" id="eu-onlyNew" aria-pressed="false" data-i="oNew" hidden>Nur neu</button></div>
+<div class="fg"><span class="fl" data-i="fM">Monat</span><select id="eu-mon" data-it="fM" aria-label="Monat"></select><span class="fl" data-i="fB">Branche</span><select id="eu-br" data-it="fB" aria-label="Branche"></select></div>
 <div class="fg"><input id="eu-q" type="search" data-ip="q" placeholder="SUCHE: FIRMA, ORT, BRANCHE …" aria-label="Suche"><select id="eu-sort" data-it="Sortierung" aria-label="Sortierung"><option value="desc" data-i="oD">NEUESTE ZUERST</option><option value="asc" data-i="oA">ÄLTESTE ZUERST</option><option value="az">NAME A–Z</option></select><button id="eu-reset" class="chip" data-i="rs">Zurücksetzen</button></div>
 <div class="count" id="eu-count" aria-live="polite"></div>
 </div></nav>
@@ -94,7 +95,7 @@ var I={
 de:{
 sub:'EU-Lagekarte',kick:'// EU-LAGEKARTE · MONATSÜBERBLICK DEZEMBER',h1:'CYBER-ANGRIFFE IN DER EU',
 subl:'Belegte Vorfälle in den 27 EU-Staaten · Deutschland und Österreich aus der DACH-Ansicht · Quellen je Fall',
-lgC:'BESTÄTIGT',lgP:'TEILBESTÄTIGT',lgK:'NUR BEHAUPTET',lgA:'AUTOMATISCH GEPRÜFT',sA:'Automatisch',azAll:'Alle',azL:'Nach Anfangsbuchstaben filtern',kpiH:'Lage in Zahlen',
+lgC:'BESTÄTIGT',lgP:'TEILBESTÄTIGT',lgK:'NUR BEHAUPTET',lgA:'AUTOMATISCH GEPRÜFT',sA:'Automatisch',azAll:'Alle',azL:'Nach Anfangsbuchstaben filtern',fM:'Monat',fB:'Branche',allM:'Alle Monate',allB:'Alle Branchen',kickM:'// EU-LAGEKARTE · MONATSÜBERBLICK ',tlM:'Zeitleiste ',titleM:'Cyber-Angriffe in der EU · ',kpiH:'Lage in Zahlen',
 fS:'Status',sC:'Bestätigt',sP:'Teilbestätigt',sK:'Behauptet',fL:'Land',fZ:'Zeitraum',pr7:'7 Tage',pr14:'14 Tage',prA:'Alle',
 q:'SUCHE: FIRMA, ORT, BRANCHE …',oD:'NEUESTE ZUERST',oA:'ÄLTESTE ZUERST',rs:'Zurücksetzen',
 lH:'Fälle außerhalb von DACH',mH:'Karte',mS:'Nummer = Fall · anklicken',
@@ -124,7 +125,7 @@ Einstellungen:'Einstellungen',Ansicht:'Ansicht',Größe:'Größe',Land:'Land',So
 en:{
 sub:'EU situation map',kick:'// EU SITUATION MAP · DECEMBER OVERVIEW',h1:'CYBER ATTACKS IN THE EU',
 subl:'Documented incidents in the 27 EU member states · Germany and Austria from the DACH view · sources per case',
-lgC:'CONFIRMED',lgP:'PARTIALLY CONFIRMED',lgK:'CLAIMED ONLY',lgA:'AUTOMATICALLY CHECKED',sA:'Automatic',azAll:'All',azL:'Filter by first letter',kpiH:'Key figures',
+lgC:'CONFIRMED',lgP:'PARTIALLY CONFIRMED',lgK:'CLAIMED ONLY',lgA:'AUTOMATICALLY CHECKED',sA:'Automatic',azAll:'All',azL:'Filter by first letter',fM:'Month',fB:'Sector',allM:'All months',allB:'All sectors',kickM:'// EU SITUATION MAP · OVERVIEW ',tlM:'Timeline ',titleM:'Cyber attacks in the EU · ',kpiH:'Key figures',
 fS:'Status',sC:'Confirmed',sP:'Partially confirmed',sK:'Claimed',fL:'Country',fZ:'Period',pr7:'7 days',pr14:'14 days',prA:'All',
 q:'SEARCH: COMPANY, PLACE, SECTOR …',oD:'NEWEST FIRST',oA:'OLDEST FIRST',rs:'Reset',
 lH:'Cases outside DACH',mH:'Map',mS:'Number = case · click',
@@ -169,7 +170,7 @@ function qs(extra){var p=new URLSearchParams();keep.forEach(function(kv){p.set(k
 
 /* Zustand */
 var ARTS=['Ransomware','Datenleck','DDoS','Systemausfall','Sonstiges'];
-function init(){var a={};ARTS.forEach(function(x){a[x]=1;});return {s:{conf:1,part:1,claim:1,auto:1},az:'',a:a,neu:false,c:'',q:'',from:'',to:'',o:'desc'};}
+function init(){var a={};ARTS.forEach(function(x){a[x]=1;});return {s:{conf:1,part:1,claim:1,auto:1},az:'',monat:null,br:'',a:a,neu:false,c:'',q:'',from:'',to:'',o:'desc'};}
 var cmp=false,AUTOD=null,cur=null,lastFocus=null;
 function artOf(f){return ARTS.indexOf(f.art)<0?'Sonstiges':f.art;}
 function frisch(d){return !!d&&(new Date(EUD.stand)-new Date(d))<=2*864e5;}
@@ -177,16 +178,16 @@ function isNew(f){return frisch(f.neu);}
 function initial(n){var t=String(n).trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().charAt(0);return /[A-Z]/.test(t)?t:'#';}
 function isUpd(f){return frisch(f.upd);}
 var st=init();
-var faelle=[],dachF=[],pos={},ref='0000-00-00';
+var DACHAUTO=[],faelle=[],dachF=[],pos={},ref='0000-00-00';
 
 function gotoDach(c){window.cybShow('dach');var A=window.cybApi;A.set('land',{AT:c==='AT'?1:0,DE:c==='DE'?1:0,CH:0});A.toTop();}
 function normStatus(s){return s==='conf'||s==='part'||s==='auto'?s:'claim';}
-function autoFaelle(){return ((AUTOD&&AUTOD.faelle)||[]).map(function(f,i){var t=String(f.schlagzeile||'');return {id:901+i,name:f.name,land:f.land,datum:f.datum,art:f.art,branche:'',status:'auto',quellen:(f.quellen||[]).filter(function(u){return /^https?:/.test(u);}),
+function autoFaelle(){return ((AUTOD&&AUTOD.faelle)||[]).map(function(f,i){var t=String(f.schlagzeile||'');return {id:901+i,name:f.name,land:f.land,datum:f.datum,art:f.art,branche:'',schlagzeile:t,status:'auto',quellen:(f.quellen||[]).filter(function(u){return /^https?:/.test(u);}),
   text:'Laut '+f.medien+' Medien, automatisch geprüft, nicht redaktionell. „'+t+'“',text_en:'Reported by '+f.medien+' outlets, checked automatically, not editorially. “'+t+'”'};});}
 function prepare(){
   faelle=(EUD.faelle||[]).concat(autoFaelle()).filter(function(f){return f&&f.land&&!DACH[f.land]&&CT[f.land];}).map(function(f){var g=Object.assign({},f);g.status=normStatus(f.status);return g;});
   var doppelt={};faelle.forEach(function(f){if(f.dach)doppelt[f.dach]=1;});
-  dachF=(DACHD||[]).filter(function(f){return DACH[f.land]&&!doppelt[f.id];}).map(function(f){return {id:f.id,land:f.land,status:normStatus(f.status),datum:f.datum};});
+  dachF=(DACHD||[]).concat(DACHAUTO).filter(function(f){return DACH[f.land]&&!doppelt[f.id];}).map(function(f){return {id:f.id,land:f.land,status:normStatus(f.status),datum:f.datum};});
   ref=faelle.concat(dachF).reduce(function(m,c){return c.datum>m?c.datum:m;},'0000-00-00');
   layout();
 }
@@ -217,17 +218,23 @@ function layout(){
 }
 
 /* Filter */
-function inRange(d){return !(st.from&&d<st.from)&&!(st.to&&d>st.to);}
+function monate(){var z={};faelle.concat(dachF).forEach(function(f){var k=f.datum.slice(0,7);z[k]=(z[k]||0)+1;});return z;}
+function mm(){return st.monat===null?window.cybStandardMonat(monate()):st.monat;}
+function imMonat(d){var m=mm();return !m||d.slice(0,7)===m;}
+function refM(){return faelle.concat(dachF).reduce(function(a,f){return imMonat(f.datum)&&f.datum>a?f.datum:a;},'0000-00-00');}
+function brVon(f){return f.bg||window.cybBranche(f.name+' '+(f.branche||'')+' '+(f.schlagzeile||''));}
+function inRange(d){return imMonat(d)&&!(st.from&&d<st.from)&&!(st.to&&d>st.to);}
 function visF(f,ohneLand){
   if(!st.s[f.status]||!inRange(f.datum))return false;
   if(!st.a[artOf(f)])return false;
   if(st.az&&initial(f.name)!==st.az)return false;
+  if(st.br&&brVon(f)!==st.br)return false;
   if(st.neu&&!isNew(f)&&!isUpd(f))return false;
   if(st.c&&!ohneLand&&f.land!==st.c)return false;
   if(st.q){var h=(f.name+' '+(f.ort||'')+' '+(f.branche||'')+' '+(f.branche_en||'')+' '+f.land+' '+cname(f.land)+' '+f.text+' '+(f.text_en||'')+' '+(f.art||'')).toLowerCase();if(h.indexOf(st.q)<0)return false;}
   return true;
 }
-function dachOhne(){return !!(st.az||st.q||st.neu||!ARTS.every(function(a){return st.a[a];}));}
+function dachOhne(){return !!(st.br||st.az||st.q||st.neu||!ARTS.every(function(a){return st.a[a];}));}
 function dachCount(c){var o={conf:0,part:0,claim:0,auto:0};if(dachOhne())return o;dachF.forEach(function(f){if(f.land===c&&st.s[f.status]&&inRange(f.datum))o[f.status]++;});return o;}
 function sum(o){return o.conf+o.part+o.claim+(o.auto||0);}
 
@@ -364,9 +371,9 @@ doc.addEventListener('keydown',function(e){if(dv.hidden)return;
 /* Zeitleiste, Art-Filter, Export, automatisch erfasste Fälle */
 function buildTl(){
   var box=doc.getElementById('eu-tl');box.textContent='';
-  var last=+ref.slice(8,10)||1;box.style.setProperty('--days',last);
+  var M=mm()||ref.slice(0,7),last=faelle.reduce(function(a,f){return f.datum.slice(0,7)===M?Math.max(a,+f.datum.slice(8,10)):a;},1);box.style.setProperty('--days',last);
   for(var d=1;d<=last;d++){
-    var iso='2026-12-'+(d<10?'0':'')+d,col=el('div','tlc'),k=el('div','tlk');
+    var iso=M+'-'+(d<10?'0':'')+d,col=el('div','tlc'),k=el('div','tlk');
     faelle.forEach(function(f){if(f.datum!==iso)return;var b=el('button','tld b-'+f.status);b.dataset.id=f.id;b.title=f.id+' · '+f.name+' ('+T('st')[f.status]+')';b.setAttribute('aria-label',f.name);
       b.addEventListener('click',function(){open(f.id);});k.appendChild(b);});
     var wd=new Date(iso+'T00:00:00Z').getUTCDay();
@@ -413,11 +420,12 @@ function buildStatic(){
   [].forEach.call(V.querySelectorAll('[data-view="eu"]'),function(e){e.textContent=L==='en'?'Europe':'Europa';});
 }
 function buildKpi(){
-  var all=faelle.concat(dachF);
+  var all=faelle.concat(dachF).filter(function(f){return imMonat(f.datum);});
+  var mine=faelle.filter(function(f){return imMonat(f.datum);});
   function fest(f){return f.status==='conf'||f.status==='part';}
   var best=all.filter(fest).length;
   var claim=all.filter(function(f){return f.status==='claim';}).length;
-  var ex=faelle.filter(fest);
+  var ex=mine.filter(fest);
   var lands={};all.forEach(function(f){if(fest(f))lands[f.land]=1;});
   var rans=ex.filter(function(f){return f.art==='Ransomware';}).length;
   var g=doc.getElementById('eu-kpi');g.textContent='';
@@ -427,7 +435,7 @@ function buildKpi(){
   z('amber',ex.length,T('kEx'),T('kExS'));
   z('grey',claim,T('kClaim'),T('kClaimS'));
   z('cyan',rans,T('kRans'),T('kRansS'));
-  doc.getElementById('eu-kpiR').textContent=fd('2026-12-01')+' – '+fdl(ref);
+  doc.getElementById('eu-kpiR').textContent=fd((mm()||'2026-12')+'-01')+' – '+fdl(refM());
 }
 function buildRank(){
   var box=doc.getElementById('eu-rank');box.textContent='';
@@ -452,9 +460,19 @@ function buildRank(){
     box.appendChild(d);
   });
 }
-function buildAll(){buildStatic();buildKpi();buildTl();buildAbc();buildArts();buildCards();buildMap();render(false);if(!dv.hidden)build();}
+function buildAll(){buildStatic();buildAbc();buildArts();buildCards();buildMap();render(false);if(!dv.hidden)build();}
 
+function opt(sel,v,x){var o=el('option','',x);o.value=v;sel.appendChild(o);}
+function kopfMonat(){var en=L==='en',z=monate(),m=mm(),bez=m||ref.slice(0,7),name=window.cybMonat(bez,en);
+  var ms=doc.getElementById('eu-mon');ms.textContent='';opt(ms,'',T('allM'));Object.keys(z).sort().reverse().forEach(function(k){opt(ms,k,window.cybMonat(k,en));});ms.value=m;
+  var zb={};faelle.forEach(function(f){if(imMonat(f.datum))zb[brVon(f)]=(zb[brVon(f)]||0)+1;});if(st.br&&!zb[st.br])zb[st.br]=0;
+  var bs=doc.getElementById('eu-br');bs.textContent='';opt(bs,'',T('allB'));Object.keys(window.cybBR).forEach(function(k){if(zb[k]!==undefined)opt(bs,k,window.cybBR[k][en?1:0]+' ('+zb[k]+')');});bs.value=st.br;
+  V.querySelector('.kick .l').textContent=T('kickM')+name.toUpperCase();V.querySelector('.tls h2').textContent=T('tlM')+name;
+  var r=refM();doc.getElementById('eu-range').textContent=(m?fd(m+'-01')+' – ':fd('2026-12-01')+' – ')+fdl(r);
+  if(window.cybView==='eu')doc.title=T('titleM')+name;
+  buildKpi();buildTl();}
 function render(scrollMap){
+  kopfMonat();
   var n=0,on={},byC={};
   faelle.forEach(function(f){var v=visF(f);var c=cardEls[f.id];if(c)c.hidden=!v;var m=mkEls[f.id];if(m)m.classList.toggle('off',!v);
     [].forEach.call(V.querySelectorAll('.lead[data-id="'+f.id+'"],.anc[data-id="'+f.id+'"]'),function(e){e.classList.toggle('off',!v);});
@@ -483,7 +501,7 @@ function sortCards(){
   arr.forEach(function(c){box.appendChild(c);});
 }
 function byId(id){for(var i=0;i<faelle.length;i++)if(String(faelle[i].id)===String(id))return faelle[i];}
-function back(n){var d=new Date(ref+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-(n-1));return d.toISOString().slice(0,10);}
+function back(n){var d=new Date(refM()+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-(n-1));return d.toISOString().slice(0,10);}
 function syncPr(){[].forEach.call(V.querySelectorAll('.chip[data-pr]'),function(b){var n=+b.dataset.pr,on=n===0?(!st.from&&!st.to):(st.from===back(n)&&!st.to);b.setAttribute('aria-pressed',on?'true':'false');});}
 function syncUI(){
   [].forEach.call(V.querySelectorAll('.chip[data-s]'),function(b){b.setAttribute('aria-pressed',st.s[b.dataset.s]?'true':'false');});
@@ -497,7 +515,7 @@ function writeURL(){
   var p=new URLSearchParams();p.set('v','eu');keep.forEach(function(kv){p.set(kv[0],kv[1]);});
   var on=Object.keys(st.s).filter(function(k){return st.s[k];});if(on.length<4)p.set('s',on.join(','));if(st.az)p.set('az',st.az);
   var ar=ARTS.filter(function(k){return st.a[k];});if(ar.length<ARTS.length)p.set('a',ar.join(','));if(st.neu)p.set('neu','1');if(cmp)p.set('k','1');
-  if(st.c)p.set('c',st.c);if(st.q)p.set('q',st.q);if(st.from)p.set('von',st.from);if(st.to)p.set('bis',st.to);if(st.o!=='desc')p.set('o',st.o);
+  if(st.c)p.set('c',st.c);if(st.q)p.set('q',st.q);if(st.from)p.set('von',st.from);if(st.to)p.set('bis',st.to);if(st.o!=='desc')p.set('o',st.o);if(st.monat!==null)p.set('m',st.monat||'alle');if(st.br)p.set('br',st.br);
   var u=p.toString();try{history.replaceState(null,'',location.pathname+(u?'?'+u:'')+location.hash);}catch(e){}
 }
 function readURL(){
@@ -508,12 +526,14 @@ function readURL(){
   st.neu=p.get('neu')==='1';cmp=p.get('k')==='1';
   st.q=(p.get('q')||'').toLowerCase();
   var dt=/^\d{4}-\d\d-\d\d$/,f=p.get('von'),t=p.get('bis');if(dt.test(f||''))st.from=f;if(dt.test(t||''))st.to=t;
-  if(p.get('o')==='asc'||p.get('o')==='az')st.o=p.get('o');var az=(p.get('az')||'').toUpperCase();if(/^[A-Z#]$/.test(az))st.az=az;
+  if(p.get('o')==='asc'||p.get('o')==='az')st.o=p.get('o');var az=(p.get('az')||'').toUpperCase();if(/^[A-Z#]$/.test(az))st.az=az;var pm=p.get('m');if(pm==='alle')st.monat='';else if(/^\d{4}-\d\d$/.test(pm||''))st.monat=pm;var pb=p.get('br')||'';if(Object.prototype.hasOwnProperty.call(window.cybBR,pb))st.br=pb;
 }
 [].forEach.call(V.querySelectorAll('.chip[data-s]'),function(b){b.addEventListener('click',function(){var k=b.dataset.s;st.s[k]=st.s[k]?0:1;syncUI();render();});});
 [].forEach.call(V.querySelectorAll('.chip[data-pr]'),function(b){b.addEventListener('click',function(){var n=+b.dataset.pr;st.from=n?back(n):'';st.to='';render();});});
 doc.getElementById('eu-cty').addEventListener('change',function(e){st.c=e.target.value;render(true);});
 doc.getElementById('eu-q').addEventListener('input',function(e){st.q=e.target.value.trim().toLowerCase();render();});
+doc.getElementById('eu-mon').addEventListener('change',function(e){st.monat=e.target.value;st.from=st.to='';render();});
+doc.getElementById('eu-br').addEventListener('change',function(e){st.br=e.target.value;render();});
 doc.getElementById('eu-sort').addEventListener('change',function(e){st.o=e.target.value;sortCards();render();});
 doc.getElementById('eu-reset').addEventListener('click',function(){st=init();cmp=false;syncUI();sortCards();render();});
 doc.addEventListener('keydown',function(e){if(window.cybView==='eu'&&e.key==='/'&&!/^(INPUT|SELECT|TEXTAREA)$/.test((doc.activeElement||{}).nodeName||'')){e.preventDefault();doc.getElementById('eu-q').focus();}});
@@ -525,8 +545,9 @@ window.cybOnLang=function(l){L=l;neuBauen();};
 function laden(url,cb){if(location.protocol==='file:')return;try{fetch(url+(url.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)cb(j);}).catch(function(){});}catch(e){}}
 laden('eu/data.json',function(j){if(j&&j.faelle&&JSON.stringify(j)!==JSON.stringify(EUD)){EUD=j;prepare();buildAll();syncUI();sortCards();}});
 laden('eu/auto.json',function(j){if(j&&j.faelle&&j.faelle.length){AUTOD=j;prepare();buildAll();syncUI();sortCards();}});
+laden('dach/auto.json',function(j){if(j&&j.faelle){DACHAUTO=j.faelle.map(function(f){return {id:f.id,land:f.land,status:'auto',datum:f.datum};});prepare();buildAll();syncUI();sortCards();}});
 laden('dach/data.json',function(j){if(j&&j.geprueft){DACHD=j.geprueft.map(function(f){return {id:f.id,land:f.land,status:f.status,datum:f.datum};});prepare();buildAll();syncUI();sortCards();}});
-window.cybEU={st:function(){return st;},render:render,open:open,close:close,title:function(){return T('title');},faelle:function(){return faelle;},dach:function(){return dachF;}};
+window.cybEU={st:function(){return st;},render:render,open:open,close:close,title:function(){return T('titleM')+window.cybMonat(mm()||ref.slice(0,7),L==='en');},faelle:function(){return faelle;},dach:function(){return dachF;}};
 })();
 </script>
 <script>(function(){
