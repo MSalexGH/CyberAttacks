@@ -64,6 +64,8 @@ def main():
             fail(pre + "Name ist ein Sammelbegriff")
         if f.get("land") not in ("AT", "DE", "CH"):
             fail(pre + "Land ungültig")
+        if au.im_ausland(n):
+            fail(pre + "Firma mit Sitz außerhalb von DACH")
         try:
             d = dt.date.fromisoformat(f.get("datum", ""))
             if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=810):
