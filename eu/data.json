@@ -18,7 +18,8 @@
    "quellen": [
     "https://www.eau17.fr/actualites/cyberattaque",
     "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
-   ]
+   ],
+   "bg": "energie"
   },
   {
    "id": 2,
@@ -37,7 +38,8 @@
    "quellen": [
     "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
     "https://www.lesnumeriques.com/societe-numerique/cyberattaque-a-bercy-des-pirates-sont-entres-au-tresor-par-une-faille-microsoft-des-services-toujours-coupes-n269594.html"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 3,
@@ -56,7 +58,8 @@
    "quellen": [
     "https://live.euronext.com/en/financial-news/french-investment-manager-ardian-hit-major-cybersecurity-incident",
     "https://www.streetinsider.com/Reuters/French+investment+manager+Ardian+hit+by+major+cybersecurity+incident/27488791.html"
-   ]
+   ],
+   "bg": "finanz"
   },
   {
    "id": 4,
@@ -74,7 +77,8 @@
    "text_en": "The university suffered a cyberattack overnight into 7 December in which administrative data of 30,646 students and staff (names, user IDs, university email addresses) leaked; ANSSI and CNIL were notified. An actor called \"Chimera\" claimed the publication on a forum, with entry via an account the university believes was phished.",
    "quellen": [
     "https://www.ici.fr/bretagne/finistere-29/brest/brest-l-universite-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-ont-fuite-8445103"
-   ]
+   ],
+   "bg": "bildung"
   },
   {
    "id": 5,
@@ -93,7 +97,8 @@
    "quellen": [
     "https://efe.com/economia/2026-12-18/renfe-ciberataque-viernes-robo-datos-usuarios/",
     "https://therecord.media/eurostar-cyberattack-europe-trains"
-   ]
+   ],
+   "bg": "verkehr"
   },
   {
    "id": 6,
@@ -112,7 +117,8 @@
    "quellen": [
     "https://efe.com/economia/2026-12-15/banca-vigila-monitoriza-tarjetas-potencialmente-afectadas-ciberataque-a-redsys/",
     "https://es.euronews.com/2026/12/18/espana-sufre-una-oleada-de-ciberataques-los-expertos-alertan-contra-la-nueva-normalidad-de"
-   ]
+   ],
+   "bg": "finanz"
   },
   {
    "id": 7,
@@ -131,7 +137,8 @@
    "quellen": [
     "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
     "https://efe.com/economia/2026-12-19/oleada-ciberataques-golpea-empresas-espanolas-2/"
-   ]
+   ],
+   "bg": "verkehr"
   },
   {
    "id": 8,
@@ -150,7 +157,8 @@
    "quellen": [
     "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html",
     "https://www.rtve.es/noticias/20261217/agencia-tributaria-ciberataque-consultar-nombres-contribuyentes/17365062.shtml"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 9,
@@ -169,7 +177,8 @@
    "quellen": [
     "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/",
     "https://efe.com/economia/2026-12-19/oleada-ciberataques-golpea-empresas-espanolas-2/"
-   ]
+   ],
+   "bg": "finanz"
   },
   {
    "id": 10,
@@ -188,7 +197,8 @@
    "quellen": [
     "https://www.rtve.es/noticias/20261221/ciberataque-dgt-interrumpe-varios-servicios/17369599.shtml",
     "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 11,
@@ -207,7 +217,8 @@
    "quellen": [
     "https://gal.galiciapress.es/artigo/sanidade/2026-12-12/6129820-hm-hospitales-avisa-seus-pacientes-dunha-filtracion-datos",
     "https://www.epe.es/es/madrid/20261212/aviso-pacientes-hm-hospitales-grupo-137419351"
-   ]
+   ],
+   "bg": "gesund"
   },
   {
    "id": 12,
@@ -226,7 +237,8 @@
    "quellen": [
     "https://forbes.es/ultima-hora/1093333/la-empresa-de-mensajeria-gls-sufre-un-ciberataque-que-expone-datos-personales-de-proveedores-y-destinatarios/",
     "https://congresodiario.com/gls-spain-ciberataque-datos-clientes/"
-   ]
+   ],
+   "bg": "verkehr"
   },
   {
    "id": 13,
@@ -245,7 +257,8 @@
    "quellen": [
     "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/",
     "https://support.carrefour.be/hc/fr/articles/54277313817233-Incident-de-s%C3%A9curit%C3%A9-informatique-du-20-12-26"
-   ]
+   ],
+   "bg": "handel"
   },
   {
    "id": 14,
@@ -263,7 +276,8 @@
    "text_en": "After a cyberattack the bank took its public website offline (unreachable since Friday 18 December); attackers accessed data from about 3,000 contact forms. Internet banking and app are not affected per Argenta; perpetrator not stated.",
    "quellen": [
     "https://www.vrt.be/vrtnws/nl/2026/12/20/cyberaanval-carrefour/"
-   ]
+   ],
+   "bg": "finanz"
   },
   {
    "id": 15,
@@ -282,7 +296,8 @@
    "quellen": [
     "https://www.vrt.be/vrtnws/nl/2026/12/19/bpost-cyberbeveiligingsincident-technisch-incident-pakjes/",
     "https://www.floh.solutions/kennis/nieuws/bpost-cyberincident-verzendlabels-postnl"
-   ]
+   ],
+   "bg": "verkehr"
   },
   {
    "id": 16,
@@ -302,7 +317,8 @@
     "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
     "https://www.hln.be/binnenland/fod-financien-slachtoffer-van-cyberaanval-persoonsgegevens-van-zon-600-000-belgen-buitgemaakt-ook-bankrekeningnummers~ae603d64/"
    ],
-   "upd": "2026-12-22"
+   "upd": "2026-12-22",
+   "bg": "verw"
   },
   {
    "id": 17,
@@ -321,7 +337,8 @@
    "quellen": [
     "https://www.hln.be/binnenland/gegevens-van-30-000-klanten-van-hey-gestolen-bij-cyberaanval-telecomoperator-orange-waarschuwt-voor-phishing~a56a3a65/",
     "https://belgium-now.com/2026/12/10/hackers-steal-data-hey-customers-orange-belgium/"
-   ]
+   ],
+   "bg": "it"
   },
   {
    "id": 18,
@@ -340,7 +357,8 @@
    "quellen": [
     "https://www.udec.be/lulb-victime-dune-cyberattaque-rtbf-actus/",
     "https://www.prodpress.eu/cyberattaque-ulb-bruxelles-8-decembre-2026/"
-   ]
+   ],
+   "bg": "bildung"
   },
   {
    "id": 19,
@@ -358,7 +376,8 @@
    "text_en": "Orlen confirmed a major cyberattack that disrupted card payments at fuel stations and gas trading on the Polish Power Exchange and affected stations in Lithuania and Slovakia and wholesale orders in the Czech Republic (Unipetrol). Digital Affairs Minister Gawkowski confirmed ransomware was used; the company suspects Russian involvement, which is not established.",
    "quellen": [
     "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
-   ]
+   ],
+   "bg": "energie"
   },
   {
    "id": 20,
@@ -377,7 +396,8 @@
    "quellen": [
     "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
     "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
-   ]
+   ],
+   "bg": "energie"
   },
   {
    "id": 21,
@@ -396,7 +416,8 @@
    "quellen": [
     "https://viennalife.pl/incydent-bezpieczenstwa/",
     "https://biznes.wprost.pl/technologie/cyberbezpieczenstwo/12533986/cyberatak-na-vienna-life-wyciekly-dane-osobowe-klientow.html"
-   ]
+   ],
+   "bg": "finanz"
   },
   {
    "id": 22,
@@ -415,7 +436,8 @@
    "quellen": [
     "https://www.horecatrends.pl/gastronomia/114/wyciek_danych_w_branzy_gastronomicznej_amrest_informuje_klientow,97172.html",
     "https://www.instalki.pl/news/bezpieczenstwo/amrest-stuart-wyciek-danych/"
-   ]
+   ],
+   "bg": "reise"
   },
   {
    "id": 23,
@@ -434,7 +456,8 @@
    "quellen": [
     "https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/",
     "https://www.svt.se/nyheter/inrikes/cyberattack-mot-polisen-jaktregistret-kan-ha-lackt"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 24,
@@ -453,7 +476,8 @@
    "quellen": [
     "https://fudm.dk/aktuelt/pressemeddelelser/2026/december/massivt-angreb-paa-cpr-stoppet-i-weekenden/",
     "https://www.avisen.dk/nyt-angreb-paa-cpr-systemet-gav-adgang-til-250-perso_846060.aspx"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 25,
@@ -472,7 +496,8 @@
    "quellen": [
     "https://socradar.io/data-breach/lundbeck-h-lundbeck-as/",
     "https://skylancesecurity.com/es/briefings/global-2026-12-16-lundbeck-data-leak"
-   ]
+   ],
+   "bg": "gesund"
   },
   {
    "id": 26,
@@ -491,7 +516,8 @@
    "quellen": [
     "https://gr.euronews.com/2026/12/04/ellada-kybernoepithesh-sth-genikh-grammateia-plhroforiakwn-systhmatwn",
     "https://newpost.gr/eidiseis/kyvernoepithesi-sti-ggps-den-yparchei-diarroi-dedomenon-chreiazetai-na-allaxoyme-amesa-toys-kodikoys-taxisnet/"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 27,
@@ -512,7 +538,8 @@
     "https://www.techtimes.com/articles/332850/20261222/czech-cyber-chief-lukas-kintr-fired-after-hackers-breach-interior-ministry.htm",
     "https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-technicky-souhrn/"
    ],
-   "upd": "2026-12-22"
+   "upd": "2026-12-22",
+   "bg": "verw"
   },
   {
    "id": 28,
@@ -532,7 +559,8 @@
     "https://www.rtp.pt/noticias/economia/ciberataque-cgd-retoma-disponibilizacao-de-servicos_n1787160",
     "https://www.tsf.pt/economia/artigo/cgd-alvo-de-ciberataque-suspenso-acesso-ao-site-e-aplicacao/18161256"
    ],
-   "upd": "2026-12-22"
+   "upd": "2026-12-22",
+   "bg": "finanz"
   },
   {
    "id": 29,
@@ -551,7 +579,8 @@
    "quellen": [
     "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
     "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
-   ]
+   ],
+   "bg": "verkehr"
   },
   {
    "id": 30,
@@ -569,7 +598,8 @@
    "text_en": "The cloud accounting software provider confirmed that an unauthorised third party accessed its systems on 4 December and viewed accounting records and contact details of \"many\" customers. No card data was affected; Gardaí, the NCSC and the Data Protection Commission were notified; perpetrator not stated.",
    "quellen": [
     "https://localnews.ie/national/2026-12-07-big-red-cloud-data-breach-customers-records-accessed/"
-   ]
+   ],
+   "bg": "it"
   },
   {
    "id": 31,
@@ -588,7 +618,8 @@
    "quellen": [
     "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
     "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam"
-   ]
+   ],
+   "bg": "reise"
   },
   {
    "id": 32,
@@ -607,7 +638,8 @@
    "quellen": [
     "https://tech.yahoo.com/cybersecurity/articles/booking-com-says-third-party-162500800.html",
     "https://www.mcafee.com/blogs/security-news/booking-com-data-breach/"
-   ]
+   ],
+   "bg": "reise"
   },
   {
    "id": 33,
@@ -626,7 +658,8 @@
    "quellen": [
     "https://dataleaks.org/2026/12/17/vodafoneziggo-datalek-bij-frontwave-raakt-148-000-klanten/",
     "https://opgelicht.avrotros.nl/nieuws/datalek-treft-148000-klanten-van-vodafoneziggo-pas-op-voor-phishing-en-neptelefoontjes-20712"
-   ]
+   ],
+   "bg": "it"
   },
   {
    "id": 34,
@@ -644,7 +677,8 @@
    "text_en": "Authorities confirmed that several servers of the land registry and topography administration were compromised overnight 20–21 December; all digital services including the national Geoportal were taken offline as a precaution. Whether data was affected is under investigation; no data leak is confirmed; perpetrator not stated.",
    "quellen": [
     "https://today.rtl.lu/news/luxembourg/new-cyberattack-hits-public-administration-in-luxembourg-1899187117"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 35,
@@ -662,7 +696,8 @@
    "text_en": "According to the Cyber Risk Evaluation Cell, an attacker exploited the NemesIIS vulnerability on the evening of 9 December to compromise an internet-facing IGSS server and from there reach other administration servers. GOVCERT, CTIE and IGSS isolated the affected systems and reinstalled them; perpetrator and data exfiltration not stated.",
    "quellen": [
     "https://infocrise.public.lu/en/actualites/2026/la-cerc-salue-la-reactivite-face-aux-vulnerabilites-php1.html"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 36,
@@ -680,7 +715,8 @@
    "text_en": "Up România announced on 17 December that an external cyberattack on a server and several workstations led to the encryption of files and may have allowed access to data of partner companies' employees (names, CNP). The company notified the data protection authority and filed a criminal complaint; perpetrator not stated.",
    "quellen": [
     "https://business24.ro/atac-cibernetic/expunere-date-personale-angajati-parteneri-up-romania-1678447"
-   ]
+   ],
+   "bg": "finanz"
   },
   {
    "id": 37,
@@ -699,7 +735,8 @@
    "quellen": [
     "https://www.radiopopolare.it/attacco-cybercriminale-al-san-raffaele-rivendicato-nel-dark-web-il-furto-dati-di-oltre-9-500-pazienti",
     "https://theartofservice.com/72-hours/incidents/it-punti-raf-gruppo-san-donato-anubis-patient-records-claim-2026-12"
-   ]
+   ],
+   "bg": "gesund"
   },
   {
    "id": 38,
@@ -720,7 +757,8 @@
     "https://www.ansa.it/liguria/notizie/2026/12/10/attacco-hacker-alla-asl-2-di-savona-nessun-furto-di-dati-confermato_44bcfc54-3939-4e02-8d69-15d5b0e30e2f.html",
     "https://nakedpact.com/it/blog/asl-savona-sotto-attacco-ransomware-193mila-referti-medici-a-rischio"
    ],
-   "upd": "2026-12-22"
+   "upd": "2026-12-22",
+   "bg": "gesund"
   },
   {
    "id": 39,
@@ -739,7 +777,8 @@
    "quellen": [
     "https://smtpedia.com/wizz-air-breach-customer-emails-password-hashes/",
     "https://travelprnews.com/article/wizz-air-urges-password-changes-after-customer-emails-and-password-hashes-exposed/"
-   ]
+   ],
+   "bg": "verkehr"
   },
   {
    "id": 40,
@@ -758,7 +797,8 @@
    "quellen": [
     "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3148116/po-zinios-apie-16-incidentu-rc-sustabde-9-istaigu-prieiga-prie-sistemu-duomenu",
     "https://www.lrytas.lt/verslas/rinkos-pulsas/2026/12/18/news/registru-centras-laikinai-sustabde-devyniu-istaigu-prieiga-prie-sistemu-duomenu-45426357"
-   ]
+   ],
+   "bg": "verw"
   },
   {
    "id": 41,
@@ -779,7 +819,8 @@
     "https://www.stara.fi/2026/12/18/asiakaspalveluyhtioon-tietomurto-sahkoyhtioiden-ja-kela-taksien-asiakastietoja-ehka-vuotanut/",
     "https://www.vantaansanomat.fi/paikalliset/10050099"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "sonst"
   },
   {
    "id": 42,
@@ -798,7 +839,8 @@
    "quellen": [
     "https://www.faba.fi/fi/post/2026/12/tietoa-mtechin-tietomurrosta-ja-palveluiden-palauttamisesta"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "it"
   },
   {
    "id": 43,
@@ -818,7 +860,8 @@
     "https://www.postimees.ee/majandus/8605186/kuberrunnak-hairis-eesti-tarkvarafirma-tood",
     "https://www.aripaev.ee/uudised/2026/12/21/eesti-aritarkvarafirmat-tabas-kuberrunnak"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "it"
   },
   {
    "id": 44,
@@ -838,7 +881,8 @@
     "https://lasi.lv/par-svarigo/latvija/pret-portalu-lsm-lv-versts-kiberuzbrukums.53001",
     "https://www.la.lv/lsm-sodien-piedzivoja-kiberuzbrukumu"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "sonst"
   },
   {
    "id": 45,
@@ -858,7 +902,8 @@
     "https://www.aktuality.sk/clanok/qUuM84h/unik-dat-z-e-shopu-muziker-neznamy-utocnik-ziskal-pristup-k-udajom-zakaznikov/",
     "https://www.bitdefender.com/en-us/blog/hotforsecurity/muziker-data-breach"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "handel"
   },
   {
    "id": 46,
@@ -879,7 +924,8 @@
     "https://www.topky.sk/cl/10/9580445/Ministerstvo-dopravy-celilo-kybernetickemu-utoku--Vsetky-systemy-odpojilo-od-internetu--komunikacia-je-obmedzena",
     "https://it-dk.sk/blog/hackerske-utoky-december-2026"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "verw"
   },
   {
    "id": 47,
@@ -899,7 +945,8 @@
     "https://www.24ur.com/novice/znanost-in-tehnologija/hekerji-trdijo-da-prodajajo-podatke-univerze-v-mariboru-omenili-tudi-policijo.html",
     "https://www.rtvslo.si/znanost-in-tehnologija/univerza-v-mariboru-in-policija-domnevno-zrtvi-kibernetskega-napada/802544"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "bildung"
   },
   {
    "id": 48,
@@ -919,7 +966,8 @@
     "https://www.fina.hr/novosti/obavijest-o-povredi-osobnih-podataka",
     "https://www.glasistre.hr/hrvatska/2026/12/05/fina-na-udaru-hakera-gradanima-upuceno-vazno-upozorenje-1092402"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "finanz"
   },
   {
    "id": 49,
@@ -939,7 +987,8 @@
     "https://www.bta.bg/bg/news/economy/1272154-saytat-na-nsi-shte-bade-vazstanoven-dnes-sled-hakerskata-ataka-nyama-komprometi",
     "https://eurocom.bg/2026/12/22/hakerska-ataka-sreshtu-nsi-spored-instituta-nyama-tech-na-danni/"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "verw"
   },
   {
    "id": 50,
@@ -959,7 +1008,8 @@
     "https://www.denik.cz/evropa/kyberutok-pripravil-klienty-fio-banky-o-12-milionu-banka-jim-penize-vraci/",
     "https://www.finsider.sk/ucty/fio-banka-kyberutok-december-2026/"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "finanz"
   },
   {
    "id": 51,
@@ -979,7 +1029,8 @@
     "https://www.rtve.es/noticias/20261211/organizacion-nacional-trasplantes-sufre-ciberataque-pero-no-paraliza-donaciones/17354196.shtml",
     "https://es.euronews.com/2026/12/11/organizacion-nacional-trasplantes-sufre-ciberataque-ralentiza-funcionamiento"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "gesund"
   },
   {
    "id": 52,
@@ -999,7 +1050,8 @@
     "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/",
     "https://www.rtve.es/noticias/20261222/kutxabank-detecta-ciberataque-acceso-datos-personales-clientes-formularios-contacto/17370691.shtml"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "finanz"
   },
   {
    "id": 53,
@@ -1019,7 +1071,8 @@
     "https://www.lefigaro.fr/societes/noms-adresses-numeros-de-telephone-e-leclerc-victime-d-une-cyberattaque-visant-les-detenteurs-de-cartes-de-fidelite-20261220",
     "https://www.france24.com/fr/info-en-continu/20261220-e-leclerc-cibl%C3%A9-par-une-cyberattaque-des-donn%C3%A9es-de-cartes-de-fid%C3%A9lit%C3%A9-compromises"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "handel"
   },
   {
    "id": 54,
@@ -1040,7 +1093,8 @@
     "https://www.leparisien.fr/high-tech/fnac-darty-et-ikea-victimes-de-cyberattaques-des-noms-et-adresses-e-mail-compromises-21-12-2026-45OMHI252BDIPOL2YIOOK4DG6I.php",
     "https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "handel"
   },
   {
    "id": 55,
@@ -1060,7 +1114,8 @@
     "https://www.leparisien.fr/faits-divers/la-banque-en-ligne-sumeria-annonce-avoir-ete-victime-dune-cyberattaque-des-donnees-personnelles-de-300-clients-volees-22-12-2026-JFJDPLKKQBCMRGHVZFSOQLGH4Y.php",
     "https://www.moneyvox.fr/banque-en-ligne/actualites/111836/la-banque-en-ligne-sumeria-victime-une-cyberattaque-les-donnees-personnelles-de-300-clients-volees"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "finanz"
   },
   {
    "id": 56,
@@ -1080,7 +1135,8 @@
     "https://www.polskieradio.pl/395/7784/Artykul/3766073,polish-power-grid-operator-pse-hit-by-cyberattack-power-system-unaffected",
     "https://biznes.pap.pl/wiadomosci/firmy/strona-internetowa-zostala-pse-zaatakowana-wewnetrzne-systemy-pracuja-poprawnie"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "energie"
   },
   {
    "id": 57,
@@ -1100,7 +1156,8 @@
     "https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
     "https://ebuildersecurity.se/cyber-news/dataintrang-coop-payex-matkonto-200000-kunder/"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "handel"
   },
   {
    "id": 58,
@@ -1121,7 +1178,8 @@
     "https://icare.dk/lunar-hackerangreb-id-kopier-stjaalet/",
     "https://www.recordere.dk/2026/12/hackere-slap-ind-hos-lunar-billeder-af-koerekort-og-sygesikringsbevis-er-laekket/"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "finanz"
   },
   {
    "id": 59,
@@ -1141,7 +1199,8 @@
     "https://nos.nl/artikel/2644004-medische-gegevens-van-tienduizenden-epilepsiepatienten-gestolen",
     "https://www.gezondermeer.nl/datalek-epilepsiecentrum-sein/"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "gesund"
   },
   {
    "id": 60,
@@ -1161,7 +1220,8 @@
     "https://www.lrt.lt/naujienos/sveikata/682/3151325/per-kibernetine-ataka-galejo-nuteketi-per-120-tukst-centro-poliklinikos-pacientu-duomenu",
     "https://www.lrt.lt/naujienos/sveikata/682/3148192/po-kibernetinio-incidento-centro-poliklinika-aiskinasi-kokie-duomenys-buvo-paveikti"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "gesund"
   },
   {
    "id": 61,
@@ -1181,7 +1241,8 @@
     "https://www.lrt.lt/naujienos/lietuvoje/2/3152455/kaunas-patvirtino-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius",
     "https://www.delfi.lt/naujienos/politika/kaunas-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius-120352123"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "verw"
   },
   {
    "id": 62,
@@ -1202,7 +1263,8 @@
     "https://www.epal.pt/EPAL/menu/legal/not%C3%ADcias/2026/12/17/ataque-inform%C3%A1tico---atualiza%C3%A7%C3%A3o-de-informa%C3%A7%C3%A3o",
     "https://www.ciberseguranca.pt/atualizacao-epal-admite-acesso-a-dados-de-clientes-o-que-ainda-falta-saber/"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "energie"
   },
   {
    "id": 63,
@@ -1222,7 +1284,8 @@
     "https://unas.hu/vasarloi_tajekoztato_sablon.html",
     "https://444.hu/2026/12/22/megszaporodtak-az-adatvedelmi-incidensek-az-ev-vegere-tobb-nagy-ceg-ugyfelei-is-figyelmeztetest-kaptak"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "it"
   },
   {
    "id": 64,
@@ -1242,7 +1305,8 @@
     "https://www.go4it.ro/securitate-informatica/bresa-de-securitate-la-dedeman-adresele-de-e-mail-si-hashurile-parolelor-clientilor-au-fost-compromise-dintr-un-vechi-sistem-de-autentificare-19291649/",
     "https://www.euronews.ro/articole/val-de-atacuri-informatice-inainte-de-craciun-datele-clientilor-dedeman-flanco-ik"
    ],
-   "neu": "2026-12-22"
+   "neu": "2026-12-22",
+   "bg": "handel"
   },
   {
    "id": 65,
@@ -1264,7 +1328,8 @@
     "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
    ],
    "neu": "2026-12-23",
-   "dach": 63
+   "dach": 63,
+   "bg": "handel"
   }
  ]
 }
