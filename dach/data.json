@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
  "geprueftStand": "MI 23.12.2026 · IKEA NACHGETRAGEN",
- "autoStand": "2026-12-22T16:04Z",
+ "autoStand": "2026-12-23T11:12Z",
  "geprueft": [
   {
    "id": 63,
@@ -1133,6 +1133,22 @@
     "https://www.cash.ch/news/top-news/vaudoise-versicherungen-von-datendiebstahl-betroffen-994526"
    ],
    "erfasst": "2026-12-22T16:04Z"
+  },
+  {
+   "id": "a20261220-eurostar",
+   "name": "Eurostar",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-20",
+   "art": "Datenleck",
+   "medien": 13,
+   "schlagzeile": "Cyberangriff auf Eurostar: Hacker könnten Reisedaten erbeutet haben",
+   "quellen": [
+    "https://www.mobiflip.de/eurostar-meldet-datenleck-und-warnt-vor-betrug/",
+    "https://www.reisevor9.de/marketing-digitales/eurostar-kundendaten-von-cyberangriff-betroffen",
+    "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html"
+   ],
+   "erfasst": "2026-12-23T11:12Z"
   }
  ]
 }
