@@ -156,6 +156,22 @@ def gleicher_name(a, b):
     return ka in kb or kb in ka
 
 
+# Firmen mit Sitz außerhalb von DE/AT/CH, über die deutschsprachige Medien breit berichten
+AUSLANDSFIRMEN = ["Eurostar", "Booking.com", "Yotpo", "Yodeck"]
+
+
+def im_ausland(name):
+    """Auslandsfirma laut Liste oder bereits in der Europa-Ansicht geführt (dort nur Staaten ohne DE/AT)."""
+    namen = list(AUSLANDSFIRMEN)
+    try:
+        eu = json.loads((ROOT / "eu" / "data.json").read_text(encoding="utf-8"))
+        namen += [f["name"].split(" (")[0] for f in eu.get("faelle", []) if f.get("land") not in ("DE", "AT")]
+    except (OSError, ValueError, KeyError):
+        pass
+    voll = f" {schluessel(name)} "
+    return any(f" {schluessel(x)} " in voll for x in namen)
+
+
 def domain(url):
     host = urllib.parse.urlparse(url).netloc.lower().split(":")[0]
     parts = host.split(".")
@@ -413,6 +429,9 @@ def main():
             continue
         if key in vorhanden:
             protokoll.append(f"- {name}: schon in auto.json")
+            continue
+        if im_ausland(name):
+            protokoll.append(f"- {name}: Sitz außerhalb von DACH, nicht übernommen")
             continue
         if any(gleicher_name(name, f["name"]) for f in auto["faelle"] + neu):
             protokoll.append(f"- {name}: anderer Schreibweise nach schon erfasst")
