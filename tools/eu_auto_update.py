@@ -274,7 +274,7 @@ def main():
         bekannte.append(name)
         protokoll.append(f"- {name}: [NEU] ({land}, {len(domains)} Quellen)")
 
-    grenze = (dt.date.today() - dt.timedelta(days=120)).isoformat()
+    grenze = (dt.date.today() - dt.timedelta(days=800)).isoformat()
     behalten = [f for f in auto["faelle"]
                 if f["datum"] >= grenze and not schon_bekannt(f["name"], [g["name"] for g in geprueft])]
     geaendert = bool(neu) or len(behalten) != len(auto["faelle"]) or not AUTO.exists()

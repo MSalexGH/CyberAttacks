@@ -482,7 +482,7 @@ def main():
     # Fälle, die inzwischen im Dashboard stehen, aus auto.json nehmen (manuell geprüft hat Vorrang)
     behalten = []
     entfernt = []
-    grenze = dt.date.today() - dt.timedelta(days=120)
+    grenze = dt.date.today() - dt.timedelta(days=800)
     for f in auto["faelle"]:
         kf = schluessel(f["name"])
         steht = re.search(r"(?<![a-z0-9äöüß])" + re.escape(kf) + r"(?![a-z0-9äöüß])", qs)
@@ -500,7 +500,7 @@ def main():
     )
     lines = [kopf, ""] + (protokoll or ["- keine Themen mit ausreichend Medien"])
     if entfernt:
-        lines += ["", "Aus auto.json entfernt (im Dashboard oder älter als 120 Tage): " + ", ".join(entfernt)]
+        lines += ["", "Aus auto.json entfernt (im Dashboard oder älter als 800 Tage): " + ", ".join(entfernt)]
     if failed:
         lines += ["", f"{len(failed)} Quelle(n) nicht erreichbar."]
     pathlib.Path(args.report).write_text("\n".join(lines) + "\n", encoding="utf-8")
