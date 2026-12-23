@@ -1,9 +1,28 @@
 {
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
- "geprueftStand": "MO 21.12.2026, 13:45 · 5. PRÜFRUNDE",
+ "geprueftStand": "MI 23.12.2026 · IKEA NACHGETRAGEN",
  "autoStand": "2026-12-22T16:04Z",
  "geprueft": [
+  {
+   "id": 63,
+   "name": "Ikea",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-21",
+   "meta": "21.12. · Wien · Möbelhandel",
+   "text": "Von Ikea bestätigt: Abfluss beim Bewertungsdienstleister Yotpo (Name, E-Mail, Auftragsnummer, gekaufte Produkte) von Kunden, die bis August 2024 Produkte bewertet haben. Betroffen auch DE und CH (Schweiz: rund 723.000 Kunden); keine Zahlungsdaten.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister",
+    "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
+    "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
+   ]
+  },
   {
    "id": 50,
    "name": "BMI / Staatsschutz (DSN)",
@@ -1047,24 +1066,6 @@
   }
  ],
  "automatisch": [
-  {
-   "id": "a20261221-ikea",
-   "name": "Ikea",
-   "land": "AT",
-   "ort": null,
-   "datum": "2026-12-21",
-   "art": "Datenleck",
-   "medien": 33,
-   "schlagzeile": "Cyberangriff auf Ikea",
-   "quellen": [
-    "https://www.kosmo.at/ikea-kunden-in-oesterreich-vom-datenleck-betroffen/",
-    "https://www.5min.at/oesterreich/5202612211946/datenleck-bei-ikea-auch-oesterreichische-kunden-sind-betroffen/",
-    "https://www.salzburg24.at/news/oesterreich/datenleck-bei-ikea-trifft-kunden-in-oesterreich-was-betroffene-jetzt-wissen-muessen-art-348653",
-    "https://www.derwesten.de/verbraucher/datenleck-ikea-kunden-sicherheit-id302221719.html",
-    "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister"
-   ],
-   "erfasst": "2026-12-21T20:28Z"
-  },
   {
    "id": "a20261221-zahnarzt-rechenzentrum",
    "name": "Zahnarzt-Rechenzentrum",

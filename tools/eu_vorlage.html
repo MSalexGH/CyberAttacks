@@ -47,30 +47,32 @@ html.vn .er{grid-template-columns:100px minmax(0,1fr) 40px}html.vn .er .en{font-
 #eu-auto .rows .sl{display:block;margin-block-start:4px;color:var(--dim);font:400 12px/1.4 var(--mono)}
 #eu-auto .rows li{padding-block:12px}
 #eu-auto .rows details a{display:block}
+.eumap .mk .c-auto{fill:var(--bg);stroke:var(--amber);stroke-width:2.4;stroke-dasharray:4 2}
+.eumap .mk .c-auto~.mnum{fill:var(--amber)}
+.sg-auto{box-shadow:inset 0 0 0 1.5px var(--amber)}.sg-auto em{color:var(--amber)}
 <!--KOERPER-->
 <div id="view-eu" class="view" hidden>
 <header class="hd wrap">
 <div class="kick"><div class="l" data-i="kick">// EU-LAGEKARTE · MONATSÜBERBLICK DEZEMBER</div><div class="vsw seg" role="group"><button type="button" data-view="dach" aria-pressed="false">DACH</button><button type="button" data-view="eu" aria-pressed="true">Europa</button></div><div class="r"><span id="eu-range"></span><small id="eu-stand"></small></div></div>
 <h1 data-i="h1">CYBER-ANGRIFFE IN DER EU</h1>
 <div class="subl"><i></i><span data-i="subl"></span></div>
-<div class="legend"><span><i class="b b-conf sm"></i><span data-i="lgC">BESTÄTIGT</span></span><span><i class="b b-part sm"></i><span data-i="lgP">TEILBESTÄTIGT</span></span><span><i class="b b-claim sm"></i><span data-i="lgK">NUR BEHAUPTET</span></span></div>
+<div class="legend"><span><i class="b b-conf sm"></i><span data-i="lgC">BESTÄTIGT</span></span><span><i class="b b-part sm"></i><span data-i="lgP">TEILBESTÄTIGT</span></span><span><i class="b b-claim sm"></i><span data-i="lgK">NUR BEHAUPTET</span></span><span><i class="b b-auto sm"></i><span data-i="lgA">AUTOMATISCH GEPRÜFT</span></span></div>
 <section class="zp" aria-label="Lage in Zahlen"><div class="sh"><h2 data-i="kpiH">Lage in Zahlen</h2><span id="eu-kpiR"></span></div><div class="zg" id="eu-kpi"></div></section>
 <section class="tls"><div class="sh"><h2 data-i="tlH">Zeitleiste Dezember</h2><span data-i="tlS"></span></div><div class="tl" id="eu-tl"></div></section>
 </header>
 <nav class="fb" aria-label="Filter"><div class="wrap">
-<div class="fg"><span class="fl" data-i="fS">Status</span><button class="chip" data-s="conf" aria-pressed="true"><i class="b b-conf sm"></i><span data-i="sC">Bestätigt</span></button><button class="chip" data-s="part" aria-pressed="true"><i class="b b-part sm"></i><span data-i="sP">Teilbestätigt</span></button><button class="chip" data-s="claim" aria-pressed="true"><i class="b b-claim sm"></i><span data-i="sK">Behauptet</span></button></div>
+<div class="fg"><span class="fl" data-i="fS">Status</span><button class="chip" data-s="conf" aria-pressed="true"><i class="b b-conf sm"></i><span data-i="sC">Bestätigt</span></button><button class="chip" data-s="part" aria-pressed="true"><i class="b b-part sm"></i><span data-i="sP">Teilbestätigt</span></button><button class="chip" data-s="claim" aria-pressed="true"><i class="b b-claim sm"></i><span data-i="sK">Behauptet</span></button><button class="chip" data-s="auto" aria-pressed="true"><i class="b b-auto sm"></i><span data-i="sA">Automatisch</span></button></div>
 <div class="fg"><span class="fl" data-i="fL">Land</span><select id="eu-cty" data-it="Land" aria-label="Land"></select></div>
 <div class="fg"><span class="fl" data-i="fZ">Zeitraum</span><button class="chip" data-pr="7" aria-pressed="false" data-i="pr7">7 Tage</button><button class="chip" data-pr="14" aria-pressed="false" data-i="pr14">14 Tage</button><button class="chip" data-pr="0" aria-pressed="true" data-i="prA">Alle</button></div>
 <div class="fg"><span class="fl" data-i="fA">Art</span><span class="fg" id="eu-arts"></span><button class="chip" id="eu-onlyNew" aria-pressed="false" data-i="oNew" hidden>Nur neu</button></div>
-<div class="fg"><input id="eu-q" type="search" data-ip="q" placeholder="SUCHE: FIRMA, ORT, BRANCHE …" aria-label="Suche"><select id="eu-sort" data-it="Sortierung" aria-label="Sortierung"><option value="desc" data-i="oD">NEUESTE ZUERST</option><option value="asc" data-i="oA">ÄLTESTE ZUERST</option></select><button id="eu-reset" class="chip" data-i="rs">Zurücksetzen</button></div>
+<div class="fg"><input id="eu-q" type="search" data-ip="q" placeholder="SUCHE: FIRMA, ORT, BRANCHE …" aria-label="Suche"><select id="eu-sort" data-it="Sortierung" aria-label="Sortierung"><option value="desc" data-i="oD">NEUESTE ZUERST</option><option value="asc" data-i="oA">ÄLTESTE ZUERST</option><option value="az">NAME A–Z</option></select><button id="eu-reset" class="chip" data-i="rs">Zurücksetzen</button></div>
 <div class="count" id="eu-count" aria-live="polite"></div>
 </div></nav>
 <main class="wrap">
 <div class="main">
-<div class="list"><div class="sh"><h2 data-i="lH">Fälle außerhalb von DACH</h2><span id="eu-lN"></span></div><div class="tools"><button type="button" class="chip" id="eu-share" data-i="share">Ansicht teilen</button><button type="button" class="chip" id="eu-csv" data-i="csv">CSV-Export</button><button type="button" class="chip" id="eu-cmp" aria-pressed="false" data-i="cmpB">Kompakt</button></div><div id="eu-cases"></div><p class="empty" id="eu-empty" hidden data-i="empty">Keine Fälle für diese Auswahl.</p></div>
+<div class="list"><div class="sh"><h2 data-i="lH">Fälle außerhalb von DACH</h2><span id="eu-lN"></span></div><div class="tools"><button type="button" class="chip" id="eu-share" data-i="share">Ansicht teilen</button><button type="button" class="chip nurweb" id="eu-csv" data-i="csv">CSV-Export</button><button type="button" class="chip" id="eu-cmp" aria-pressed="false" data-i="cmpB">Kompakt</button></div><div class="abc" id="eu-abc" role="group"></div><div id="eu-cases"></div><p class="empty" id="eu-empty" hidden data-i="empty">Keine Fälle für diese Auswahl.</p></div>
 <aside class="mapcol"><div class="sh"><h2 data-i="mH">Karte</h2><span data-i="mS">Nummer = Fall · anklicken</span></div><div id="eu-mapbox"></div><div class="maplg" id="eu-maplg"></div><p class="note" data-i="mN"></p></aside>
 </div>
-<section class="panel" id="eu-auto" hidden></section>
 <section class="ls" aria-label="Länderwertung"><div class="sh"><h2 data-i="rH">Länderwertung</h2><span data-i="rS">nach Auswahl · Zeile anklicken</span></div><div class="lt" id="eu-rank"></div></section>
 <section class="panel method"><div class="sh"><h2 data-i="meH">Methodik &amp; Hinweise</h2></div><ul id="eu-method"></ul></section>
 </main>
@@ -92,7 +94,7 @@ var I={
 de:{
 sub:'EU-Lagekarte',kick:'// EU-LAGEKARTE · MONATSÜBERBLICK DEZEMBER',h1:'CYBER-ANGRIFFE IN DER EU',
 subl:'Belegte Vorfälle in den 27 EU-Staaten · Deutschland und Österreich aus der DACH-Ansicht · Quellen je Fall',
-lgC:'BESTÄTIGT',lgP:'TEILBESTÄTIGT',lgK:'NUR BEHAUPTET',kpiH:'Lage in Zahlen',
+lgC:'BESTÄTIGT',lgP:'TEILBESTÄTIGT',lgK:'NUR BEHAUPTET',lgA:'AUTOMATISCH GEPRÜFT',sA:'Automatisch',azAll:'Alle',azL:'Nach Anfangsbuchstaben filtern',kpiH:'Lage in Zahlen',
 fS:'Status',sC:'Bestätigt',sP:'Teilbestätigt',sK:'Behauptet',fL:'Land',fZ:'Zeitraum',pr7:'7 Tage',pr14:'14 Tage',prA:'Alle',
 q:'SUCHE: FIRMA, ORT, BRANCHE …',oD:'NEUESTE ZUERST',oA:'ÄLTESTE ZUERST',rs:'Zurücksetzen',
 lH:'Fälle außerhalb von DACH',mH:'Karte',mS:'Nummer = Fall · anklicken',
@@ -103,7 +105,7 @@ fall:'Fall',fälle:'Fälle',von:'von',quellen:'Quellen',dach:'Details in der DAC
 kBest:'bestätigte bzw. teilbestätigte Fälle',kLand:'EU-Länder mit mindestens einem Fall',kEx:'Fälle außerhalb von Deutschland und Österreich',kClaim:'nur von Tätern behauptet',kRans:'davon Ransomware',
 kBestS:'Deutschland, Österreich und übrige EU zusammen',kLandS:'von 27 Mitgliedstaaten',kExS:'nur bestätigt bzw. teilbestätigt',kClaimS:'nicht unabhängig bestätigt',kRansS:'außerhalb DE und AT, ohne Täterbehauptungen',
 legendDark:'Farbtiefe = Zahl der Fälle im Land',
-st:{conf:'Bestätigt',part:'Teilbestätigt',claim:'Nur behauptet'},
+st:{conf:'Bestätigt',part:'Teilbestätigt',claim:'Nur behauptet',auto:'Automatisch geprüft'},
 tagS:'Branche',ctyL:'Land',bar:'bestätigt · teilbestätigt · behauptet',
 m1:'<b>Bestätigt</b> = vom betroffenen Unternehmen, einer Behörde oder einer Fachquelle mit Unternehmensstatement belegt. <b>Teilbestätigt</b> = Vorfall belegt, aber Täter, Umfang oder Originalquelle offen. <b>Nur behauptet</b> = Täterbehauptung oder reiner Medienbericht, nicht unabhängig bestätigt.',
 m2:'Geltungsbereich: die 27 EU-Mitgliedstaaten. Deutschland und Österreich stammen aus der geprüften DACH-Ansicht und werden dort laufend aktualisiert; die Schweiz ist nicht EU-Mitglied und deshalb nicht enthalten.',
@@ -122,7 +124,7 @@ Einstellungen:'Einstellungen',Ansicht:'Ansicht',Größe:'Größe',Land:'Land',So
 en:{
 sub:'EU situation map',kick:'// EU SITUATION MAP · DECEMBER OVERVIEW',h1:'CYBER ATTACKS IN THE EU',
 subl:'Documented incidents in the 27 EU member states · Germany and Austria from the DACH view · sources per case',
-lgC:'CONFIRMED',lgP:'PARTIALLY CONFIRMED',lgK:'CLAIMED ONLY',kpiH:'Key figures',
+lgC:'CONFIRMED',lgP:'PARTIALLY CONFIRMED',lgK:'CLAIMED ONLY',lgA:'AUTOMATICALLY CHECKED',sA:'Automatic',azAll:'All',azL:'Filter by first letter',kpiH:'Key figures',
 fS:'Status',sC:'Confirmed',sP:'Partially confirmed',sK:'Claimed',fL:'Country',fZ:'Period',pr7:'7 days',pr14:'14 days',prA:'All',
 q:'SEARCH: COMPANY, PLACE, SECTOR …',oD:'NEWEST FIRST',oA:'OLDEST FIRST',rs:'Reset',
 lH:'Cases outside DACH',mH:'Map',mS:'Number = case · click',
@@ -133,7 +135,7 @@ fall:'case',fälle:'cases',von:'of',quellen:'Sources',dach:'Details in the DACH 
 kBest:'confirmed or partially confirmed cases',kLand:'EU countries with at least one case',kEx:'cases outside Germany and Austria',kClaim:'claimed by attackers only',kRans:'of these ransomware',
 kBestS:'Germany, Austria and the rest of the EU combined',kLandS:'of 27 member states',kExS:'confirmed or partially confirmed only',kClaimS:'not independently confirmed',kRansS:'outside DE and AT, without attacker claims',
 legendDark:'Shade = number of cases in the country',
-st:{conf:'Confirmed',part:'Partially confirmed',claim:'Claimed only'},
+st:{conf:'Confirmed',part:'Partially confirmed',claim:'Claimed only',auto:'Automatically checked'},
 tagS:'Sector',ctyL:'Country',bar:'confirmed · partial · claimed',
 m1:'<b>Confirmed</b> = backed by the affected company, an authority or a trade source quoting the company. <b>Partially confirmed</b> = incident documented, but attacker, scope or original source open. <b>Claimed only</b> = attacker claim or plain media report, not independently confirmed.',
 m2:'Scope: the 27 EU member states. Germany and Austria come from the verified DACH view, which is updated continuously; Switzerland is not an EU member and is therefore not included.',
@@ -167,19 +169,24 @@ function qs(extra){var p=new URLSearchParams();keep.forEach(function(kv){p.set(k
 
 /* Zustand */
 var ARTS=['Ransomware','Datenleck','DDoS','Systemausfall','Sonstiges'];
-function init(){var a={};ARTS.forEach(function(x){a[x]=1;});return {s:{conf:1,part:1,claim:1},a:a,neu:false,c:'',q:'',from:'',to:'',o:'desc'};}
+function init(){var a={};ARTS.forEach(function(x){a[x]=1;});return {s:{conf:1,part:1,claim:1,auto:1},az:'',a:a,neu:false,c:'',q:'',from:'',to:'',o:'desc'};}
 var cmp=false,AUTOD=null,cur=null,lastFocus=null;
 function artOf(f){return ARTS.indexOf(f.art)<0?'Sonstiges':f.art;}
-function isNew(f){return !!f.neu&&f.neu===EUD.stand;}
-function isUpd(f){return !!f.upd&&f.upd===EUD.stand;}
+function frisch(d){return !!d&&(new Date(EUD.stand)-new Date(d))<=2*864e5;}
+function isNew(f){return frisch(f.neu);}
+function initial(n){var t=String(n).trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().charAt(0);return /[A-Z]/.test(t)?t:'#';}
+function isUpd(f){return frisch(f.upd);}
 var st=init();
 var faelle=[],dachF=[],pos={},ref='0000-00-00';
 
 function gotoDach(c){window.cybShow('dach');var A=window.cybApi;A.set('land',{AT:c==='AT'?1:0,DE:c==='DE'?1:0,CH:0});A.toTop();}
-function normStatus(s){return s==='conf'||s==='part'?s:'claim';}
+function normStatus(s){return s==='conf'||s==='part'||s==='auto'?s:'claim';}
+function autoFaelle(){return ((AUTOD&&AUTOD.faelle)||[]).map(function(f,i){var t=String(f.schlagzeile||'');return {id:901+i,name:f.name,land:f.land,datum:f.datum,art:f.art,branche:'',status:'auto',quellen:(f.quellen||[]).filter(function(u){return /^https?:/.test(u);}),
+  text:'Laut '+f.medien+' Medien, automatisch geprüft, nicht redaktionell. „'+t+'“',text_en:'Reported by '+f.medien+' outlets, checked automatically, not editorially. “'+t+'”'};});}
 function prepare(){
-  faelle=(EUD.faelle||[]).filter(function(f){return f&&f.land&&!DACH[f.land]&&CT[f.land];}).map(function(f){var g=Object.assign({},f);g.status=normStatus(f.status);return g;});
-  dachF=(DACHD||[]).filter(function(f){return DACH[f.land];}).map(function(f){return {id:f.id,land:f.land,status:normStatus(f.status),datum:f.datum};});
+  faelle=(EUD.faelle||[]).concat(autoFaelle()).filter(function(f){return f&&f.land&&!DACH[f.land]&&CT[f.land];}).map(function(f){var g=Object.assign({},f);g.status=normStatus(f.status);return g;});
+  var doppelt={};faelle.forEach(function(f){if(f.dach)doppelt[f.dach]=1;});
+  dachF=(DACHD||[]).filter(function(f){return DACH[f.land]&&!doppelt[f.id];}).map(function(f){return {id:f.id,land:f.land,status:normStatus(f.status),datum:f.datum};});
   ref=faelle.concat(dachF).reduce(function(m,c){return c.datum>m?c.datum:m;},'0000-00-00');
   layout();
 }
@@ -214,18 +221,19 @@ function inRange(d){return !(st.from&&d<st.from)&&!(st.to&&d>st.to);}
 function visF(f,ohneLand){
   if(!st.s[f.status]||!inRange(f.datum))return false;
   if(!st.a[artOf(f)])return false;
+  if(st.az&&initial(f.name)!==st.az)return false;
   if(st.neu&&!isNew(f)&&!isUpd(f))return false;
   if(st.c&&!ohneLand&&f.land!==st.c)return false;
   if(st.q){var h=(f.name+' '+(f.ort||'')+' '+(f.branche||'')+' '+(f.branche_en||'')+' '+f.land+' '+cname(f.land)+' '+f.text+' '+(f.text_en||'')+' '+(f.art||'')).toLowerCase();if(h.indexOf(st.q)<0)return false;}
   return true;
 }
-function dachOhne(){return !!(st.q||st.neu||!ARTS.every(function(a){return st.a[a];}));}
-function dachCount(c){var o={conf:0,part:0,claim:0};if(dachOhne())return o;dachF.forEach(function(f){if(f.land===c&&st.s[f.status]&&inRange(f.datum))o[f.status]++;});return o;}
-function sum(o){return o.conf+o.part+o.claim;}
+function dachOhne(){return !!(st.az||st.q||st.neu||!ARTS.every(function(a){return st.a[a];}));}
+function dachCount(c){var o={conf:0,part:0,claim:0,auto:0};if(dachOhne())return o;dachF.forEach(function(f){if(f.land===c&&st.s[f.status]&&inRange(f.datum))o[f.status]++;});return o;}
+function sum(o){return o.conf+o.part+o.claim+(o.auto||0);}
 
 /* Aufbau */
 var cardEls={},mkEls={},cgEls={};
-function badge(f,cls){var b=el('span','b b-'+f.status,String(f.id));b.setAttribute('aria-hidden','true');return b;}
+function badge(f,cls){var b=el('span','b b-'+f.status,f.status==='auto'?'A':String(f.id));b.setAttribute('aria-hidden','true');return b;}
 function buildCards(){
   var box=doc.getElementById('eu-cases');box.textContent='';cardEls={};
   faelle.slice().sort(function(a,b){return a.datum<b.datum?1:a.datum>b.datum?-1:(+b.id)-(+a.id);}).forEach(function(f){
@@ -239,7 +247,7 @@ function buildCards(){
     if(isNew(f))tg.appendChild(el('span','tg green',T('neu')));else if(isUpd(f))tg.appendChild(el('span','tg green',T('upd')));
     if(f.art){var ta=el('span','tg '+(f.art==='Ransomware'?'red':f.art==='Datenleck'?'amber':f.art==='DDoS'?'cyan':'grey'),T('art')[f.art]||f.art);ta.dataset.art=artOf(f);ta.setAttribute('role','button');ta.tabIndex=0;
       ta.addEventListener('click',function(){onlyArt(artOf(f));});ta.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();onlyArt(artOf(f));}});tg.appendChild(ta);}
-    if(f.status!=='conf'){tg.appendChild(el('span','tg '+(f.status==='part'?'amber':'grey'),T('st')[f.status]));}
+    if(f.status!=='conf'){tg.appendChild(el('span','tg '+(f.status==='claim'?'grey':'amber'),T('st')[f.status]));}
     ct.appendChild(tg);w.appendChild(ct);
     var br=L==='en'?(f.branche_en||f.branche):f.branche;
     w.appendChild(el('div','meta',[fd(f.datum),f.ort,br].filter(Boolean).join(' · ')));
@@ -281,9 +289,9 @@ function buildMap(){
     g.dataset.id=f.id;
     g.appendChild(sv('title',null,f.name+' · '+cname(f.land)+' · '+fd(f.datum)+' · '+T('st')[f.status]));
     g.appendChild(sv('circle',{'class':'hr',r:21}));
-    g.appendChild(sv('circle',{r:15,'class':f.status==='conf'?'c-conf':f.status==='part'?'c-part':'c-claim'}));
+    g.appendChild(sv('circle',{r:15,'class':'c-'+f.status}));
     if(f.status==='part')g.appendChild(sv('path',{'class':'h-part',d:'M 0 -13.2 A 13.2 13.2 0 0 0 0 13.2 Z'}));
-    g.appendChild(sv('text',{'class':'mnum',y:'5.6'},String(f.id)));
+    g.appendChild(sv('text',{'class':'mnum',y:'5.6'},f.status==='auto'?'A':String(f.id)));
     g.addEventListener('click',function(){open(f.id);});
     g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(f.id);}});
     gm.appendChild(g);mkEls[f.id]=g;
@@ -365,6 +373,8 @@ function buildTl(){
     col.appendChild(k);col.appendChild(el('div','tln'+(wd===0||wd===6?' we':''),String(d)));box.appendChild(col);
   }
 }
+function buildAbc(){var box=doc.getElementById('eu-abc'),set={};box.textContent='';box.setAttribute('aria-label',T('azL'));faelle.forEach(function(f){set[initial(f.name)]=1;});
+  [''].concat(Object.keys(set).sort()).forEach(function(k){var b=el('button','chip',k||T('azAll'));b.dataset.az=k;b.setAttribute('aria-pressed',st.az===k?'true':'false');b.addEventListener('click',function(){st.az=st.az===k?'':k;syncUI();render();});box.appendChild(b);});}
 function buildArts(){
   var box=doc.getElementById('eu-arts');box.textContent='';
   ARTS.forEach(function(a){
@@ -380,22 +390,6 @@ function exportCsv(){
   var rows=faelle.filter(visF).sort(function(a,b){return a.datum<b.datum?1:-1;});
   var out=[T('th').split(';').map(cell).join(';')].concat(rows.map(function(f){return [f.id,f.datum,cname(f.land),f.name,f.ort,L==='en'?(f.branche_en||f.branche):f.branche,T('art')[artOf(f)],T('st')[f.status],L==='en'?(f.text_en||f.text):f.text,(f.quellen||[]).join(' ')].map(cell).join(';');}));
   var a=el('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+out.join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='cyber-angriffe-eu-'+ref+'.csv';doc.body.appendChild(a);a.click();doc.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(a.href);},1000);toast(T('exported'));
-}
-function buildAuto(){
-  var sec=doc.getElementById('eu-auto');sec.textContent='';
-  var list=((AUTOD&&AUTOD.faelle)||[]).filter(function(f){return CT[f.land]&&!DACH[f.land];});
-  sec.hidden=!list.length;if(!list.length)return;
-  var h=el('div','sh am');h.appendChild(el('h2','',T('autoH')));h.appendChild(el('span','',T('autoS')+fdl(String(AUTOD.stand||'').slice(0,10))));sec.appendChild(h);
-  sec.appendChild(el('p','note',T('autoN')));
-  var ul=el('ul','rows');
-  list.forEach(function(f){
-    var li=el('li'),who=el('div','who');who.appendChild(el('span','eucc',f.land));who.appendChild(el('span','',f.name+' · '+fd(f.datum)));
-    var what=el('div','what',f.schlagzeile||'');what.appendChild(el('span','sl',(T('art')[f.art]||f.art)+' · '+f.medien+' '+T('medien')));
-    var d=el('details'),sm=el('summary','',T('quellen')+' ('+(f.quellen||[]).length+')');d.appendChild(sm);
-    (f.quellen||[]).forEach(function(u){if(!/^https?:/.test(u))return;var a=el('a','',u);a.href=u;a.target='_blank';a.rel='noopener noreferrer';d.appendChild(a);});
-    what.appendChild(d);li.appendChild(who);li.appendChild(what);li.appendChild(el('span','tg grey',cname(f.land)));ul.appendChild(li);
-  });
-  sec.appendChild(ul);
 }
 doc.getElementById('eu-csv').addEventListener('click',exportCsv);
 doc.getElementById('eu-share').addEventListener('click',function(){copy(location.href,T('copied'));});
@@ -420,10 +414,11 @@ function buildStatic(){
 }
 function buildKpi(){
   var all=faelle.concat(dachF);
-  var best=all.filter(function(f){return f.status!=='claim';}).length;
-  var claim=all.length-best;
-  var ex=faelle.filter(function(f){return f.status!=='claim';});
-  var lands={};all.forEach(function(f){if(f.status!=='claim')lands[f.land]=1;});
+  function fest(f){return f.status==='conf'||f.status==='part';}
+  var best=all.filter(fest).length;
+  var claim=all.filter(function(f){return f.status==='claim';}).length;
+  var ex=faelle.filter(fest);
+  var lands={};all.forEach(function(f){if(fest(f))lands[f.land]=1;});
   var rans=ex.filter(function(f){return f.art==='Ransomware';}).length;
   var g=doc.getElementById('eu-kpi');g.textContent='';
   function z(cls,n,a,b){var d=el('div','z'),bb=el('b',cls,String(n));d.appendChild(bb);d.appendChild(el('strong','',a));d.appendChild(el('small','',b));g.appendChild(d);}
@@ -438,7 +433,7 @@ function buildRank(){
   var box=doc.getElementById('eu-rank');box.textContent='';
   var rows=[];
   Object.keys(CT).forEach(function(c){
-    var o=DACH[c]?dachCount(c):{conf:0,part:0,claim:0};
+    var o=DACH[c]?dachCount(c):{conf:0,part:0,claim:0,auto:0};
     if(!DACH[c])faelle.forEach(function(f){if(f.land===c&&visF(f,true))o[f.status]++;});
     if(sum(o)>0)rows.push({c:c,o:o,n:sum(o)});
   });
@@ -449,7 +444,7 @@ function buildRank(){
     var d=el('div','er clk'+(st.c===r.c?' sel':''));d.tabIndex=0;d.setAttribute('role','button');d.dataset.c=r.c;
     var en=el('div','en');en.appendChild(el('span','eucc',r.c));en.appendChild(el('span','',cname(r.c)));d.appendChild(en);
     var bar=el('div','lbar');
-    ['conf','part','claim'].forEach(function(k){if(r.o[k]){var i=el('i','sg-'+k);i.style.inlineSize=(r.o[k]/mx*100)+'%';i.title=r.o[k]+' '+T('st')[k];i.appendChild(el('em','',r.o[k]>1?String(r.o[k]):''));bar.appendChild(i);}});
+    ['conf','part','claim','auto'].forEach(function(k){if(r.o[k]){var i=el('i','sg-'+k);i.style.inlineSize=(r.o[k]/mx*100)+'%';i.title=r.o[k]+' '+T('st')[k];i.appendChild(el('em','',r.o[k]>1?String(r.o[k]):''));bar.appendChild(i);}});
     d.appendChild(bar);
     var v=el('div','ev',String(r.n));if(DACH[r.c])v.appendChild(el('small','','DACH ›'));d.appendChild(v);
     function go(){if(DACH[r.c]){gotoDach(r.c);return;}st.c=st.c===r.c?'':r.c;syncUI();render(true);}
@@ -457,7 +452,7 @@ function buildRank(){
     box.appendChild(d);
   });
 }
-function buildAll(){buildStatic();buildKpi();buildTl();buildArts();buildCards();buildMap();buildAuto();render(false);if(!dv.hidden)build();}
+function buildAll(){buildStatic();buildKpi();buildTl();buildAbc();buildArts();buildCards();buildMap();render(false);if(!dv.hidden)build();}
 
 function render(scrollMap){
   var n=0,on={},byC={};
@@ -484,7 +479,7 @@ function render(scrollMap){
 }
 function sortCards(){
   var box=doc.getElementById('eu-cases'),arr=[].slice.call(box.querySelectorAll('.case'));
-  arr.sort(function(a,b){var fa=byId(a.dataset.id),fb=byId(b.dataset.id);var r=fa.datum<fb.datum?-1:fa.datum>fb.datum?1:(+fa.id)-(+fb.id);return st.o==='asc'?r:-r;});
+  arr.sort(function(a,b){var fa=byId(a.dataset.id),fb=byId(b.dataset.id);if(st.o==='az')return fa.name.localeCompare(fb.name,'de');var r=fa.datum<fb.datum?-1:fa.datum>fb.datum?1:(+fa.id)-(+fb.id);return st.o==='asc'?r:-r;});
   arr.forEach(function(c){box.appendChild(c);});
 }
 function byId(id){for(var i=0;i<faelle.length;i++)if(String(faelle[i].id)===String(id))return faelle[i];}
@@ -494,14 +489,15 @@ function syncUI(){
   [].forEach.call(V.querySelectorAll('.chip[data-s]'),function(b){b.setAttribute('aria-pressed',st.s[b.dataset.s]?'true':'false');});
   doc.getElementById('eu-q').value=st.q;doc.getElementById('eu-sort').value=st.o;doc.getElementById('eu-cty').value=st.c;
   [].forEach.call(V.querySelectorAll('.chip[data-art]'),function(b){b.setAttribute('aria-pressed',st.a[b.dataset.art]?'true':'false');});
+  [].forEach.call(V.querySelectorAll('#eu-abc .chip'),function(b){b.setAttribute('aria-pressed',b.dataset.az===st.az?'true':'false');});
   doc.getElementById('eu-onlyNew').setAttribute('aria-pressed',st.neu?'true':'false');doc.getElementById('eu-cmp').setAttribute('aria-pressed',cmp?'true':'false');V.querySelector('.main').classList.toggle('compact',cmp);
 }
 function writeURL(){
   if(window.cybView!=='eu')return;
   var p=new URLSearchParams();p.set('v','eu');keep.forEach(function(kv){p.set(kv[0],kv[1]);});
-  var on=Object.keys(st.s).filter(function(k){return st.s[k];});if(on.length<3)p.set('s',on.join(','));
+  var on=Object.keys(st.s).filter(function(k){return st.s[k];});if(on.length<4)p.set('s',on.join(','));if(st.az)p.set('az',st.az);
   var ar=ARTS.filter(function(k){return st.a[k];});if(ar.length<ARTS.length)p.set('a',ar.join(','));if(st.neu)p.set('neu','1');if(cmp)p.set('k','1');
-  if(st.c)p.set('c',st.c);if(st.q)p.set('q',st.q);if(st.from)p.set('von',st.from);if(st.to)p.set('bis',st.to);if(st.o==='asc')p.set('o','asc');
+  if(st.c)p.set('c',st.c);if(st.q)p.set('q',st.q);if(st.from)p.set('von',st.from);if(st.to)p.set('bis',st.to);if(st.o!=='desc')p.set('o',st.o);
   var u=p.toString();try{history.replaceState(null,'',location.pathname+(u?'?'+u:'')+location.hash);}catch(e){}
 }
 function readURL(){
@@ -512,7 +508,7 @@ function readURL(){
   st.neu=p.get('neu')==='1';cmp=p.get('k')==='1';
   st.q=(p.get('q')||'').toLowerCase();
   var dt=/^\d{4}-\d\d-\d\d$/,f=p.get('von'),t=p.get('bis');if(dt.test(f||''))st.from=f;if(dt.test(t||''))st.to=t;
-  if(p.get('o')==='asc')st.o='asc';
+  if(p.get('o')==='asc'||p.get('o')==='az')st.o=p.get('o');var az=(p.get('az')||'').toUpperCase();if(/^[A-Z#]$/.test(az))st.az=az;
 }
 [].forEach.call(V.querySelectorAll('.chip[data-s]'),function(b){b.addEventListener('click',function(){var k=b.dataset.s;st.s[k]=st.s[k]?0:1;syncUI();render();});});
 [].forEach.call(V.querySelectorAll('.chip[data-pr]'),function(b){b.addEventListener('click',function(){var n=+b.dataset.pr;st.from=n?back(n):'';st.to='';render();});});
@@ -528,7 +524,7 @@ L=window.cybL?window.cybL():'de';prepare();readURL();neuBauen();
 window.cybOnLang=function(l){L=l;neuBauen();};
 function laden(url,cb){if(location.protocol==='file:')return;try{fetch(url+(url.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)cb(j);}).catch(function(){});}catch(e){}}
 laden('eu/data.json',function(j){if(j&&j.faelle&&JSON.stringify(j)!==JSON.stringify(EUD)){EUD=j;prepare();buildAll();syncUI();sortCards();}});
-laden('eu/auto.json',function(j){if(j&&j.faelle){AUTOD=j;buildAuto();}});
+laden('eu/auto.json',function(j){if(j&&j.faelle&&j.faelle.length){AUTOD=j;prepare();buildAll();syncUI();sortCards();}});
 laden('dach/data.json',function(j){if(j&&j.geprueft){DACHD=j.geprueft.map(function(f){return {id:f.id,land:f.land,status:f.status,datum:f.datum};});prepare();buildAll();syncUI();sortCards();}});
 window.cybEU={st:function(){return st;},render:render,open:open,close:close,title:function(){return T('title');},faelle:function(){return faelle;},dach:function(){return dachF;}};
 })();
