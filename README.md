@@ -31,7 +31,7 @@ Stand der DACH-Auswertung: 21.12.2026 (5. Prüfrunde). Alle Angaben stützen sic
 - **NEU:** Fälle, die seit dem letzten Besuch hinzugekommen sind, sind markiert und mit „Nur neu“ filterbar (wird nur im Browser gespeichert).
 - `/` springt in die Suche.
 - **Monat** (Archiv) und **Branche** lassen sich in der Filterleiste wählen; die Monatsliste wächst mit neuen Fällen.
-- **A–Z:** Die Buchstabenleiste über der Liste filtert nach Anfangsbuchstaben; die Sortierung „Name A–Z“ ordnet nach Namen.
+- Die Sortierung **„Name A–Z“** ordnet nach Namen.
 
 ## Automatische Aktualisierung (alle 3 Tage)
 
