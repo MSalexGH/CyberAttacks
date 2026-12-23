@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "faelle": [
   {
    "id": 1,
@@ -1243,6 +1243,28 @@
     "https://www.euronews.ro/articole/val-de-atacuri-informatice-inainte-de-craciun-datele-clientilor-dedeman-flanco-ik"
    ],
    "neu": "2026-12-22"
+  },
+  {
+   "id": 65,
+   "name": "Ikea (Dienstleister Yotpo)",
+   "land": "SE",
+   "ort": "Älmhult",
+   "lat": 56.55,
+   "lon": 14.14,
+   "datum": "2026-12-21",
+   "art": "Datenleck",
+   "branche": "Möbelhandel",
+   "branche_en": "Furniture retail",
+   "status": "conf",
+   "text": "Der schwedische Konzern bestätigte am 21. Dezember einen Datenabfluss beim Bewertungsdienstleister Yotpo (Namen, E-Mail-Adressen, Auftragsnummern, gekaufte Produkte) in mehreren Ländern, darunter Österreich, Deutschland und die Schweiz. In der Schweiz sind laut Ikea rund 723.000 Kunden betroffen; Zahlungsdaten nicht.",
+   "text_en": "The Swedish group confirmed on 21 December that data was taken at review provider Yotpo (names, email addresses, order numbers, purchased products) in several countries including Austria, Germany and Switzerland. Ikea says about 723,000 customers are affected in Switzerland; no payment data.",
+   "quellen": [
+    "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister",
+    "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
+    "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
+   ],
+   "neu": "2026-12-23",
+   "dach": 63
   }
  ]
 }
