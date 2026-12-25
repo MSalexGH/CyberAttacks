@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
  "geprueftStand": "MI 23.12.2026 · IKEA NACHGETRAGEN",
- "autoStand": "2026-12-23T11:12Z",
+ "autoStand": "2026-12-25T11:57Z",
  "geprueft": [
   {
    "id": 63,
@@ -1066,6 +1066,56 @@
   }
  ],
  "automatisch": [
+  {
+   "id": "a20261223-netto",
+   "name": "Netto",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-23",
+   "art": "Ransomware-Angriff",
+   "medien": 22,
+   "schlagzeile": "Hackerangriff bei Netto: Daten von Mitarbeitern gestohlen",
+   "quellen": [
+    "https://www.hna.de/wirtschaft/hackerangriff-bei-netto-mutterkonzern-datenleck-bei-175-000-mitarbeitern-zr-94653476.html",
+    "https://kurier.at/chronik/welt/hackerangriff-daenischem-mutterkonzern-netto-daten-gestohlen/403215235",
+    "https://www.nzz.ch/wissenschaft/cyberattacken-in-europa-outdoor-haendler-transa-meldet-ki-gestuetzten-angriff-ld.10096507",
+    "https://www.n-tv.de/ticker/Einzelhandel-Netto-Mutterkonzern-wird-zum-Opfer-einer-Cyberattacke-id31675530.html",
+    "https://www.gn-online.de/norddeutschland/hackerangriff-bei-daenischem-mutterkonzern-von-netto-632371.html"
+   ],
+   "erfasst": "2026-12-25T11:56Z"
+  },
+  {
+   "id": "a20261223-finanzdienstleister-payc",
+   "name": "Finanzdienstleister Paycenter",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-23",
+   "art": "Datenleck",
+   "medien": 11,
+   "schlagzeile": "Cyberangriff auf Finanzdienstleister Paycenter",
+   "quellen": [
+    "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cyberattacke-auf-finanzdienstleister-paycenter-_arid,1033304.html",
+    "https://www.flz.de/cyberattacke-auf-finanzdienstleister-paycenter/cnt-id-ps-776caea5-6e84-476a-b8f8-5c96f1662110",
+    "https://de.finance.yahoo.com/nachrichten/roundup-2-cyberattacke-finanzdienstleister-paycenter-180309184.html"
+   ],
+   "erfasst": "2026-12-25T11:57Z"
+  },
+  {
+   "id": "a20261222-kelag",
+   "name": "Kelag",
+   "land": "AT",
+   "ort": "Klagenfurt",
+   "datum": "2026-12-22",
+   "art": "Cyberangriff",
+   "medien": 18,
+   "schlagzeile": "Cyberangriff auf Kelag: Bis zu 240.000 Kundendatensätze betroffen",
+   "quellen": [
+    "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-kelag-zahlreiche-kundendaten-betroffen-art-691002",
+    "https://www.kleinezeitung.at/artikel/41576743/it-experte-in-zib2-diese-folgen-koennte-kelag-cyberattacke-haben",
+    "https://www.mein-klagenfurt.at/aktuelle-pressemeldungen/nachrichten-dezember-2026/cyberangriff-auf-kelag-bis-zu-240000-kundendatensaetze-betroffen"
+   ],
+   "erfasst": "2026-12-25T11:56Z"
+  },
   {
    "id": "a20261221-zahnarzt-rechenzentrum",
    "name": "Zahnarzt-Rechenzentrum",
