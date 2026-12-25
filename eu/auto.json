@@ -1,5 +1,21 @@
 {
  "version": 1,
- "faelle": [],
- "stand": "2026-12-22T15:59Z"
+ "faelle": [
+  {
+   "id": "a20261223-ai-assisted",
+   "name": "AI-assisted",
+   "land": "GR",
+   "datum": "2026-12-23",
+   "art": "Datenleck",
+   "medien": 4,
+   "schlagzeile": "AI-assisted cyberattack exposes personal data at Greece’s DIAS payment system",
+   "quellen": [
+    "https://www.europesays.com/3466175/",
+    "https://ua.news/en/dovkolo-svitu/kiberataka-z-shi-sprichinila-vitik-danikh-u-sistemi-platezhiv-gretsiyi-anadolu-agency",
+    "https://www.ekathimerini.com/news/1325544/dias-interbank-payment-system-targeted-in-ai-assisted-cyberattack/",
+    "https://greensboro.com/news/state-regional/north-carolina/article_1befea5a-f51a-5363-814f-1fe3cb12c0f4.html"
+   ]
+  }
+ ],
+ "stand": "2026-12-25T11:57Z"
 }
