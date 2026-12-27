@@ -2,6 +2,12 @@
 
 Lagebilder und Dashboards zu Cyber-Angriffen.
 
+## Vorschau
+
+![Vorschau: Lageüberblick und Übersichtsposter](docs/vorschau.png)
+
+Bildschirmfotos der Seiten am PC.
+
 ## Inhalt
 
 **Eine Seite:** https://msalexgh.github.io/CyberAttacks/ – oben im Menü zwischen **DACH** und **Europa** umschalten, ohne Seitenwechsel.
