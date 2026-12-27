@@ -31,6 +31,7 @@ import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import beleg  # noqa: E402
 import kandidaten as k  # noqa: E402
 
 ROOT = k.ROOT
@@ -55,6 +56,7 @@ P_VORN = re.compile(
 )
 
 GENERISCH = {
+    "mutterkonzern", "datendiebstahl", "hackerangriff", "tochterfirma", "onlineshop",
     "unternehmen", "firma", "stadt", "gemeinde", "behörde", "schule", "kunden", "ministerium", "bank",
     "hotel", "klinik", "krankenhaus", "uni", "universität", "hochschule", "verein", "konzern", "hersteller",
     "dienstleister", "anbieter", "betreiber", "polizei", "regierung", "land", "bund", "ein", "eine", "der",
@@ -507,7 +509,26 @@ def main():
             "erfasst": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
         }
         neu.append(fall)
-        protokoll.append(f"- {name}: [NEU] ({land}{', ' + ort if ort else ''}, {len(domains)} Quellen, {fall['medien']} Medien)")
+        link = beleg.waehle(name, list(zip(quellen, texte)))
+        fall["bestaetigt"] = bool(link)
+        if link:
+            fall["beleg"] = link
+            fall["quellen"] = list(dict.fromkeys([link] + fall["quellen"]))[:5]
+        protokoll.append(f"- {name}: [NEU] ({land}{', ' + ort if ort else ''}, {len(domains)} Quellen, {fall['medien']} Medien, "
+                         f"{'bestätigt' if link else 'unbestätigt'})")
+
+    # Unbestätigte Fälle der letzten 30 Tage erneut prüfen, auch mit neuen Artikeln
+    aktualisiert = []
+    for f in auto["faelle"]:
+        if f.get("bestaetigt") or dt.date.fromisoformat(f["datum"]) < dt.date.today() - dt.timedelta(days=30) or time.time() > ende + 180:
+            continue
+        neue_urls = [i["link"] for k_, g in gruppen.items() if gleicher_name(g["name"], f["name"])
+                     for i in g["items"] if i.get("direkt")][:4]
+        if beleg.nachpruefen(f, neue_urls, artikel_text):
+            aktualisiert.append(f["name"])
+            protokoll.append(f"- {f['name']}: [BESTÄTIGT] {f['beleg']}")
+        else:
+            f.setdefault("bestaetigt", False)
 
     # Fälle, die inzwischen im Dashboard stehen, aus auto.json nehmen (manuell geprüft hat Vorrang)
     behalten = []
@@ -536,7 +557,7 @@ def main():
     pathlib.Path(args.report).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
-    if not args.dry_run and (neu or entfernt):
+    if not args.dry_run and (neu or entfernt or aktualisiert):
         AUTO.write_text(json.dumps(auto, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 

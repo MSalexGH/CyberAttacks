@@ -33,9 +33,9 @@ Stand der DACH-Auswertung: 21.12.2026 (5. Prüfrunde). Alle Angaben stützen sic
 - **Monat** (Archiv) und **Branche** lassen sich in der Filterleiste wählen; die Monatsliste wächst mit neuen Fällen.
 - Die Sortierung **„Name A–Z“** ordnet nach Namen.
 
-## Automatische Aktualisierung (alle 3 Tage)
+## Automatische Aktualisierung (täglich)
 
-Eine GitHub Action (`.github/workflows/auto-update.yml`) läuft alle 3 Tage um 05:00 UTC (manuell auch über *Actions → Auto-Update → Run workflow*). Sie sammelt Schlagzeilen der letzten 5 Tage aus öffentlichen Feeds (Google News und Bing News für AT/DE/CH, heise security), prüft sie automatisch und veröffentlicht bestandene Fälle direkt.
+Eine GitHub Action (`.github/workflows/auto-update.yml`) läuft täglich um 05:00 UTC (GitHub startet geplante Läufe oft verspätet; manuell auch über *Actions → Auto-Update → Run workflow*). Sie sammelt Schlagzeilen der letzten 5 Tage aus öffentlichen Feeds (Google News und Bing News für AT/DE/CH, heise security), prüft sie automatisch und veröffentlicht bestandene Fälle direkt.
 
 Ein Fall wird nur übernommen, wenn alle Prüfungen bestehen (`tools/auto_update.py`):
 
@@ -45,6 +45,12 @@ Ein Fall wird nur übernommen, wenn alle Prüfungen bestehen (`tools/auto_update
 4. Der Fall steht weder im Dashboard noch bereits in `dach/auto.json`.
 
 Danach läuft die Prüfschranke `tools/check.py` (Datenformat, Quellen, Dubletten, Unversehrtheit von `index.html`). Schlägt sie fehl, wird nichts veröffentlicht und der Lauf meldet einen Fehler.
+
+### Bestätigung, Beleg und Hinweis
+
+- Ein automatischer Fall gilt als **„Bestätigt laut Quelle“**, wenn Artikel von mindestens zwei Domains beim Namen des Betroffenen eine Bestätigung oder Mitteilung nennen (`tools/beleg.py`). Das ist eine automatische Texterkennung, keine redaktionelle Prüfung. Sonst steht er als „Unbestätigt“ in der Liste und wird bis zu 30 Tage lang erneut geprüft.
+- Jeder automatische Fall zeigt einen Link auf seine Quelle (bei bestätigten Fällen: den Beleg).
+- Die Seite weist oben auf neu bestätigte Fälle hin, mit Quellen-Link, bis man **„Ausblenden“** wählt. Der Stand wird nur im Browser gemerkt; beim ersten Besuch erscheinen die Fälle der letzten 3 Tage.
 
 - **Ergebnis:** `dach/auto.json` (automatisch erfasst) und `dach/data.json` (Gesamtstand für die App). Die automatischen Fälle stehen in der Fall-Liste im Abschnitt **„Automatisch erfasst“** mit eigenem Status, sind durchsuch- und filterbar und klar als nicht redaktionell geprüft gekennzeichnet. Sie zählen nicht in Kennzahlen, Karte und Länderwertung.
 - **Manuell geprüfte Fälle** (Quellen im Volltext) und Poster ändern sich nur nach Prüfung und Freigabe; wird ein automatischer Fall dort aufgenommen, entfällt er aus `auto.json`. Einträge bleiben für das Monatsarchiv rund zwei Jahre erhalten.
@@ -58,4 +64,4 @@ Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, H
 
 - `eu/data.json` enthält die Fälle außerhalb von Deutschland und Österreich (EU-27). Deutschland und Österreich liest die Seite aus `dach/data.json`, die Schweiz ist nicht EU und fehlt dort.
 - `python tools/eu_seite_bauen.py` setzt die Ansicht aus `tools/eu_vorlage.html`, `tools/eu_karte.json` und `eu/data.json` in `index.html` ein (nach Änderungen an Daten oder Vorlage ausführen). Die Kartengeometrie (Natural Earth) erzeugt `python tools/eu_karte_bauen.py` (braucht `shapely`).
-- Die Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im 3-Tage-Lauf neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite führt sie in der Liste mit dem Status „Automatisch geprüft“.
+- Die Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im täglichen Lauf neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite führt sie in der Liste mit dem Status „Automatisch geprüft“.

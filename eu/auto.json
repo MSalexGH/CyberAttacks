@@ -2,6 +2,41 @@
  "version": 1,
  "faelle": [
   {
+   "id": "a20261225-nexi",
+   "name": "Nexi",
+   "land": "IT",
+   "datum": "2026-12-25",
+   "art": "Datenleck",
+   "medien": 13,
+   "schlagzeile": "Nexi Cyberattack: Hackers Steal Payment Card Data, Limited CVV Exposure Reported",
+   "quellen": [
+    "https://www.analyticsinsight.net/news/nexi-cyberattack-hackers-steal-payment-card-data-limited-cvv-exposure-reported",
+    "https://www.thenews.com.pk/latest/1429141-nexi-cyberattack-exposes-payment-data-including-card-details",
+    "https://sharjah24.ae/en/Articles/2026/12/26/a9",
+    "https://en.cryptonomist.ch/2026/12/26/nexi-data-breach/",
+    "https://www.socialnews.xyz/2026/12/26/italian-payments-group-nexi-says-card-data-from-42000-transactions-stolen-in-cyberattack/"
+   ],
+   "bestaetigt": true,
+   "beleg": "https://www.analyticsinsight.net/news/nexi-cyberattack-hackers-steal-payment-card-data-limited-cvv-exposure-reported"
+  },
+  {
+   "id": "a20261224-ministere-interieur",
+   "name": "Ministère de l'Intérieur",
+   "land": "FR",
+   "datum": "2026-12-24",
+   "art": "Sonstiges",
+   "medien": 4,
+   "schlagzeile": "France suspects foreign government behind cyberattack on Interior Ministry",
+   "quellen": [
+    "https://bnonews.com/index.php/2026/12/france-suspects-foreign-government-behind-cyberattack-on-interior-ministry/",
+    "https://www.anews.com.tr/world/2026/12/24/frances-interior-ministry-hit-by-suspected-cyberattack-targeting-staff-phones",
+    "https://thepeninsulaqatar.com/article/25/12/2026/french-interior-ministry-information-system-hit-by-cyberattack",
+    "https://ua.news/en/dovkolo-svitu/mvs-frantsiyi-zupinilo-sistemu-telefoniv-cherez-pidozru-v-kiberatatsi-anadolu-agency"
+   ],
+   "bestaetigt": true,
+   "beleg": "https://bnonews.com/index.php/2026/12/france-suspects-foreign-government-behind-cyberattack-on-interior-ministry/"
+  },
+  {
    "id": "a20261223-dias",
    "name": "DIAS",
    "land": "GR",
@@ -10,11 +45,29 @@
    "medien": 4,
    "schlagzeile": "AI-assisted cyberattack exposes personal data at Greece’s DIAS payment system",
    "quellen": [
-    "https://www.ekathimerini.com/news/1325544/dias-interbank-payment-system-targeted-in-ai-assisted-cyberattack/",
     "https://ua.news/en/dovkolo-svitu/kiberataka-z-shi-sprichinila-vitik-danikh-u-sistemi-platezhiv-gretsiyi-anadolu-agency",
+    "https://www.ekathimerini.com/news/1325544/dias-interbank-payment-system-targeted-in-ai-assisted-cyberattack/",
     "https://www.europesays.com/3466175/"
-   ]
+   ],
+   "bestaetigt": true,
+   "beleg": "https://ua.news/en/dovkolo-svitu/kiberataka-z-shi-sprichinila-vitik-danikh-u-sistemi-platezhiv-gretsiyi-anadolu-agency"
+  },
+  {
+   "id": "a20261223-sklavenitis",
+   "name": "Sklavenitis",
+   "land": "GR",
+   "datum": "2026-12-23",
+   "art": "Datenleck",
+   "medien": 3,
+   "schlagzeile": "Sklavenitis Confirms Data Breach Affecting 700 Employees",
+   "quellen": [
+    "https://greekcitytimes.com/2026/12/24/sklavenitis-confirms-breach-of-700-employees-tax-and-social-security-numbers/",
+    "https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/",
+    "https://www.ekathimerini.com/society/1325599/sklavenitis-supermarket-chain-hit-by-second-cyberattack-in-less-than-a-week/"
+   ],
+   "bestaetigt": true,
+   "beleg": "https://greekcitytimes.com/2026/12/24/sklavenitis-confirms-breach-of-700-employees-tax-and-social-security-numbers/"
   }
  ],
- "stand": "2026-12-25T11:57Z"
+ "stand": "2026-12-27T10:41Z"
 }

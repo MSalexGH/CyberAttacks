@@ -17,6 +17,7 @@ import urllib.parse
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import auto_update as au  # noqa: E402
+import beleg  # noqa: E402
 import kandidaten as k  # noqa: E402
 
 ROOT = k.ROOT
@@ -84,7 +85,9 @@ ALLGEMEIN = set(
     "egypt morocco africa asia america arab gulf qatar saudi iraq syria pakistan bangladesh vietnam thailand "
     "indonesia malaysia philippines singapore taiwan nigeria kenya argentina chile colombia peru serbia albania "
     "moldova belarus iceland researchers researcher experts expert analysts victims gang group groups court "
-    "prosecutors minister president parliament students patients clients members staff companies firms".split()
+    "prosecutors minister president parliament students patients clients members staff companies firms "
+    "suspected interior foreign finance justice education defence defense alleged confirmed leaked second third "
+    "local regional central federal supermarket chain platform website anonymous russia-linked".split()
 ) | {w.lower() for v in LAENDER.values() for w in v.split()} | {w.lower() for w in FREMD}
 
 
@@ -253,6 +256,12 @@ def main():
         if len(domains) < 3:
             protokoll.append(f"- {name}: nur {len(domains)} prüfbare Quelle(n)")
             continue
+        # Ein einzelnes Wort, das in den Artikeln auch klein geschrieben vorkommt, ist kein Eigenname
+        if len(name.split()) == 1:
+            klein = re.compile(r"(?<![A-Za-z])" + re.escape(name.lower()) + r"(?![A-Za-z])")
+            if sum(len(klein.findall(t)) for t in texte) >= 3 and name != name.lower():
+                protokoll.append(f"- {name}: gewöhnliches Wort, kein Name")
+                continue
         if any(q.rstrip("/") in links for q in quellen):
             protokoll.append(f"- {name}: Quelle gehört zu einem erfassten Fall")
             continue
@@ -261,6 +270,7 @@ def main():
             protokoll.append(f"- {name}: kein eindeutiger EU-Staat")
             continue
         wann = min((i["when"] for i in g["items"] if i["when"]), default=dt.datetime.now(dt.timezone.utc))
+        link = beleg.waehle(name, list(zip(quellen, texte)))
         neu.append({
             "id": "a" + wann.strftime("%Y%m%d") + "-" + re.sub(r"[^a-z0-9]+", "-", au.schluessel(name))[:24].strip("-"),
             "name": name,
@@ -269,15 +279,30 @@ def main():
             "art": art_aus_texten(texte),
             "medien": len({au.domain(i["link"]) for i in g["items"]}),
             "schlagzeile": g["items"][0]["title"][:160],
-            "quellen": quellen[:5],
+            "quellen": list(dict.fromkeys(([link] if link else []) + quellen))[:5],
+            "bestaetigt": bool(link),
+            **({"beleg": link} if link else {}),
         })
         bekannte.append(name)
-        protokoll.append(f"- {name}: [NEU] ({land}, {len(domains)} Quellen)")
+        protokoll.append(f"- {name}: [NEU] ({land}, {len(domains)} Quellen, {'bestätigt' if link else 'unbestätigt'})")
+
+    # Unbestätigte Fälle der letzten 30 Tage erneut prüfen, auch mit neuen Artikeln
+    aktualisiert = []
+    for f in auto["faelle"]:
+        if f.get("bestaetigt") or f["datum"] < (dt.date.today() - dt.timedelta(days=30)).isoformat() or time.time() > ende + 120:
+            continue
+        nrx = namensmuster(f["name"])
+        neue_urls = [i["link"] for i in items if nrx.search(i["title"])][:4]
+        if beleg.nachpruefen(f, neue_urls, au.artikel_text):
+            aktualisiert.append(f["name"])
+            protokoll.append(f"- {f['name']}: [BESTÄTIGT] {f['beleg']}")
+        else:
+            f.setdefault("bestaetigt", False)
 
     grenze = (dt.date.today() - dt.timedelta(days=800)).isoformat()
     behalten = [f for f in auto["faelle"]
                 if f["datum"] >= grenze and not schon_bekannt(f["name"], [g["name"] for g in geprueft])]
-    geaendert = bool(neu) or len(behalten) != len(auto["faelle"]) or not AUTO.exists()
+    geaendert = bool(neu or aktualisiert) or len(behalten) != len(auto["faelle"]) or not AUTO.exists()
     auto["faelle"] = sorted(behalten + neu, key=lambda f: f["datum"], reverse=True)
 
     kopf = (f"EU-Lauf {dt.date.today():%d.%m.%Y}: {ok}/{total} Quellen erreichbar, {len(items)} Schlagzeilen, "
