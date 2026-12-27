@@ -14,7 +14,7 @@ Bildschirmfotos der Seiten am PC.
 
 | Ansicht | Inhalt |
 |---|---|
-| DACH | 62 geprüfte Fälle, Karte, Länderwertung, Zeitleiste, Filter, Detailansicht, CSV-Export, Grafik-Download (DE/EN, Hell/Dunkel, Zoom) |
+| DACH | 63 geprüfte Fälle, Karte, Länderwertung, Zeitleiste, Filter, Detailansicht, CSV-Export, Grafik-Download (DE/EN, Hell/Dunkel, Zoom) |
 | Europa (EU-27) | Europakarte, Fälle außerhalb von Deutschland und Österreich, Zeitleiste, Filter nach Status, Land, Zeitraum und Art, Detailansicht, CSV-Export, Länderwertung |
 
 Direktlinks: `…/?v=eu` öffnet die Europa-Ansicht. Die früheren Adressen `…/dach/` und `…/eu/` leiten weiter (installierte App, geteilte Links).
