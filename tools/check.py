@@ -66,6 +66,8 @@ def main():
             fail(pre + "Land ungültig")
         if au.im_ausland(n):
             fail(pre + "Firma mit Sitz außerhalb von DACH")
+        if au.ohne_beiwort(n.split()) != n.split():
+            fail(pre + "Name beginnt mit einer Berufsbezeichnung")
         try:
             d = dt.date.fromisoformat(f.get("datum", ""))
             if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=810):
