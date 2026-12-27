@@ -117,7 +117,7 @@ def name_plausibel(name):
     teile = [t.lower() for t in name.split()]
     if not teile or all(t in ALLGEMEIN for t in teile):
         return False
-    return not any(re.search(r"-(?:powered|based|linked|backed|related|driven|sponsored|style)$", t) for t in teile)
+    return not any(re.search(r"^(?:ai|a\.i\.)(?:-|$)|-(?:[a-z]+ed|driven|based|style|like|made)$", t) for t in teile)
 
 
 def namensmuster(name):
