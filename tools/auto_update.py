@@ -124,6 +124,16 @@ AUSLAND = [
 AUSLAND_RE = [wort_re(w) for w in AUSLAND]
 
 
+# Berufsbezeichnungen vor dem eigentlichen Namen ("Finanzdienstleister Paycenter")
+BEIWORT = re.compile(r"(dienstleister|versorger|versicherer|discounter|konzern|hersteller|anbieter|betreiber|händler|riese)$", re.I)
+
+
+def ohne_beiwort(words):
+    while len(words) > 1 and BEIWORT.search(words[0]):
+        words = words[1:]
+    return words
+
+
 def namen_aus_titel(title):
     t = titel_ohne_medium(title)
     if not ATTACK.search(t) and not re.search(TITLE_ATTACK, t, re.I):
@@ -135,6 +145,7 @@ def namen_aus_titel(title):
             words = n.split()
             while words and words[-1].lower() in GENERISCH:
                 words.pop()
+            words = ohne_beiwort(words)
             if not words:
                 continue
             n = " ".join(words)
