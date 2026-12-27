@@ -110,7 +110,7 @@ st:{conf:'Bestätigt',part:'Teilbestätigt',claim:'Nur behauptet',auto:'Automati
 tagS:'Branche',ctyL:'Land',bar:'bestätigt · teilbestätigt · behauptet',
 m1:'<b>Bestätigt</b> = vom betroffenen Unternehmen, einer Behörde oder einer Fachquelle mit Unternehmensstatement belegt. <b>Teilbestätigt</b> = Vorfall belegt, aber Täter, Umfang oder Originalquelle offen. <b>Nur behauptet</b> = Täterbehauptung oder reiner Medienbericht, nicht unabhängig bestätigt.',
 m2:'Geltungsbereich: die 27 EU-Mitgliedstaaten. Deutschland und Österreich stammen aus der geprüften DACH-Ansicht und werden dort laufend aktualisiert; die Schweiz ist nicht EU-Mitglied und deshalb nicht enthalten.',
-m3:'Die Fälle außerhalb von DACH wurden aus öffentlichen Quellen recherchiert; jeder Fall nennt seine Quellen. Der Stand steht oben rechts. Alle drei Tage kommen automatisch erfasste Meldungen dazu, gesondert ausgewiesen.',
+m3:'Die Fälle außerhalb von DACH wurden aus öffentlichen Quellen recherchiert; jeder Fall nennt seine Quellen. Der Stand steht oben rechts. Täglich kommen automatisch erfasste Meldungen dazu, gesondert ausgewiesen.',
 tlH:'Zeitleiste Dezember',tlS:'Fälle außerhalb von DACH · Punkt anklicken',fA:'Art',oNew:'Nur neu',share:'Ansicht teilen',csv:'CSV-Export',cmpB:'Kompakt',
 neu:'Neu',upd:'Aktualisiert',copied:'Link kopiert',exported:'CSV erstellt',close:'Schließen',prev:'Zurück',next:'Weiter',onMap:'Auf Karte',copy:'Link kopieren',status:'Status',
 autoH:'Automatisch erfasst',autoS:'Stand: ',autoN:'Automatisch aus Nachrichtenquellen erfasst: mindestens drei Domains nennen denselben Namen. Keine manuelle Prüfung; diese Meldungen zählen nicht in Kennzahlen, Karte und Länderwertung.',medien:'Medien',
@@ -140,7 +140,7 @@ st:{conf:'Confirmed',part:'Partially confirmed',claim:'Claimed only',auto:'Autom
 tagS:'Sector',ctyL:'Country',bar:'confirmed · partial · claimed',
 m1:'<b>Confirmed</b> = backed by the affected company, an authority or a trade source quoting the company. <b>Partially confirmed</b> = incident documented, but attacker, scope or original source open. <b>Claimed only</b> = attacker claim or plain media report, not independently confirmed.',
 m2:'Scope: the 27 EU member states. Germany and Austria come from the verified DACH view, which is updated continuously; Switzerland is not an EU member and is therefore not included.',
-m3:'Cases outside DACH were researched from public sources; each case lists its sources. The as-of date is shown top right. Every three days automatically captured reports are added and marked separately.',
+m3:'Cases outside DACH were researched from public sources; each case lists its sources. The as-of date is shown top right. Automatically captured reports are added daily and marked separately.',
 tlH:'December timeline',tlS:'Cases outside DACH · click a dot',fA:'Type',oNew:'New only',share:'Share view',csv:'CSV export',cmpB:'Compact',
 neu:'New',upd:'Updated',copied:'Link copied',exported:'CSV created',close:'Close',prev:'Previous',next:'Next',onMap:'On map',copy:'Copy link',status:'Status',
 autoH:'Automatically captured',autoS:'As of: ',autoN:'Captured automatically from news sources: at least three domains name the same organisation. Not manually verified; these reports do not count towards key figures, map or ranking.',medien:'outlets',
@@ -181,8 +181,9 @@ var DACHAUTO=[],faelle=[],dachF=[],pos={},ref='0000-00-00';
 
 function gotoDach(c){window.cybShow('dach');var A=window.cybApi;A.set('land',{AT:c==='AT'?1:0,DE:c==='DE'?1:0,CH:0});A.toTop();}
 function normStatus(s){return s==='conf'||s==='part'||s==='auto'?s:'claim';}
-function autoFaelle(){return ((AUTOD&&AUTOD.faelle)||[]).map(function(f,i){var t=String(f.schlagzeile||'');return {id:901+i,name:f.name,land:f.land,datum:f.datum,art:f.art,branche:'',schlagzeile:t,status:'auto',quellen:(f.quellen||[]).filter(function(u){return /^https?:/.test(u);}),
-  text:'Laut '+f.medien+' Medien, automatisch geprüft, nicht redaktionell. „'+t+'“',text_en:'Reported by '+f.medien+' outlets, checked automatically, not editorially. “'+t+'”'};});}
+function autoFaelle(){return ((AUTOD&&AUTOD.faelle)||[]).map(function(f,i){var t=String(f.schlagzeile||''),best=!!(f.bestaetigt&&f.beleg);return {id:901+i,name:f.name,land:f.land,datum:f.datum,art:f.art,branche:'',schlagzeile:t,status:'auto',bestaetigt:best,beleg:best?f.beleg:(f.quellen||[])[0],quellen:(f.quellen||[]).filter(function(u){return /^https?:/.test(u);}),
+  text:'Laut '+f.medien+' Medien. '+(best?'Bestätigung oder Mitteilung in mindestens 2 Quellen automatisch erkannt, nicht redaktionell geprüft.':'Automatisch geprüft, noch keine Bestätigung erkannt.')+' „'+t+'“',
+  text_en:'Reported by '+f.medien+' outlets. '+(best?'Confirmation or statement detected automatically in at least 2 sources, not editorially verified.':'Checked automatically, no confirmation detected yet.')+' “'+t+'”'};});}
 function prepare(){
   faelle=(EUD.faelle||[]).concat(autoFaelle()).filter(function(f){return f&&f.land&&!DACH[f.land]&&CT[f.land];}).map(function(f){var g=Object.assign({},f);g.status=normStatus(f.status);return g;});
   var doppelt={};faelle.forEach(function(f){if(f.dach)doppelt[f.dach]=1;});
@@ -253,10 +254,12 @@ function buildCards(){
     if(f.art){var ta=el('span','tg '+(f.art==='Ransomware'?'red':f.art==='Datenleck'?'amber':f.art==='DDoS'?'cyan':'grey'),T('art')[f.art]||f.art);ta.dataset.art=artOf(f);ta.setAttribute('role','button');ta.tabIndex=0;
       ta.addEventListener('click',function(){onlyArt(artOf(f));});ta.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();onlyArt(artOf(f));}});tg.appendChild(ta);}
     if(f.status!=='conf'){tg.appendChild(el('span','tg '+(f.status==='claim'?'grey':'amber'),T('st')[f.status]));}
+    if(f.status==='auto')tg.appendChild(el('span','tg '+(f.bestaetigt?'green':'amber'),f.bestaetigt?(L==='en'?'Confirmed per source':'Bestätigt laut Quelle'):(L==='en'?'Unconfirmed':'Unbestätigt')));
     ct.appendChild(tg);w.appendChild(ct);
     var br=L==='en'?(f.branche_en||f.branche):f.branche;
     w.appendChild(el('div','meta',[fd(f.datum),f.ort,br].filter(Boolean).join(' · ')));
     w.appendChild(el('p','',L==='en'?(f.text_en||f.text):f.text));
+    if(/^https:\/\//.test(f.beleg||'')){var bz=el('div','beleg'),ba=el('a','',(f.bestaetigt?(L==='en'?'Proof':'Beleg'):(L==='en'?'Source':'Quelle'))+': '+new URL(f.beleg).hostname.replace(/^www\./,'')+' ↗');ba.href=f.beleg;ba.target='_blank';ba.rel='noopener noreferrer';bz.appendChild(ba);w.appendChild(bz);}
     var qd=f.quellen||[];
     if(qd.length){var d=el('details'),sm=el('summary','',T('quellen')+' ('+qd.length+')'),ul=el('ul','src');
       qd.forEach(function(u){var li=el('li'),an=el('a','',u);an.href=u;an.target='_blank';an.rel='noopener noreferrer';li.appendChild(an);ul.appendChild(li);});
