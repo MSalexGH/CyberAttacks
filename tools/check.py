@@ -68,6 +68,8 @@ def main():
             fail(pre + "Firma mit Sitz außerhalb von DACH")
         if au.ohne_beiwort(n.split()) != n.split():
             fail(pre + "Name beginnt mit einer Berufsbezeichnung")
+        if f.get("bestaetigt") and f.get("beleg") not in f.get("quellen", []):
+            fail(pre + "bestätigt ohne Beleg-Link in den Quellen")
         try:
             d = dt.date.fromisoformat(f.get("datum", ""))
             if d > dt.date.today() + dt.timedelta(days=1) or d < dt.date.today() - dt.timedelta(days=810):
@@ -118,6 +120,8 @@ def main():
             fail(pre + "weniger als 3 Quellen verschiedener Domains")
         if au.schluessel(n) in eu_namen:
             fail(pre + "doppelter Name")
+        if f.get("bestaetigt") and f.get("beleg") not in f.get("quellen", []):
+            fail(pre + "bestätigt ohne Beleg-Link in den Quellen")
         eu_namen.add(au.schluessel(n))
 
     data = ex.bauen()
