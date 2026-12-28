@@ -1,7 +1,27 @@
 {
  "version": 1,
- "stand": "2026-12-27T10:40Z",
+ "stand": "2026-12-28T13:59Z",
  "faelle": [
+  {
+   "id": "a20261224-adesso",
+   "name": "Adesso",
+   "land": "DE",
+   "ort": "Dortmund",
+   "datum": "2026-12-24",
+   "art": "Ransomware-Angriff",
+   "medien": 8,
+   "schlagzeile": "Cyberangriff auf Adesso: Kundendaten betroffen",
+   "quellen": [
+    "https://www.netz-trends.de/adesso-cyberangriff-jira-confluence-dezember-2026/",
+    "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+    "https://borncity.com/blog/2026/12/27/it-dienstleister-adesso-opfer-eines-cyberangriffs-dezember-2026/",
+    "https://pasqualepillitteri.it/de/news/48604/hackerangriff-adesso-jira-confluence-offline",
+    "https://xpert.digital/cyberangriff-auf-adesso/"
+   ],
+   "erfasst": "2026-12-28T13:58Z",
+   "bestaetigt": true,
+   "beleg": "https://www.netz-trends.de/adesso-cyberangriff-jira-confluence-dezember-2026/"
+  },
   {
    "id": "a20261223-netto",
    "name": "Netto",
