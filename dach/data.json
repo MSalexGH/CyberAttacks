@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
  "geprueftStand": "MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE",
- "autoStand": "2026-12-27T10:40Z",
+ "autoStand": "2026-12-29T13:22Z",
  "geprueft": [
   {
    "id": 77,
@@ -1312,6 +1312,45 @@
   }
  ],
  "automatisch": [
+  {
+   "id": "a20261227-springer-nature",
+   "name": "Springer Nature",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-27",
+   "art": "Ransomware-Angriff",
+   "medien": 9,
+   "schlagzeile": "IT-Sicherheitsvorfall: Cyberangriff bei Springer Nature",
+   "quellen": [
+    "https://www.cash.ch/news/springer-nature-fahrt-systeme-nach-moglichem-cyberangriff-herunter-995103",
+    "https://www.pharmazeutische-zeitung.de/cyberangriff-bei-springer-nature-172993/",
+    "https://www.cryptopolitan.com/de/springer-nature-cyber-incident-takes-open-access-journals-offline/",
+    "https://www.t-online.de/finanzen/boerse/ticker/springer-nature-faehrt-systeme-nach-moeglichem-cyberangriff-herunter/0DBB380067FD37C3/"
+   ],
+   "erfasst": "2026-12-29T13:21Z",
+   "bestaetigt": true,
+   "beleg": "https://www.cash.ch/news/springer-nature-fahrt-systeme-nach-moglichem-cyberangriff-herunter-995103"
+  },
+  {
+   "id": "a20261226-afd",
+   "name": "AfD",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-26",
+   "art": "Datenleck",
+   "medien": 6,
+   "schlagzeile": "CleverReach: Was über den Cyberangriff auf AfD und Union bekannt ist",
+   "quellen": [
+    "https://www.spiegel.de/politik/deutschland/cleverreach-was-ueber-den-cyberangriff-auf-afd-und-union-bekannt-ist-a-6b13f05b-d2f3-4b0d-bca9-387f149952d0",
+    "https://www.fr.de/politik/datenleck-trifft-afd-union-und-gruene-hacker-greifen-vertrauliche-mail-verteiler-ab-94657876.html",
+    "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/datenleck-bei-firma-aus-niedersachsen-afd-mailverteiler-betroffen,cleverreach-102.html",
+    "https://www.welt.de/politik/deutschland/article6b2fd49563317b0431e5b05f/sicherheitsvorfall-afd-mailverteiler-moeglicherweise-von-datenleck-betroffen-fraktion-warnt-ihre-kontakte.html",
+    "https://www.upday.com/de/news/datenleck-bei-afd-fraktion-unbekannte-konnten-mailverteiler-einsehen/qynf5t4"
+   ],
+   "erfasst": "2026-12-29T13:22Z",
+   "bestaetigt": true,
+   "beleg": "https://www.spiegel.de/politik/deutschland/cleverreach-was-ueber-den-cyberangriff-auf-afd-und-union-bekannt-ist-a-6b13f05b-d2f3-4b0d-bca9-387f149952d0"
+  },
   {
    "id": "a20261223-netto",
    "name": "Netto",
