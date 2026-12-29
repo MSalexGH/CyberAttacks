@@ -2,6 +2,21 @@
  "version": 1,
  "faelle": [
   {
+   "id": "a20261228-cyprus-restores",
+   "name": "Cyprus Restores",
+   "land": "CY",
+   "datum": "2026-12-28",
+   "art": "Datenleck",
+   "medien": 3,
+   "schlagzeile": "Bank of Cyprus Restores Services After Cyberattack: What Customers Should Know",
+   "quellen": [
+    "https://en.politis.com.cy/news/1090013/bank-of-cyprus-restores-services-after-cyberattack-what-customers-should-know",
+    "https://greekcitytimes.com/2026/12/29/bank-of-cyprus-restores-services-cyberattack/",
+    "https://cyprus-mail.com/2026/12/28/bank-of-cyprus-restores-services-after-suspected-cyberattack"
+   ],
+   "bestaetigt": false
+  },
+  {
    "id": "a20261225-nexi",
    "name": "Nexi",
    "land": "IT",
@@ -69,5 +84,5 @@
    "beleg": "https://greekcitytimes.com/2026/12/24/sklavenitis-confirms-breach-of-700-employees-tax-and-social-security-numbers/"
   }
  ],
- "stand": "2026-12-27T10:41Z"
+ "stand": "2026-12-29T13:22Z"
 }
