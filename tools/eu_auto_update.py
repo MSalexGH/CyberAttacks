@@ -120,6 +120,9 @@ def name_plausibel(name):
     teile = [t.lower() for t in name.split()]
     if not teile or all(t in ALLGEMEIN for t in teile):
         return False
+    # Verben aus Überschriften ("Bank of Cyprus Restores ...") gehören zu keinem Namen
+    if {"restores", "restored", "resumes", "recovers"} & set(teile):
+        return False
     return not any(re.search(r"^(?:ai|a\.i\.)(?:-|$)|-(?:[a-z]+ed|driven|based|style|like|made)$", t) for t in teile)
 
 
