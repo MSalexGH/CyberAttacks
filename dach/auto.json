@@ -23,98 +23,6 @@
    "beleg": "https://www.hna.de/wirtschaft/hackerangriff-bei-netto-mutterkonzern-datenleck-bei-175-000-mitarbeitern-zr-94653476.html"
   },
   {
-   "id": "a20261223-paycenter",
-   "name": "Paycenter",
-   "land": "DE",
-   "ort": null,
-   "datum": "2026-12-23",
-   "art": "Datenleck",
-   "medien": 11,
-   "schlagzeile": "Cyberangriff auf Finanzdienstleister Paycenter",
-   "quellen": [
-    "https://www.flz.de/cyberattacke-auf-finanzdienstleister-paycenter/cnt-id-ps-776caea5-6e84-476a-b8f8-5c96f1662110",
-    "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cyberattacke-auf-finanzdienstleister-paycenter-_arid,1033304.html",
-    "https://de.finance.yahoo.com/nachrichten/roundup-2-cyberattacke-finanzdienstleister-paycenter-180309184.html"
-   ],
-   "erfasst": "2026-12-25T11:57Z",
-   "bestaetigt": true,
-   "beleg": "https://www.flz.de/cyberattacke-auf-finanzdienstleister-paycenter/cnt-id-ps-776caea5-6e84-476a-b8f8-5c96f1662110"
-  },
-  {
-   "id": "a20261223-interdiscount",
-   "name": "Interdiscount",
-   "land": "CH",
-   "ort": "Bern",
-   "datum": "2026-12-23",
-   "art": "Cyberangriff",
-   "medien": 8,
-   "schlagzeile": "Interdiscount ist Opfer einer Cyberattacke",
-   "quellen": [
-    "https://www.nau.ch/news/schweiz/cyberattacke-trifft-interdiscount-kundendaten-geklaut-67219132",
-    "https://www.swissinfo.ch/ger/interdiscount-ist-opfer-einer-cyberattacke/92591928",
-    "https://www.cash.ch/news/interdiscount-offenbar-ebenfalls-opfer-von-hackerangriff-994780"
-   ],
-   "erfasst": "2026-12-27T10:34Z",
-   "bestaetigt": true,
-   "beleg": "https://www.nau.ch/news/schweiz/cyberattacke-trifft-interdiscount-kundendaten-geklaut-67219132"
-  },
-  {
-   "id": "a20261222-kelag",
-   "name": "Kelag",
-   "land": "AT",
-   "ort": "Klagenfurt",
-   "datum": "2026-12-22",
-   "art": "Cyberangriff",
-   "medien": 18,
-   "schlagzeile": "Cyberangriff auf Kelag: Bis zu 240.000 Kundendatensätze betroffen",
-   "quellen": [
-    "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-kelag-zahlreiche-kundendaten-betroffen-art-691002",
-    "https://www.kleinezeitung.at/artikel/41576743/it-experte-in-zib2-diese-folgen-koennte-kelag-cyberattacke-haben",
-    "https://www.mein-klagenfurt.at/aktuelle-pressemeldungen/nachrichten-dezember-2026/cyberangriff-auf-kelag-bis-zu-240000-kundendatensaetze-betroffen"
-   ],
-   "erfasst": "2026-12-25T11:56Z",
-   "bestaetigt": true,
-   "beleg": "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-kelag-zahlreiche-kundendaten-betroffen-art-691002"
-  },
-  {
-   "id": "a20261221-zahnarzt-rechenzentrum",
-   "name": "Zahnarzt-Rechenzentrum",
-   "land": "DE",
-   "ort": null,
-   "datum": "2026-12-21",
-   "art": "Cyberangriff",
-   "medien": 7,
-   "schlagzeile": "Cyberkriminalität: Zahnarzt-Rechenzentrum meldet Cyberangriff",
-   "quellen": [
-    "https://www.welt.de/regionales/bayern/article6b2938c69418357c2b2fb749/zahnarzt-rechenzentrum-meldet-cyberangriff.html",
-    "https://www.sueddeutsche.de/bayern/bayern-zahnarzt-rechenzentrum-cyberangriff-li.3599798",
-    "https://www.mainpost.de/bayern/cyberkriminalitaet-zahnarzt-rechenzentrum-meldet-cyberangriff-115932762"
-   ],
-   "erfasst": "2026-12-21T20:53Z",
-   "bestaetigt": true,
-   "beleg": "https://www.welt.de/regionales/bayern/article6b2938c69418357c2b2fb749/zahnarzt-rechenzentrum-meldet-cyberangriff.html"
-  },
-  {
-   "id": "a20261221-daad",
-   "name": "DAAD",
-   "land": "DE",
-   "ort": "Bonn",
-   "datum": "2026-12-21",
-   "art": "Cyberangriff",
-   "medien": 8,
-   "schlagzeile": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
-   "quellen": [
-    "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html",
-    "https://www.tag24.de/nordrhein-westfalen/cyberangriff-auf-den-daad-wovor-die-einrichtung-jetzt-warnt-3559296",
-    "https://www1.wdr.de/nrw/rheinland/bonn/daad-angriff-it-sicherheit-100.html",
-    "https://www.forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
-    "https://www.radiobonn.de/artikel/cyberangriff-auf-den-bonner-daad-2838930"
-   ],
-   "erfasst": "2026-12-22T12:25Z",
-   "bestaetigt": true,
-   "beleg": "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html"
-  },
-  {
    "id": "a20261220-lmu",
    "name": "LMU",
    "land": "DE",
@@ -130,26 +38,6 @@
    ],
    "erfasst": "2026-12-21T20:32Z",
    "bestaetigt": false
-  },
-  {
-   "id": "a20261220-vaudoise",
-   "name": "Vaudoise",
-   "land": "CH",
-   "ort": "Lausanne",
-   "datum": "2026-12-20",
-   "art": "Datenleck",
-   "medien": 15,
-   "schlagzeile": "Cyberangriff auf Vaudoise – Versicherer warnt vor Identitätsmissbrauch",
-   "quellen": [
-    "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70450336-vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen-022.htm",
-    "https://www.fuw.ch/boerse/newsticker/202612221815/eqs-vahn-vaudoise-versicherungen-von-datendiebstahl-betroffen",
-    "https://anlegerplus.de/vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen/",
-    "https://www.cash.ch/news/top-news/vaudoise-versicherungen-von-datendiebstahl-betroffen-994526"
-   ],
-   "erfasst": "2026-12-22T16:04Z",
-   "bestaetigt": true,
-   "beleg": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz"
   }
  ]
 }
