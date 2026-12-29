@@ -1,9 +1,45 @@
 {
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
- "geprueftStand": "MI 23.12.2026 · IKEA NACHGETRAGEN",
+ "geprueftStand": "MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE",
  "autoStand": "2026-12-27T10:40Z",
  "geprueft": [
+  {
+   "id": 77,
+   "name": "FPÖ (Newsletter-Cloud)",
+   "land": "AT",
+   "status": "part",
+   "datum": "2026-12-27",
+   "meta": "27.12. · Österreich · Partei",
+   "text": "Laut FPÖ-Aussendung wurde ein Cloud-Anbieter, bei dem Newsletter-Daten liegen, gehackt; E-Mail-Adressen von Abonnenten könnten abgeflossen sein. Passwörter und FPÖ-IT-Systeme laut Partei nicht betroffen. Umfang offen – daher teilbestätigt.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Teilbestätigt",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.derstandard.at/story/3000000356004/fpoe-wurde-indirekt-opfer-von-hacker-angriff",
+    "https://orf.at/stories/3452142/"
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Kelag",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-23",
+   "meta": "23.12. · Kärnten · Energieversorger",
+   "text": "Angriff auf die Website am 20.12.: bis zu 240.000 Kundendatensätze betroffen, bei 121 Kunden auch Bankdaten. Kundenportale kurz offline; Meldung nach NIS-Gesetz (22.12.) und an die Datenschutzbehörde (23.12.). Operativer Betrieb und Energieversorgung laut Kelag unberührt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&menueid=27565&l=deutsch",
+    "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-kelag-zahlreiche-kundendaten-betroffen-art-691002",
+    "https://kaernten.orf.at/stories/3384955/"
+   ]
+  },
   {
    "id": 63,
    "name": "Ikea",
@@ -21,6 +57,24 @@
     "https://www.derstandard.at/story/3000000355447/datenleck-bei-ikea-dienstleister",
     "https://www.swissinfo.ch/eng/various/ikea-data-breach-affects-723000-customers-in-switzerland/92585198",
     "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
+   ]
+  },
+  {
+   "id": 65,
+   "name": "IBU (Biathlon-Union)",
+   "land": "AT",
+   "status": "conf",
+   "datum": "2026-12-18",
+   "meta": "18.12. · Österreich · Sportverband",
+   "text": "Ein Dienstleister meldete der Internationalen Biathlon-Union am 17.12.: Unbefugte griffen auf das Dokumenten-Archiv des Membercenters zu und luden Dokumente herunter (personenbezogene Daten der Biathlon-Familie). Archiv vom Netz, Betroffene direkt informiert, österreichische Datenschutzbehörde benachrichtigt.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.biathlonworld.com/de/news/ibu-statement-on-cyber-incident-at-third-party-provider-for-membercenter/5eK6Aibme3dquMO9zsxHc5",
+    "https://www.biathlonworld.com/de/news/information-regarding-a-personal-data-breach-at-the-international-biathlon-union-ibu/1iaIZfO7ZLqrtpKnBoMAIh"
    ]
   },
   {
@@ -196,6 +250,111 @@
    ]
   },
   {
+   "id": 75,
+   "name": "adesso",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-24",
+   "meta": "24.12. · Dortmund · IT-Dienstleister",
+   "text": "adesso stellte am 21.12. einen Cyberangriff auf Anwendungen des Geschäftsbereichs Mobile Solutions fest: bei einem Dienstleister betriebene Jira-/Confluence-Systeme und das Tool Aurum (Projektumgebungen, Zugriffsrechte); erste Aktivitäten laut Auswertung am 18.12. Systeme offline; welche Daten abgeflossen sind, wird forensisch geprüft; Behörden, Kunden und Mitarbeitende informiert.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp",
+    "https://www.adesso.de/en/news/presse/adesso-provides-information-on-a-security-incident-relating-to-project-tools.jsp"
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Convercus (toom u. a.)",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-23",
+   "meta": "23.12. · München · Loyalty-Dienstleister",
+   "text": "Convercus stellte am 19.12. unbefugten Zugriff auf seine Loyalty-Plattform fest, Daten wurden kopiert; Plattform gesperrt, seit 23.12. wieder in Betrieb. Laut Händlern: toom – Namen und Vorteilskartennummern; Intersport – Name, Anschrift, E-Mail, Geburtsdatum, Telefon; Euronics – App-Nutzerdaten möglicherweise; Obi – laut Obi keine Daten mit Personenbezug. Passwörter und Zahlungsdaten laut Händlern nicht betroffen.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.computerbild.de/artikel/News-Sicherheit-Kundenkarten-Leck-Toom-und-Intersport-betroffen-Obi-eingeschraenkt-42540857.html",
+    "https://www.t-online.de/digital/aktuelles/id_101590788/datenleck-bei-toom-obi-und-intersport-was-kunden-jetzt-wissen-muessen.html"
+   ]
+  },
+  {
+   "id": 73,
+   "name": "Starface",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-23",
+   "meta": "23.12. · Deutschland · TK-Anlagen-Hersteller",
+   "text": "Seit 20.12. gezielte Angriffe auf Starface-Telefonanlagen über eine Sicherheitslücke; Starface bestätigt den Vorfall, hat die Behörden informiert und verteilt seit 23.12. ein Update. Laut Fluxpunkt/heise wurden SIP-Zugangsdaten und Benutzerdaten ausgelesen.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://starface.com/sicherheitsvorfall-bei-starface-telefonanlagen/",
+    "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html"
+   ]
+  },
+  {
+   "id": 74,
+   "name": "Paycenter",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-23",
+   "meta": "23.12. · Freising · E-Geld-Institut",
+   "text": "Paycenter bestätigt einen kriminellen Cyberangriff auf den technischen Dienstleister für Kartenzahlungen; Systeme vom Netz, Online-Bereich und Apps zeitweise nicht verfügbar, Karten inzwischen wieder nutzbar. Laut bayerischem Innenministerium eine mit Hilfe von KI durchgeführte, branchenweite Attacke; Polizei und Landesamt für Sicherheit in der Informationstechnik ermitteln, Ausmaß offen.",
+   "ki": true,
+   "dienstleister": false,
+   "marken": [
+    "KI bestätigt"
+   ],
+   "quellen": [
+    "https://www.flz.de/cyberattacke-auf-finanzdienstleister-paycenter/cnt-id-ps-776caea5-6e84-476a-b8f8-5c96f1662110",
+    "https://www.zeit.de/news/2026-12/23/online-dienstleistungen-bei-paycenter-ausser-betrieb"
+   ]
+  },
+  {
+   "id": 67,
+   "name": "DAAD",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-21",
+   "meta": "21.12. · Bonn · Austauschdienst",
+   "text": "Am 17.12. drangen Unbekannte in IT-Systeme ein (Monitoring-Tool, Lehr-Lern-Plattform, Identitätsmanagement). Laut DAAD (Stand 21.12.) abgeflossen: E-Mail-Adressen, Inhalte der Lernplattform, Monitoring-Daten; keine Daten aus dem Fördermanagement; Passwörter offen. Gefährdete Systeme vom Netz, Behörden informiert.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.daad-interim.de/de/",
+    "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html"
+   ]
+  },
+  {
+   "id": 66,
+   "name": "vOffice",
+   "land": "DE",
+   "status": "part",
+   "datum": "2026-12-20",
+   "meta": "20.12. · Neustadt in Holstein · Ferienwohnungs-Buchungssoftware",
+   "text": "Laut Branchenverband BDFFA wurden am 16./17.12. Gästedaten aus der Buchungssoftware vOffice ausgelesen (Name, Land, E-Mail, Telefonnummer tausender Gäste); seit 18.12. gehen täuschend echte Zahlungsaufforderungen per WhatsApp/SMS ein. Eine eigene Mitteilung von vOffice ist nicht verlinkt – daher teilbestätigt.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Teilbestätigt",
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.verbraucherzentrale-niedersachsen.de/warnungen/datenleck-bei-der-buchungssoftware-voffice-taeuschend-echte-zahlungsaufforderung-via-whatsapp-sms-oder-telefon-128168",
+    "https://www.derimeter.de/cyberangriffe/voffice-datenleck-ferienwohnung-whatsapp-betrug"
+   ]
+  },
+  {
    "id": 62,
    "name": "Hugendubel",
    "land": "DE",
@@ -342,6 +501,24 @@
    ],
    "quellen": [
     "https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913/"
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Güldener-Gruppe (DZR/ABZ)",
+   "land": "DE",
+   "status": "conf",
+   "datum": "2026-12-16",
+   "meta": "16.12. · Deutschland · Zahnärztliche Abrechnung",
+   "text": "Bei DZR, ABZ und AÄA am 10.12. entdeckt: Unbefugte riefen über ein gemeinsames Praxisportal Patienten- und Abrechnungsdaten ab (u. a. Name, Anschrift, Geburtsdatum, abgerechnete Leistungen). Laut Gruppe betroffen: Daten aus rund 730.000 Rechnungen und von rund 6.600 Kunden; keine Bankdaten, keine Lösegeldforderung.",
+   "ki": false,
+   "dienstleister": true,
+   "marken": [
+    "Dienstleister"
+   ],
+   "quellen": [
+    "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html",
+    "https://www.abz-zr.de/faq26/"
    ]
   },
   {
@@ -584,19 +761,88 @@
    ]
   },
   {
+   "id": 76,
+   "name": "Interdiscount",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-24",
+   "meta": "24.12. · Schweiz · Elektronikhandel",
+   "text": "Interdiscount (Coop-Gruppe) bestätigt: Unbefugte griffen auf Bestelldaten zu (Namen, Lieferadressen, Telefonnummern, E-Mail-Adressen, bestellte Artikel, gewählte Zahlungsart); keine Kreditkarten-/Bankdaten, keine Zugangsdaten. Täter unbekannt, Onlineshop zeitweise eingeschränkt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.nau.ch/news/schweiz/cyberattacke-trifft-interdiscount-kundendaten-geklaut-67219132",
+    "https://www.swissinfo.ch/ger/interdiscount-ist-opfer-einer-cyberattacke/92591928"
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Zermatter Bergbahnen",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-23",
+   "meta": "23.12. · Zermatt · Bergbahnen",
+   "text": "Angriff auf den Webshop; die Bergbahnen informierten Kunden per E-Mail. Wohl betroffen: Namen, Geburtsdaten, Wohn- und E-Mail-Adressen, Telefonnummern von Kunden und Mitreisenden, möglicherweise Bestelldaten; Zahl nicht genannt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [],
+   "quellen": [
+    "https://www.nau.ch/news/schweiz/bergbahnen-zermatt-sind-gehackt-worden-67218817",
+    "https://www.travelnews.ch/destinationen/33579-noch-ein-tourismusbetrieb-wurde-gehackt.html"
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Vaudoise",
+   "land": "CH",
+   "status": "conf",
+   "datum": "2026-12-22",
+   "meta": "22.12. · Lausanne · Versicherung",
+   "text": "Medienmitteilung vom 22.12.: Daten über eine mit den Systemen des Versicherers verbundene Anwendung entwendet – mehrheitlich Kontaktdaten von Kunden und Geschädigten, begrenzt Daten aus Schadenmeldungen; keine Passwörter. Vorfall am 10.12. bekannt geworden. Laut Keystone-SDA setzten die Täter KI-Agenten ein.",
+   "ki": true,
+   "dienstleister": false,
+   "marken": [
+    "KI vermutet"
+   ],
+   "quellen": [
+    "https://www.nau.ch/news/wirtschaft/vaudoise-versicherungen-von-datendiebstahl-betroffen-67218514",
+    "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Interhome (HHD)",
+   "land": "CH",
+   "status": "part",
+   "datum": "2026-12-22",
+   "meta": "22.12. · Schweiz · Ferienhausvermittlung",
+   "text": "Laut watson/Keystone-ATS (22.12.) informierte die Betreiberin HHD Kunden über einen Hack am 20.12.; betroffen u. a. Kontakt- und Buchungsdaten, Rechnungskopien, teils Reisedokumente (Angaben laut Tracker cyberattaque.org). Zahl der Betroffenen unbekannt – daher teilbestätigt.",
+   "ki": false,
+   "dienstleister": false,
+   "marken": [
+    "Teilbestätigt"
+   ],
+   "quellen": [
+    "https://www.watson.ch/fr/suisse/cybercrime/793243557-interhome-ex-filiale-de-migros-victime-d-une-cyberattaque",
+    "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
+   ]
+  },
+  {
    "id": 61,
    "name": "Rolex",
    "land": "CH",
    "status": "conf",
    "datum": "2026-12-19",
    "meta": "19.12. · Genf · Uhren",
-   "text": "Unbefugter Zugriff Anfang Dezember, Kundendaten (Namen, E-Mail u. a.) exportiert; keine Passwörter/Bankdaten. Kunden-Mails ab 18.12.",
+   "text": "Unbefugter Zugriff Anfang Dezember, Kundendaten (Namen, Telefonnummern, E-Mail-Adressen) exportiert; keine Passwörter/Bankdaten. Mails an Betroffene in der Schweiz am 18./19.12., Rolex Deutschland am 21.12. – auch deutsche Kunden betroffen.",
    "ki": false,
    "dienstleister": false,
    "marken": [],
    "quellen": [
     "https://www.rts.ch/info/economie/2026/article/rolex-des-donnees-clients-derobees-lors-d-une-cyberattaque-29455031.html",
-    "https://www.swissinfo.ch/fre/rolex-victime-d%27une-cyberattaque/92576962"
+    "https://www.swissinfo.ch/fre/rolex-victime-d%27une-cyberattaque/92576962",
+    "https://www.computerbild.de/artikel/News-Sicherheit-Hackerangriff-auf-Rolex-Kundendaten-aus-Deutschland-betroffen-04cbf78-42535077.html"
    ]
   },
   {
@@ -1087,98 +1333,6 @@
    "beleg": "https://www.hna.de/wirtschaft/hackerangriff-bei-netto-mutterkonzern-datenleck-bei-175-000-mitarbeitern-zr-94653476.html"
   },
   {
-   "id": "a20261223-paycenter",
-   "name": "Paycenter",
-   "land": "DE",
-   "ort": null,
-   "datum": "2026-12-23",
-   "art": "Datenleck",
-   "medien": 11,
-   "schlagzeile": "Cyberangriff auf Finanzdienstleister Paycenter",
-   "quellen": [
-    "https://www.flz.de/cyberattacke-auf-finanzdienstleister-paycenter/cnt-id-ps-776caea5-6e84-476a-b8f8-5c96f1662110",
-    "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-cyberattacke-auf-finanzdienstleister-paycenter-_arid,1033304.html",
-    "https://de.finance.yahoo.com/nachrichten/roundup-2-cyberattacke-finanzdienstleister-paycenter-180309184.html"
-   ],
-   "erfasst": "2026-12-25T11:57Z",
-   "bestaetigt": true,
-   "beleg": "https://www.flz.de/cyberattacke-auf-finanzdienstleister-paycenter/cnt-id-ps-776caea5-6e84-476a-b8f8-5c96f1662110"
-  },
-  {
-   "id": "a20261223-interdiscount",
-   "name": "Interdiscount",
-   "land": "CH",
-   "ort": "Bern",
-   "datum": "2026-12-23",
-   "art": "Cyberangriff",
-   "medien": 8,
-   "schlagzeile": "Interdiscount ist Opfer einer Cyberattacke",
-   "quellen": [
-    "https://www.nau.ch/news/schweiz/cyberattacke-trifft-interdiscount-kundendaten-geklaut-67219132",
-    "https://www.swissinfo.ch/ger/interdiscount-ist-opfer-einer-cyberattacke/92591928",
-    "https://www.cash.ch/news/interdiscount-offenbar-ebenfalls-opfer-von-hackerangriff-994780"
-   ],
-   "erfasst": "2026-12-27T10:34Z",
-   "bestaetigt": true,
-   "beleg": "https://www.nau.ch/news/schweiz/cyberattacke-trifft-interdiscount-kundendaten-geklaut-67219132"
-  },
-  {
-   "id": "a20261222-kelag",
-   "name": "Kelag",
-   "land": "AT",
-   "ort": "Klagenfurt",
-   "datum": "2026-12-22",
-   "art": "Cyberangriff",
-   "medien": 18,
-   "schlagzeile": "Cyberangriff auf Kelag: Bis zu 240.000 Kundendatensätze betroffen",
-   "quellen": [
-    "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-kelag-zahlreiche-kundendaten-betroffen-art-691002",
-    "https://www.kleinezeitung.at/artikel/41576743/it-experte-in-zib2-diese-folgen-koennte-kelag-cyberattacke-haben",
-    "https://www.mein-klagenfurt.at/aktuelle-pressemeldungen/nachrichten-dezember-2026/cyberangriff-auf-kelag-bis-zu-240000-kundendatensaetze-betroffen"
-   ],
-   "erfasst": "2026-12-25T11:56Z",
-   "bestaetigt": true,
-   "beleg": "https://www.sn.at/wirtschaft/oesterreich/cyberangriff-auf-kelag-zahlreiche-kundendaten-betroffen-art-691002"
-  },
-  {
-   "id": "a20261221-zahnarzt-rechenzentrum",
-   "name": "Zahnarzt-Rechenzentrum",
-   "land": "DE",
-   "ort": null,
-   "datum": "2026-12-21",
-   "art": "Cyberangriff",
-   "medien": 7,
-   "schlagzeile": "Cyberkriminalität: Zahnarzt-Rechenzentrum meldet Cyberangriff",
-   "quellen": [
-    "https://www.welt.de/regionales/bayern/article6b2938c69418357c2b2fb749/zahnarzt-rechenzentrum-meldet-cyberangriff.html",
-    "https://www.sueddeutsche.de/bayern/bayern-zahnarzt-rechenzentrum-cyberangriff-li.3599798",
-    "https://www.mainpost.de/bayern/cyberkriminalitaet-zahnarzt-rechenzentrum-meldet-cyberangriff-115932762"
-   ],
-   "erfasst": "2026-12-21T20:53Z",
-   "bestaetigt": true,
-   "beleg": "https://www.welt.de/regionales/bayern/article6b2938c69418357c2b2fb749/zahnarzt-rechenzentrum-meldet-cyberangriff.html"
-  },
-  {
-   "id": "a20261221-daad",
-   "name": "DAAD",
-   "land": "DE",
-   "ort": "Bonn",
-   "datum": "2026-12-21",
-   "art": "Cyberangriff",
-   "medien": 8,
-   "schlagzeile": "Cyberangriff auf DAAD: Akademischer Austauschdienst meldet Cyberangriff auf interne Systeme",
-   "quellen": [
-    "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html",
-    "https://www.tag24.de/nordrhein-westfalen/cyberangriff-auf-den-daad-wovor-die-einrichtung-jetzt-warnt-3559296",
-    "https://www1.wdr.de/nrw/rheinland/bonn/daad-angriff-it-sicherheit-100.html",
-    "https://www.forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
-    "https://www.radiobonn.de/artikel/cyberangriff-auf-den-bonner-daad-2838930"
-   ],
-   "erfasst": "2026-12-22T12:25Z",
-   "bestaetigt": true,
-   "beleg": "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html"
-  },
-  {
    "id": "a20261220-lmu",
    "name": "LMU",
    "land": "DE",
@@ -1194,26 +1348,6 @@
    ],
    "erfasst": "2026-12-21T20:32Z",
    "bestaetigt": false
-  },
-  {
-   "id": "a20261220-vaudoise",
-   "name": "Vaudoise",
-   "land": "CH",
-   "ort": "Lausanne",
-   "datum": "2026-12-20",
-   "art": "Datenleck",
-   "medien": 15,
-   "schlagzeile": "Cyberangriff auf Vaudoise – Versicherer warnt vor Identitätsmissbrauch",
-   "quellen": [
-    "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz",
-    "https://www.finanznachrichten.de/nachrichten-2026-12/70450336-vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen-022.htm",
-    "https://www.fuw.ch/boerse/newsticker/202612221815/eqs-vahn-vaudoise-versicherungen-von-datendiebstahl-betroffen",
-    "https://anlegerplus.de/vaudoise-assurances-vaudoise-versicherungen-von-datendiebstahl-betroffen/",
-    "https://www.cash.ch/news/top-news/vaudoise-versicherungen-von-datendiebstahl-betroffen-994526"
-   ],
-   "erfasst": "2026-12-22T16:04Z",
-   "bestaetigt": true,
-   "beleg": "https://www.finews.ch/news/versicherungen/75179-serie-von-cyberangriffen-schweizer-finanzplatz-maerki-baumann-avaloq-und-abacus-vaudoise-datendiebstahl-kuenstliche-intelligenz"
   }
  ]
 }

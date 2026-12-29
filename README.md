@@ -14,7 +14,7 @@ Bildschirmfotos der Seiten am PC.
 
 | Ansicht | Inhalt |
 |---|---|
-| DACH | 63 geprüfte Fälle, Karte, Länderwertung, Zeitleiste, Filter, Detailansicht, CSV-Export, Grafik-Download (DE/EN, Hell/Dunkel, Zoom) |
+| DACH | 77 geprüfte Fälle, Karte, Länderwertung, Zeitleiste, Filter, Detailansicht, CSV-Export, Grafik-Download (DE/EN, Hell/Dunkel, Zoom) |
 | Europa (EU-27) | Europakarte, Fälle außerhalb von Deutschland und Österreich, Zeitleiste, Filter nach Status, Land, Zeitraum und Art, Detailansicht, CSV-Export, Länderwertung |
 
 Direktlinks: `…/?v=eu` öffnet die Europa-Ansicht. Die früheren Adressen `…/dach/` und `…/eu/` leiten weiter (installierte App, geteilte Links).
@@ -26,7 +26,7 @@ Grafiken (PNG/PDF/HTML) liegen unter `dach/poster/`:
 
 Die Grafiken lassen sich auch direkt im Dashboard über die Schaltfläche „Grafik“ laden.
 
-Stand der DACH-Auswertung: 21.12.2026 (5. Prüfrunde). Alle Angaben stützen sich auf öffentliche, je Fall verlinkte Quellen.
+Stand der DACH-Auswertung: 28.12.2026 (Update: 14 neue Fälle; Zeitraum 1.–27.12.2026). Alle Angaben stützen sich auf öffentliche, je Fall verlinkte Quellen.
 
 ## Bedienung des Dashboards
 
