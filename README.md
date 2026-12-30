@@ -39,9 +39,9 @@ Stand der DACH-Auswertung: 28.12.2026 (Update: 14 neue Fälle; Zeitraum 1.–27.
 - **Monat** (Archiv) und **Branche** lassen sich in der Filterleiste wählen; die Monatsliste wächst mit neuen Fällen.
 - Die Sortierung **„Name A–Z“** ordnet nach Namen.
 
-## Automatische Aktualisierung (täglich)
+## Automatische Aktualisierung (mehrmals täglich)
 
-Eine GitHub Action (`.github/workflows/auto-update.yml`) läuft täglich um 05:00 UTC (GitHub startet geplante Läufe oft verspätet; manuell auch über *Actions → Auto-Update → Run workflow*). Sie sammelt Schlagzeilen der letzten 5 Tage aus öffentlichen Feeds (Google News und Bing News für AT/DE/CH, heise security), prüft sie automatisch und veröffentlicht bestandene Fälle direkt.
+Eine GitHub Action (`.github/workflows/auto-update.yml`) ist viermal täglich geplant (01:23, 07:23, 13:23, 19:23 UTC; GitHub startet geplante Läufe oft um Stunden verspätet; manuell auch über *Actions → Auto-Update → Run workflow*). Die Seite zeigt unter dem Stand, wann die Automatik zuletzt erfolgreich geprüft hat. Sie sammelt Schlagzeilen der letzten 5 Tage aus öffentlichen Feeds (Google News und Bing News für AT/DE/CH, heise security), prüft sie automatisch und veröffentlicht bestandene Fälle direkt.
 
 Ein Fall wird nur übernommen, wenn alle Prüfungen bestehen (`tools/auto_update.py`):
 
@@ -70,4 +70,4 @@ Die Seite kennt `?app=1&theme=dark|light&lang=de|en`: Kopfleiste ausgeblendet, H
 
 - `eu/data.json` enthält die Fälle außerhalb von Deutschland und Österreich (EU-27). Deutschland und Österreich liest die Seite aus `dach/data.json`, die Schweiz ist nicht EU und fehlt dort.
 - `python tools/eu_seite_bauen.py` setzt die Ansicht aus `tools/eu_vorlage.html`, `tools/eu_karte.json` und `eu/data.json` in `index.html` ein (nach Änderungen an Daten oder Vorlage ausführen). Die Kartengeometrie (Natural Earth) erzeugt `python tools/eu_karte_bauen.py` (braucht `shapely`).
-- Die Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im täglichen Lauf neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite führt sie in der Liste mit dem Status „Automatisch geprüft“.
+- Die Fälle in `eu/data.json` sind aus öffentlichen Quellen recherchiert. Zusätzlich erfasst `tools/eu_auto_update.py` im Lauf der Automatik neue Meldungen nach `eu/auto.json` (mindestens drei Domains nennen denselben Namen, eindeutiger EU-Staat); die Seite führt sie in der Liste mit dem Status „Automatisch geprüft“.
