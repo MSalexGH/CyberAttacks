@@ -2,6 +2,24 @@
  "version": 1,
  "faelle": [
   {
+   "id": "a20261229-dunnes-stores",
+   "name": "Dunnes Stores",
+   "land": "IE",
+   "datum": "2026-12-29",
+   "art": "Datenleck",
+   "medien": 6,
+   "schlagzeile": "Dunnes Stores Data Breach: Customers Warned Card Details May Be Stolen",
+   "quellen": [
+    "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/",
+    "https://www.drapersonline.com/news/irish-retailer-dunnes-stores-hit-by-cyber-attack",
+    "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/",
+    "https://www.irishmirror.ie/news/irish-news/dunnes-stores-hit-cyber-attack-38021740",
+    "https://www.rsvplive.ie/news/irish-news/dunnes-stores-warning-customers-details-38021527"
+   ],
+   "bestaetigt": true,
+   "beleg": "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/"
+  },
+  {
    "id": "a20261225-nexi",
    "name": "Nexi",
    "land": "IT",
@@ -69,5 +87,5 @@
    "beleg": "https://greekcitytimes.com/2026/12/24/sklavenitis-confirms-breach-of-700-employees-tax-and-social-security-numbers/"
   }
  ],
- "stand": "2026-12-29T13:22Z"
+ "stand": "2026-12-30T10:33Z"
 }

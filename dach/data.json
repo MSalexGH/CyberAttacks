@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
  "geprueftStand": "MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE",
- "autoStand": "2026-12-29T13:22Z",
+ "autoStand": "2026-12-30T10:33Z",
  "geprueft": [
   {
    "id": 77,
@@ -1312,6 +1312,45 @@
   }
  ],
  "automatisch": [
+  {
+   "id": "a20261229-phoenix-contact",
+   "name": "Phoenix Contact",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-29",
+   "art": "Ransomware-Angriff",
+   "medien": 9,
+   "schlagzeile": "Nordrhein-Westfalen: Daten gestohlen, IT offline: Cyberangriff auf Phoenix Contact in Blomberg",
+   "quellen": [
+    "https://www1.wdr.de/nrw/ostwestfalen-lippe/kreis-lippe/blomberg-cyberangriff-hacker-phoenix-contact-100.html",
+    "https://www.blogspan.net/phoenix-contact-cyberangriff-datendiebstahl/",
+    "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-daten-gestohlen-it-bleibt-offline-cyberangriff-auf-phoenix-contact-in-blomberg-100.html",
+    "https://www.radiolippe.de/nachrichten/lippe/blomberg-cyberangriff-auf-phoenix-contact-betrieb-gestoert.html"
+   ],
+   "erfasst": "2026-12-30T10:32Z",
+   "bestaetigt": true,
+   "beleg": "https://www1.wdr.de/nrw/ostwestfalen-lippe/kreis-lippe/blomberg-cyberangriff-hacker-phoenix-contact-100.html"
+  },
+  {
+   "id": "a20261229-hanseatic",
+   "name": "Hanseatic",
+   "land": "DE",
+   "ort": "Hamburg",
+   "datum": "2026-12-29",
+   "art": "Datenleck",
+   "medien": 7,
+   "schlagzeile": "Hanseatic Bank bestätigt Cyberangriff: Kundendaten betroffen",
+   "quellen": [
+    "https://www.blogspan.net/hanseatic-bank-datenleck-cybervorfall/",
+    "https://www.ndr.de/nachrichten/hamburg/hanseatic-bank-ist-opfer-eines-hackerangriffs-geworden,kurzehh-5296.html",
+    "https://www.teltarif.de/hanseatic-bank-cyberangriff-kundendaten-online-banking-app/news/108833.html",
+    "https://www.android-digital.de/security/hanseatic-bank-cyberangriff-122746/",
+    "https://www.it-finanzmagazin.de/hanseatic-bank-cyberangriff-dienstleister-256537/"
+   ],
+   "erfasst": "2026-12-30T10:33Z",
+   "bestaetigt": true,
+   "beleg": "https://www.blogspan.net/hanseatic-bank-datenleck-cybervorfall/"
+  },
   {
    "id": "a20261227-springer-nature",
    "name": "Springer Nature",
