@@ -324,6 +324,8 @@ html.app .nurweb{display:none}
 #neu-hinweis ul{margin:6px 0 0;padding:0;list-style:none;line-height:1.7}
 .case a{overflow-wrap:anywhere}
 #neu-hinweis a,.beleg a{color:var(--cyan)}
+.hd .geprueft{display:block;color:var(--green);text-transform:uppercase}
+.hd .geprueft[hidden]{display:none}
 .beleg{margin-block-start:6px;font:400 12px/1.5 var(--mono)}
 #mon,#br,#eu-mon,#eu-br{background:var(--bg);border:1.5px solid var(--line);border-radius:4px;color:var(--txt);padding:5px 8px;font:700 12px var(--mono);letter-spacing:.6px;max-inline-size:220px}
 .mi{margin-block-start:26px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 24px 22px}.mi[hidden],.kick .alt[hidden]{display:none}
@@ -389,7 +391,7 @@ html.vn .er{grid-template-columns:100px minmax(0,1fr) 40px}html.vn .er .en{font-
 <div id="neu-hinweis" class="nurweb wrap" role="status" hidden></div>
 <div id="view-dach" class="view">
 <header class="hd wrap">
-<div class="kick"><div class="l">// DACH-LAGEKARTE · MONATSÜBERBLICK DEZEMBER</div><div class="l alt" id="monat-kick" hidden></div><div class="vsw seg" role="group" aria-label="Ansicht"><button type="button" data-view="dach" aria-pressed="true">DACH</button><button type="button" data-view="eu" aria-pressed="false">Europa</button></div><div class="r">DI 1.12. – SO 27.12.2026<small>STAND: MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE</small></div></div>
+<div class="kick"><div class="l">// DACH-LAGEKARTE · MONATSÜBERBLICK DEZEMBER</div><div class="l alt" id="monat-kick" hidden></div><div class="vsw seg" role="group" aria-label="Ansicht"><button type="button" data-view="dach" aria-pressed="true">DACH</button><button type="button" data-view="eu" aria-pressed="false">Europa</button></div><div class="r">DI 1.12. – SO 27.12.2026<small>STAND: MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE</small><small class="geprueft" hidden></small></div></div>
 <h1>CYBER-ANGRIFFE IN DACH</h1>
 <div class="subl"><i></i>Alle Fälle der drei Lagekarten in einer Ansicht · geprüft gegen Primär- &amp; Fachquellen · inkl. KI-/ARTEX-Lage</div>
 <div class="legend"><span><i class="b b-conf sm"></i>BESTÄTIGT</span><span><i class="b b-part sm"></i>TEILBESTÄTIGT</span><span><i class="b b-claim sm"></i>NUR BEHAUPTET</span><span><i class="b b-auto sm"></i>AUTOMATISCH GEPRÜFT</span><span class="ki"><i class="b-ring"></i>KI-BEZUG AMTLICH/VOM OPFER GEMELDET</span></div>
@@ -1003,6 +1005,24 @@ var m0=location.hash.match(/^#c(\d+)$/);if(m0)open(m0[1]);
 })();
 </script>
 <script>(function(){
+  // Zeitpunkt des letzten erfolgreichen automatischen Abrufs; die STAND-Zeile gilt nur für die geprüften Fälle
+  var zeit=null;
+  if(!window.fetch)return;
+  function zeigen(){
+    if(!zeit)return;
+    var en=window.cybL&&window.cybL()==='en';
+    var t=zeit.toLocaleString(en?'en-GB':'de-AT',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
+    [].forEach.call(document.querySelectorAll('.geprueft'),function(e){e.textContent=(en?'Last automatic check: ':'Automatik zuletzt geprüft: ')+t;e.hidden=false;});
+  }
+  fetch('https://api.github.com/repos/MSalexGH/CyberAttacks/actions/workflows/auto-update.yml/runs?status=success&per_page=1')
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(d){var l=d&&d.workflow_runs&&d.workflow_runs[0];if(l){var z=new Date(l.updated_at);if(!isNaN(z)){zeit=z;zeigen();}}})
+    .catch(function(){});
+  var prev=window.cybRender;
+  window.cybRender=function(){zeigen();if(prev)prev();};
+})();
+</script>
+<script>(function(){
   // Hinweis auf neu bestätigte Fälle seit dem letzten "Ausblenden" (nur in diesem Browser gemerkt)
   var doc=document,box=doc.getElementById('neu-hinweis'),KEY='cyb-bekannt',faelle=[],neue=[];
   if(!box||!window.fetch)return;
@@ -1057,7 +1077,7 @@ var m0=location.hash.match(/^#c(\d+)$/);if(m0)open(m0[1]);
 <!--EU-ANSICHT-->
 <div id="view-eu" class="view" hidden>
 <header class="hd wrap">
-<div class="kick"><div class="l" data-i="kick">// EU-LAGEKARTE · MONATSÜBERBLICK DEZEMBER</div><div class="vsw seg" role="group"><button type="button" data-view="dach" aria-pressed="false">DACH</button><button type="button" data-view="eu" aria-pressed="true">Europa</button></div><div class="r"><span id="eu-range"></span><small id="eu-stand"></small></div></div>
+<div class="kick"><div class="l" data-i="kick">// EU-LAGEKARTE · MONATSÜBERBLICK DEZEMBER</div><div class="vsw seg" role="group"><button type="button" data-view="dach" aria-pressed="false">DACH</button><button type="button" data-view="eu" aria-pressed="true">Europa</button></div><div class="r"><span id="eu-range"></span><small id="eu-stand"></small><small class="geprueft" hidden></small></div></div>
 <h1 data-i="h1">CYBER-ANGRIFFE IN DER EU</h1>
 <div class="subl"><i></i><span data-i="subl"></span></div>
 <div class="legend"><span><i class="b b-conf sm"></i><span data-i="lgC">BESTÄTIGT</span></span><span><i class="b b-part sm"></i><span data-i="lgP">TEILBESTÄTIGT</span></span><span><i class="b b-claim sm"></i><span data-i="lgK">NUR BEHAUPTET</span></span><span><i class="b b-auto sm"></i><span data-i="lgA">AUTOMATISCH GEPRÜFT</span></span></div>

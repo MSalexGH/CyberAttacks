@@ -1333,7 +1333,7 @@
   },
   {
    "id": "a20261229-hanseatic",
-   "name": "Hanseatic",
+   "name": "Hanseatic Bank",
    "land": "DE",
    "ort": "Hamburg",
    "datum": "2026-12-29",
@@ -1341,15 +1341,15 @@
    "medien": 7,
    "schlagzeile": "Hanseatic Bank bestätigt Cyberangriff: Kundendaten betroffen",
    "quellen": [
-    "https://www.blogspan.net/hanseatic-bank-datenleck-cybervorfall/",
     "https://www.ndr.de/nachrichten/hamburg/hanseatic-bank-ist-opfer-eines-hackerangriffs-geworden,kurzehh-5296.html",
+    "https://www.blogspan.net/hanseatic-bank-datenleck-cybervorfall/",
     "https://www.teltarif.de/hanseatic-bank-cyberangriff-kundendaten-online-banking-app/news/108833.html",
     "https://www.android-digital.de/security/hanseatic-bank-cyberangriff-122746/",
     "https://www.it-finanzmagazin.de/hanseatic-bank-cyberangriff-dienstleister-256537/"
    ],
    "erfasst": "2026-12-30T10:33Z",
    "bestaetigt": true,
-   "beleg": "https://www.blogspan.net/hanseatic-bank-datenleck-cybervorfall/"
+   "beleg": "https://www.ndr.de/nachrichten/hamburg/hanseatic-bank-ist-opfer-eines-hackerangriffs-geworden,kurzehh-5296.html"
   },
   {
    "id": "a20261227-springer-nature",
