@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
  "geprueftStand": "MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE",
- "autoStand": "2026-12-30T10:33Z",
+ "autoStand": "2026-12-31T20:38Z",
  "geprueft": [
   {
    "id": 77,
@@ -1352,6 +1352,26 @@
    "beleg": "https://www.ndr.de/nachrichten/hamburg/hanseatic-bank-ist-opfer-eines-hackerangriffs-geworden,kurzehh-5296.html"
   },
   {
+   "id": "a20261228-cleverreach",
+   "name": "Cleverreach",
+   "land": "DE",
+   "ort": "Nürnberg",
+   "datum": "2026-12-28",
+   "art": "Datenleck",
+   "medien": 7,
+   "schlagzeile": "Cyberangriff auf Cleverreach: Wie kann ich mich schützen?",
+   "quellen": [
+    "https://www.sonntagsblatt.de/artikel/medien/cyberangriff-auf-cleverreach-wie-kann-ich-mich-schuetzen",
+    "https://www.nn.de/wirtschaft/cyberangriff-auf-newsletter-dienst-cleverreach-auch-ihk-nurnberg-ist-betroffen-1.15411257",
+    "https://www.vol.at/hackerangriff-auf-newsletter-anbieter-auch-fpoe-vorarlberg-ist-betroffen/11708297",
+    "https://www.ad-hoc-news.de/wirtschaft/cleverreach-datenleck-bundestagsfraktionen-und-gls-bank-unter-den-kunden/70710059",
+    "https://www.mittelstand-nachrichten.de/datenschutz/cleverreach-hackerangriff-personendaten-betroffen-nutzer-sollten-e-mails-aufmerksam-pruefen/"
+   ],
+   "erfasst": "2026-12-31T20:38Z",
+   "bestaetigt": true,
+   "beleg": "https://www.sonntagsblatt.de/artikel/medien/cyberangriff-auf-cleverreach-wie-kann-ich-mich-schuetzen"
+  },
+  {
    "id": "a20261227-springer-nature",
    "name": "Springer Nature",
    "land": "DE",
@@ -1369,6 +1389,25 @@
    "erfasst": "2026-12-29T13:21Z",
    "bestaetigt": true,
    "beleg": "https://www.cash.ch/news/springer-nature-fahrt-systeme-nach-moglichem-cyberangriff-herunter-995103"
+  },
+  {
+   "id": "a20261227-coinbase",
+   "name": "Coinbase",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-27",
+   "art": "Cyberangriff",
+   "medien": 13,
+   "schlagzeile": "Attacke auf Kryptobörse: Kryptowerte unter Druck - Hackerangriff auf Coinbase",
+   "quellen": [
+    "https://www.aktien.news/coinbase-hackerangriff-druckt-kryptoaktien-und-verstarkt-die-risikoaversion",
+    "https://www.ntg24.de/Rheinmetall-Nvidia-Coinbase-BMW-Unaufgeregt-29122026-AGD-Aktien",
+    "https://www.sharedeals.de/coinbase-aktie-hackerangriff-als-ausloeser-fuer-den-naechsten-crash/",
+    "https://www.n-tv.de/wirtschaft/der_boersen_tag/Kryptowerte-unter-Druck-Hackerangriff-auf-Coinbase-id31684059.html"
+   ],
+   "erfasst": "2026-12-31T20:38Z",
+   "bestaetigt": true,
+   "beleg": "https://www.aktien.news/coinbase-hackerangriff-druckt-kryptoaktien-und-verstarkt-die-risikoaversion"
   },
   {
    "id": "a20261226-afd",
