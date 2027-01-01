@@ -1,7 +1,26 @@
 {
  "version": 1,
- "stand": "2026-12-31T20:38Z",
+ "stand": "2027-01-01T20:57Z",
  "faelle": [
+  {
+   "id": "a20261231-cdu",
+   "name": "CDU",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-31",
+   "art": "Cyberangriff",
+   "medien": 17,
+   "schlagzeile": "Internes Portal offline – offenbar Hackerangriff auf die CDU",
+   "quellen": [
+    "https://www.mopo.de/news/politik-wirtschaft/mutmasslicher-hackerangriff-auf-die-cdu-partei-schaltet-internes-portal-ab/5162556",
+    "https://www.spiegel.de/politik/deutschland/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47",
+    "https://www.noz.de/deutschland-welt/politik/artikel/mutmasslicher-hackerangriff-auf-cdu-ruecktrittsforderungen-an-merz-51965295",
+    "https://lomazoma.com/internes-cdu-portal-offline-partei-geht-von-hackerangriff-aus/",
+    "https://www.welt.de/politik/deutschland/video6b37a5cd276c1fdc4cfafe19/vorfall-an-silvester-cdu-schaltet-internes-netzwerk-nach-mutmasslichem-hackerangriff-ab.html"
+   ],
+   "erfasst": "2027-01-01T20:56Z",
+   "bestaetigt": false
+  },
   {
    "id": "a20261229-phoenix-contact",
    "name": "Phoenix Contact",
