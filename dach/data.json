@@ -2,7 +2,7 @@
  "version": 1,
  "quelle": "https://msalexgh.github.io/CyberAttacks/",
  "geprueftStand": "MO 28.12.2026 · UPDATE: 14 NEUE FÄLLE",
- "autoStand": "2027-01-01T20:57Z",
+ "autoStand": "2027-01-02T07:54Z",
  "geprueft": [
   {
    "id": 77,
@@ -1329,6 +1329,24 @@
     "https://www.welt.de/politik/deutschland/video6b37a5cd276c1fdc4cfafe19/vorfall-an-silvester-cdu-schaltet-internes-netzwerk-nach-mutmasslichem-hackerangriff-ab.html"
    ],
    "erfasst": "2027-01-01T20:56Z",
+   "bestaetigt": false
+  },
+  {
+   "id": "a20261231-landtag",
+   "name": "Landtag",
+   "land": "DE",
+   "ort": null,
+   "datum": "2026-12-31",
+   "art": "Ransomware-Angriff",
+   "medien": 14,
+   "schlagzeile": "Möglicher Angriff auf IT-Dienstleister: Cyberangriff auf Landtag?",
+   "quellen": [
+    "https://www.tagesspiegel.de/berlin/dpa-moglicher-hackerangriff-mutmasslicher-cyberangriff-landtag-betroffen-16473631.html",
+    "https://www.ad-hoc-news.de/wissenschaft/brandenburger-landtag-mutmasslicher-cyberangriff-legt-drei-dienste-lahm/70715359",
+    "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-it-landtag-cyberangriff-dienste-offline.html",
+    "https://www.welt.de/regionales/berlin/article6b36993a5a25007e0a372ef1/mutmasslicher-cyberangriff-auf-brandenburger-landtag.html"
+   ],
+   "erfasst": "2027-01-02T07:54Z",
    "bestaetigt": false
   },
   {
